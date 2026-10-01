@@ -1,0 +1,694 @@
+{
+  "sections": {
+    "hero_split": {
+      "type": "hero",
+      "settings": {
+        "layout": "split",
+        "image_position": "center center",
+        "overlay": 85,
+        "badge": "Field-tested since 2014",
+        "heading": "Built for the wild",
+        "title_style": "serif",
+        "text": "<p>Dependable gear for weekends outside, big miles ahead, and stories worth bringing home.</p>",
+        "button_label": "Shop best sellers",
+        "button2_label": "Explore the trail",
+        "content_position": "bottom-left",
+        "height": "lg",
+        "seal_text": "",
+        "seal_icon": "compass",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "trust": {
+      "type": "trust-bar",
+      "settings": {
+        "bold": false,
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "text": "Free shipping over $75",
+            "icon": "none"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "text": "60-day trail guarantee",
+            "icon": "none"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "text": "Repairs for life",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3"
+      ]
+    },
+    "activities": {
+      "type": "shop-by-concern",
+      "settings": {
+        "layout": "cards",
+        "kicker": "Find your way out",
+        "heading": "Shop by activity",
+        "link_label": "Discover",
+        "columns": 4,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "concern_1": {
+          "type": "concern",
+          "settings": {
+            "title": "Camping",
+            "text": "Shelter, sleep and camp kitchen."
+          }
+        },
+        "concern_2": {
+          "type": "concern",
+          "settings": {
+            "title": "Hiking",
+            "text": "Packs, boots and trail layers."
+          }
+        },
+        "concern_3": {
+          "type": "concern",
+          "settings": {
+            "title": "Climbing",
+            "text": "Light, technical and tough."
+          }
+        },
+        "concern_4": {
+          "type": "concern",
+          "settings": {
+            "title": "Travel",
+            "text": "Carry-on ready gear."
+          }
+        }
+      },
+      "block_order": [
+        "concern_1",
+        "concern_2",
+        "concern_3",
+        "concern_4"
+      ]
+    },
+    "tiles": {
+      "type": "collection-tiles",
+      "settings": {
+        "kicker": "Choose your way out",
+        "heading": "Shop by adventure",
+        "link_label": "",
+        "columns": 3,
+        "shape": "landscape",
+        "show_count": false,
+        "texture": true,
+        "color_scheme": "scheme-5"
+      },
+      "blocks": {
+        "tile_1": {
+          "type": "tile",
+          "settings": {
+            "label": "Weekend camping"
+          }
+        },
+        "tile_2": {
+          "type": "tile",
+          "settings": {
+            "label": "Long-haul hiking"
+          }
+        },
+        "tile_3": {
+          "type": "tile",
+          "settings": {
+            "label": "Camp cooking"
+          }
+        }
+      },
+      "block_order": [
+        "tile_1",
+        "tile_2",
+        "tile_3"
+      ]
+    },
+    "featured": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "Trailhead favorites",
+        "heading": "Best sellers",
+        "link_label": "Shop all gear",
+        "limit": 4,
+        "layout": "grid",
+        "columns": 4,
+        "columns_mobile": "2",
+        "panel": false,
+        "color_scheme": "scheme-1",
+        "card_style": "trail",
+        "image_ratio": "landscape",
+        "show_vendor": false,
+        "show_rating": true,
+        "show_badges": true,
+        "show_quick_add": true,
+        "show_secondary": true
+      }
+    },
+    "field_cards": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "Trailhead favorites",
+        "heading": "Field cards",
+        "link_label": "Shop all gear",
+        "limit": 4,
+        "layout": "grid",
+        "columns": 4,
+        "columns_mobile": "2",
+        "panel": false,
+        "color_scheme": "scheme-1",
+        "card_style": "field",
+        "image_ratio": "square",
+        "show_vendor": false,
+        "show_rating": true,
+        "show_badges": true,
+        "show_quick_add": true,
+        "show_secondary": true
+      }
+    },
+    "kit_cards": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "Trailhead favorites",
+        "heading": "Kit cards",
+        "link_label": "Shop all gear",
+        "limit": 4,
+        "layout": "grid",
+        "columns": 4,
+        "columns_mobile": "2",
+        "panel": false,
+        "color_scheme": "scheme-3",
+        "card_style": "kit",
+        "image_ratio": "landscape",
+        "show_vendor": false,
+        "show_rating": true,
+        "show_badges": true,
+        "show_quick_add": true,
+        "show_secondary": true
+      }
+    },
+    "story_full": {
+      "type": "story",
+      "settings": {
+        "layout": "full",
+        "image_right": false,
+        "art": "mountains",
+        "texture": false,
+        "color_scheme": "scheme-3",
+        "panel_scheme": "scheme-3"
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "text": "Built to last"
+          }
+        },
+        "heading_2": {
+          "type": "heading",
+          "settings": {
+            "heading": "Made to go further",
+            "size": "sm"
+          }
+        },
+        "text_3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We select durable materials and repairable designs to keep dependable gear in the field.</p>"
+          }
+        },
+        "button_4": {
+          "type": "button",
+          "settings": {
+            "label": "Our approach",
+            "style": "link"
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "heading_2",
+        "text_3",
+        "button_4"
+      ]
+    },
+    "feature_tabs": {
+      "type": "ingredients",
+      "settings": {
+        "layout": "feature",
+        "kicker": "Materials & tech",
+        "heading": "What it's made of",
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "ingredient_1": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Ripstop shell",
+            "benefit": "Tough + light",
+            "text": "<p>A recycled ripstop weave that shrugs off abrasion without adding weight.</p>"
+          }
+        },
+        "ingredient_2": {
+          "type": "ingredient",
+          "settings": {
+            "name": "PFAS-free DWR",
+            "benefit": "Shed + dry",
+            "text": "<p>A durable water-repellent finish that beads rain without forever chemicals.</p>"
+          }
+        },
+        "ingredient_3": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Aluminum poles",
+            "benefit": "Stable + fast",
+            "text": "<p>Color-coded DAC poles pitch in minutes and hold steady when the wind picks up.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "ingredient_1",
+        "ingredient_2",
+        "ingredient_3"
+      ]
+    },
+    "steps": {
+      "type": "ritual-steps",
+      "settings": {
+        "kicker": "How to use",
+        "heading": "Pitched in three steps.",
+        "use_metafield": false,
+        "panel": false,
+        "color_scheme": "scheme-2",
+        "section_scheme": "scheme-6"
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "title": "Lay out",
+            "text": "Unroll the footprint and tent body, door facing away from the wind."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "title": "Clip",
+            "text": "Match the color-coded poles to their corners and clip the body on."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "title": "Stake",
+            "text": "Throw the fly, stake the corners and tension the guylines."
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    },
+    "step_tabs": {
+      "type": "ritual-tabs",
+      "settings": {
+        "kicker": "Plan your trip",
+        "heading": "From trailhead to tent",
+        "recommended_label": "Recommended",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "label": "Plan",
+            "title": "Pick the route, check the weather.",
+            "text": "<p>Match the trail to your days and your crew, and know your bail-out points before you leave.</p>"
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "label": "Pack",
+            "title": "Carry less, bring what matters.",
+            "text": "<p>A dialed-in pack keeps you moving — shelter, layers, water and light come first.</p>"
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "label": "Camp",
+            "title": "Pitch fast, sleep warm.",
+            "text": "<p>Get the tent up before dark and the stove going before the cold sets in.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    },
+    "before_after": {
+      "type": "before-after",
+      "settings": {
+        "layout": "reveal",
+        "before_label": "Before",
+        "after_label": "After repair",
+        "range_label": "Reveal image",
+        "start": 70,
+        "kicker": "Repair programme",
+        "heading": "Restored, not replaced",
+        "text": "<p>Drag to see a well-travelled pack before and after our repair team.</p>",
+        "note": "Repairs on us for the life of the product.",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "made_without": {
+      "type": "free-from",
+      "settings": {
+        "kicker": "Our materials promise",
+        "heading": "Made without.",
+        "text": "<p>What we leave out matters as much as what goes in. Our gear is made without:</p>",
+        "button_label": "Read our standards",
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "label": "PFAS water repellents"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "label": "Virgin polyester (where recycled works)"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "label": "Single-use plastic packaging"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "label": "Conflict down"
+          }
+        },
+        "item_5": {
+          "type": "item",
+          "settings": {
+            "label": "Planned obsolescence"
+          }
+        },
+        "item_6": {
+          "type": "item",
+          "settings": {
+            "label": "Greenwashing"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5",
+        "item_6"
+      ]
+    },
+    "stats": {
+      "type": "results-stats",
+      "settings": {
+        "kicker": "By the numbers",
+        "heading": "Proof, not promises.",
+        "show_image": true,
+        "note": "Example figures — replace with results from your own consumer or clinical study, including the number of participants and duration.",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "stat_1": {
+          "type": "stat",
+          "settings": {
+            "figure": "120+",
+            "label": "nights of field testing per product"
+          }
+        },
+        "stat_2": {
+          "type": "stat",
+          "settings": {
+            "figure": "60-day",
+            "label": "trail guarantee on every order"
+          }
+        },
+        "stat_3": {
+          "type": "stat",
+          "settings": {
+            "figure": "1%",
+            "label": "of sales to trail crews"
+          }
+        }
+      },
+      "block_order": [
+        "stat_1",
+        "stat_2",
+        "stat_3"
+      ]
+    },
+    "multirow": {
+      "type": "multirow",
+      "settings": {
+        "kicker": "Why it holds up",
+        "heading": "Built for the long way around.",
+        "heading_align": "left",
+        "style": "open",
+        "ratio": "landscape",
+        "image_right": false,
+        "alternate": true,
+        "numbered": true,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "frame": "corner",
+            "show_dot": false,
+            "kicker": "Shelter",
+            "heading": "Pitches in minutes, holds all night.",
+            "text": "<p>Color-coded poles and clips mean camp is up before the light goes — and stays up when the wind arrives.</p>",
+            "button_style": "link",
+            "color_scheme": "scheme-2",
+            "caption": "Tested above treeline",
+            "button_label": "Shop shelters"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "frame": "arch",
+            "show_dot": true,
+            "kicker": "Materials",
+            "heading": "Recycled where it counts.",
+            "text": "<p>Recycled ripstop and PFAS-free finishes that keep weight down and performance up.</p>",
+            "button_style": "link",
+            "color_scheme": "scheme-2",
+            "button_label": "Our materials"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "frame": "offset",
+            "show_dot": false,
+            "kicker": "Repair",
+            "heading": "Made to be fixed.",
+            "text": "<p>Replaceable parts and a repair programme keep good gear out of landfill and on the trail.</p>",
+            "button_style": "link",
+            "color_scheme": "scheme-2",
+            "button_label": "Our commitments"
+          }
+        }
+      },
+      "block_order": [
+        "row_1",
+        "row_2",
+        "row_3"
+      ]
+    },
+    "mcol_icons": {
+      "type": "multicolumn",
+      "settings": {
+        "kicker": "The Trailhead promise",
+        "heading": "Small details, carefully kept.",
+        "heading_align": "center",
+        "style": "icon",
+        "shape": "square",
+        "columns": 4,
+        "text_align": "center",
+        "swipe": true,
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "icon": "truck",
+            "title": "Complimentary shipping",
+            "text": "<p>On every order over $75.</p>",
+            "link_label": ""
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "icon": "gift",
+            "title": "60-day trail guarantee",
+            "text": "<p>Take it out. Bring it back if it isn't right.</p>",
+            "link_label": ""
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "icon": "recycle",
+            "title": "Repairable",
+            "text": "<p>Parts and repairs for the long haul.</p>",
+            "link_label": ""
+          }
+        },
+        "column_4": {
+          "type": "column",
+          "settings": {
+            "icon": "rabbit",
+            "title": "1% for the trails",
+            "text": "<p>Every order supports trail crews.</p>",
+            "link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3",
+        "column_4"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "kicker": "Good to know",
+        "heading": "Trail questions, answered",
+        "layout": "stacked",
+        "style": "plus",
+        "align": "left",
+        "schema_markup": true,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "When will my order ship?",
+            "answer": "<p>Orders leave our warehouse within 1–2 business days.</p>",
+            "open": false
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "What is your returns policy?",
+            "answer": "<p>Take it out, use it, and return it within 30 days if it isn't right.</p>",
+            "open": false
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "How do I choose the right size?",
+            "answer": "<p>Every product page lists fit notes and measurements. Our team can help by email.</p>",
+            "open": false
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Do you repair gear?",
+            "answer": "<p>Yes — many of our products have replaceable parts and a repair programme.</p>",
+            "open": false
+          }
+        }
+      },
+      "block_order": [
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4"
+      ]
+    },
+    "quote": {
+      "type": "testimonials",
+      "settings": {
+        "layout": "single",
+        "kicker": "Out there, together",
+        "heading": "Trusted on the trail",
+        "cta_label": "Shop the look",
+        "color_scheme": "scheme-6"
+      },
+      "blocks": {
+        "quote_1": {
+          "type": "quote",
+          "settings": {
+            "quote": "The pack carried beautifully over three muddy days. Nothing flashy, just genuinely dialed-in gear.",
+            "author": "Maya R.",
+            "detail": "Weekend backpacker · Portland",
+            "stars": 5
+          }
+        }
+      },
+      "block_order": [
+        "quote_1"
+      ]
+    }
+  },
+  "order": [
+    "hero_split",
+    "trust",
+    "activities",
+    "tiles",
+    "featured",
+    "field_cards",
+    "kit_cards",
+    "story_full",
+    "feature_tabs",
+    "steps",
+    "step_tabs",
+    "before_after",
+    "made_without",
+    "stats",
+    "multirow",
+    "mcol_icons",
+    "faq",
+    "quote"
+  ]
+}

@@ -1,0 +1,121 @@
+{%- comment -%}
+  Collection banner — optional photo banner (tagline + CTA) and an intro with breadcrumb,
+  the collection's title/description and category chips (blocks).
+{%- endcomment -%}
+{{ 'section-collection.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign s = section.settings
+  assign title = s.title
+  assign desc = s.text
+  assign banner_img = s.image
+  if collection
+    assign title = collection.title
+    if collection.description != blank
+      assign desc = collection.description
+    endif
+    if banner_img == blank and s.use_collection_image
+      assign banner_img = collection.image
+    endif
+  elsif request.page_type == 'search'
+    assign title = 'search.title' | t
+  endif
+-%}
+{%- if s.show_banner -%}
+  <section class="coll-banner color-{{ s.banner_scheme }}" style="--shade: {{ s.overlay | divided_by: 100.0 }};">
+    <div class="coll-banner__bg" aria-hidden="true">
+      {%- if banner_img != blank -%}
+        {%- render 'responsive-image', image: banner_img, max: 2400, sizes: '100vw', class: 'coll-banner__img', eager: true -%}
+      {%- else -%}
+        <div class="coll-banner__art">{%- render 'cosmetic-art', name: 'hiker', tone: 'sage' -%}</div>
+      {%- endif -%}
+      <span class="coll-banner__shade"></span>
+    </div>
+    {%- render 'decor', preset: 'hero' -%}
+    <div class="page-width coll-banner__inner">
+      {%- if s.banner_kicker != blank -%}<p class="kicker coll-banner__kicker">{{ s.banner_kicker | escape }}</p>{%- endif -%}
+      {%- if s.banner_heading != blank -%}<p class="coll-banner__title">{{ s.banner_heading | escape }}</p>{%- endif -%}
+      {%- if s.banner_text != blank -%}<div class="rte coll-banner__text">{{ s.banner_text }}</div>{%- endif -%}
+      {%- if s.banner_button != blank -%}<a class="btn btn--solid" href="{{ s.banner_link | default: '#ProductGrid' }}">{{ s.banner_button | escape }}</a>{%- endif -%}
+    </div>
+  </section>
+{%- endif -%}
+
+<section class="coll-intro color-{{ s.color_scheme }}">
+  <div class="page-width">
+    {%- if s.show_breadcrumb -%}{%- render 'breadcrumb' -%}{%- endif -%}
+    <div class="coll-intro__copy">
+      {%- if s.kicker != blank -%}<p class="kicker">{{ s.kicker | escape }}</p>{%- endif -%}
+      <h1 class="coll-intro__title">{{ title | escape }}</h1>
+      {%- if desc != blank -%}<div class="rte coll-intro__text">{{ desc }}</div>{%- endif -%}
+    </div>
+    {%- if section.blocks.size > 0 -%}
+      <ul class="chip-row coll-intro__chips" role="list">
+        {%- for block in section.blocks -%}
+          {%- liquid
+            assign c = block.settings.collection
+            assign url = block.settings.link | default: c.url | default: routes.all_products_collection_url
+            assign label = block.settings.label | default: c.title
+            assign active = false
+            if c != blank and collection.handle == c.handle
+              assign active = true
+            elsif c == blank and block.settings.link == blank and forloop.first and collection.handle == 'all'
+              assign active = true
+            endif
+          -%}
+          <li {{ block.shopify_attributes }}><a class="chip{% if active %} is-active{% endif %}" href="{{ url }}"{% if active %} aria-current="page"{% endif %}>{{ label | escape }}</a></li>
+        {%- endfor -%}
+      </ul>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Collection banner",
+  "class": "section-collection-hero",
+  "max_blocks": 12,
+  "settings": [
+    { "type": "header", "content": "Photo banner" },
+    { "type": "checkbox", "id": "show_banner", "label": "Show photo banner", "default": true },
+    { "type": "image_picker", "id": "image", "label": "Banner image" },
+    { "type": "checkbox", "id": "use_collection_image", "label": "Use the collection image when no banner image is set", "default": true },
+    { "type": "range", "id": "overlay", "label": "Shade strength", "min": 0, "max": 100, "step": 5, "unit": "%", "default": 85 },
+    { "type": "text", "id": "banner_kicker", "label": "Kicker", "default": "Field-ready essentials" },
+    { "type": "text", "id": "banner_heading", "label": "Heading", "default": "Find your next wild" },
+    { "type": "richtext", "id": "banner_text", "label": "Text", "default": "<p>Dependable gear for early starts, open trails, campfire dinners, and every weekend worth getting outside for.</p>" },
+    { "type": "text", "id": "banner_button", "label": "Button label", "default": "Shop the collection" },
+    { "type": "url", "id": "banner_link", "label": "Button link", "info": "Defaults to the product grid." },
+    { "type": "color_scheme", "id": "banner_scheme", "label": "Banner color scheme", "default": "scheme-5" },
+    { "type": "header", "content": "Intro" },
+    { "type": "text", "id": "kicker", "label": "Kicker", "default": "The collection" },
+    { "type": "text", "id": "title", "label": "Title (outside collection pages)", "default": "Camping & hiking gear" },
+    { "type": "richtext", "id": "text", "label": "Text (when the collection has no description)", "default": "<p>From first light to final miles, this is hard-working equipment chosen for comfort, resilience, and a little more time beyond the trailhead.</p>" },
+    { "type": "checkbox", "id": "show_breadcrumb", "label": "Show breadcrumb", "default": true },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Intro color scheme", "default": "scheme-1" }
+  ],
+  "blocks": [
+    {
+      "type": "chip", "name": "Category chip",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "text", "id": "label", "label": "Label", "info": "Defaults to the collection title." },
+        { "type": "url", "id": "link", "label": "Custom link" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Collection banner",
+      "blocks": [
+        { "type": "chip", "settings": { "label": "All gear" } },
+        { "type": "chip", "settings": { "label": "Tents" } },
+        { "type": "chip", "settings": { "label": "Packs" } },
+        { "type": "chip", "settings": { "label": "Sleeping" } },
+        { "type": "chip", "settings": { "label": "Cooking" } },
+        { "type": "chip", "settings": { "label": "Lighting" } },
+        { "type": "chip", "settings": { "label": "Apparel" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

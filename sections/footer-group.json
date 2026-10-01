@@ -1,0 +1,48 @@
+{
+  "type": "footer",
+  "name": "Footer group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "shop": {
+          "type": "menu",
+          "settings": {
+            "heading": "Shop",
+            "menu": "main-menu"
+          }
+        },
+        "help": {
+          "type": "menu",
+          "settings": {
+            "heading": "Help",
+            "menu": "footer"
+          }
+        },
+        "loop": {
+          "type": "text",
+          "settings": {
+            "heading": "Stay in the loop",
+            "text": "<p>A quick reminder: field notes, fresh trails, no junk.</p><p><a href=\"#newsletter\">Join the newsletter</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "shop",
+        "help",
+        "loop"
+      ],
+      "settings": {
+        "color_scheme": "scheme-7",
+        "blurb": "<p>Good gear for wherever the map pulls you next.</p>",
+        "show_social": true,
+        "copyright": "All trails reserved.",
+        "show_policies": true,
+        "show_payment": true
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

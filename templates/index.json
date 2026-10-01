@@ -1,0 +1,236 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "layout": "cover",
+        "image_position": "center center",
+        "overlay": 85,
+        "badge": "Field-tested since 2014",
+        "heading": "Built for the wild",
+        "title_style": "condensed",
+        "text": "<p>Dependable gear for weekends outside, big miles ahead, and stories worth bringing home.</p>",
+        "button_label": "Shop best sellers",
+        "button2_label": "Explore the trail",
+        "content_position": "bottom-left",
+        "height": "lg",
+        "seal_text": "Find your\nnorth",
+        "seal_icon": "compass",
+        "color_scheme": "scheme-5"
+      }
+    },
+    "missions": {
+      "type": "collection-tiles",
+      "settings": {
+        "kicker": "Start here",
+        "heading": "Gear by the mission",
+        "link_label": "View all gear",
+        "columns": 4,
+        "shape": "portrait",
+        "show_count": false,
+        "texture": false,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "tile_1": {
+          "type": "tile",
+          "settings": {
+            "label": "Camp essentials"
+          }
+        },
+        "tile_2": {
+          "type": "tile",
+          "settings": {
+            "label": "Trail-ready packs"
+          }
+        },
+        "tile_3": {
+          "type": "tile",
+          "settings": {
+            "label": "Layers & outerwear"
+          }
+        },
+        "tile_4": {
+          "type": "tile",
+          "settings": {
+            "label": "Cooking outdoors"
+          }
+        }
+      },
+      "block_order": [
+        "tile_1",
+        "tile_2",
+        "tile_3",
+        "tile_4"
+      ]
+    },
+    "best_sellers": {
+      "type": "collection-tabs",
+      "settings": {
+        "kicker": "Trailhead favorites",
+        "heading": "Best sellers",
+        "limit": 6,
+        "columns": 3,
+        "card_style": "trail",
+        "link_label": "Shop all",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "collection_1": {
+          "type": "collection",
+          "settings": {
+            "label": "All gear"
+          }
+        },
+        "collection_2": {
+          "type": "collection",
+          "settings": {
+            "label": "Camping"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "label": "Hiking"
+          }
+        },
+        "collection_4": {
+          "type": "collection",
+          "settings": {
+            "label": "Clothing"
+          }
+        }
+      },
+      "block_order": [
+        "collection_1",
+        "collection_2",
+        "collection_3",
+        "collection_4"
+      ]
+    },
+    "responsibility": {
+      "type": "story",
+      "settings": {
+        "layout": "band",
+        "image_right": false,
+        "art": "mountains",
+        "texture": false,
+        "color_scheme": "scheme-5",
+        "panel_scheme": "scheme-3"
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "text": "Our responsibility"
+          }
+        },
+        "heading_2": {
+          "type": "heading",
+          "settings": {
+            "heading": "Leave only footprints",
+            "size": "lg"
+          }
+        },
+        "text_3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>The outdoors gives us everything. We build longer-lasting gear, choose lower-impact materials, and support the trails that take us farther.</p>"
+          }
+        },
+        "button_4": {
+          "type": "button",
+          "settings": {
+            "label": "Our approach",
+            "style": "accent"
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "heading_2",
+        "text_3",
+        "button_4"
+      ]
+    },
+    "trail_notes": {
+      "type": "blog-posts",
+      "settings": {
+        "kicker": "Trail notes",
+        "heading": "Plan your next escape",
+        "link_label": "",
+        "read_label": "Read field note",
+        "show_excerpt": false,
+        "limit": 3,
+        "show_date": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "trusted": {
+      "type": "testimonials",
+      "settings": {
+        "layout": "cards",
+        "kicker": "Out there, together",
+        "heading": "Trusted on the trail",
+        "cta_label": "Shop the look",
+        "color_scheme": "scheme-6"
+      },
+      "blocks": {
+        "quote_1": {
+          "type": "quote",
+          "settings": {
+            "quote": "The pack carried beautifully over three muddy days. Nothing flashy, just genuinely dialed-in gear.",
+            "author": "Maya R.",
+            "detail": "Weekend backpacker · Portland",
+            "stars": 0
+          }
+        },
+        "quote_2": {
+          "type": "quote",
+          "settings": {
+            "quote": "Trailhead makes it easy to choose gear I trust when the weather has other plans.",
+            "author": "Rina K.",
+            "detail": "Day hiker · Asheville",
+            "stars": 0
+          }
+        },
+        "quote_3": {
+          "type": "quote",
+          "settings": {
+            "quote": "From coffee at camp to the final switchback, every piece earns its place in the truck.",
+            "author": "Jon E.",
+            "detail": "Road tripper · Bend",
+            "stars": 0
+          }
+        }
+      },
+      "block_order": [
+        "quote_1",
+        "quote_2",
+        "quote_3"
+      ]
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "panel",
+        "kicker": "The long way around",
+        "heading": "More trail, less scrolling",
+        "text": "<p>Monthly field notes, new gear drops, and useful reasons to get outside.</p>",
+        "button_label": "Sign me up",
+        "decor": true,
+        "color_scheme": "scheme-7",
+        "section_scheme": "scheme-7"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "missions",
+    "best_sellers",
+    "responsibility",
+    "trail_notes",
+    "trusted",
+    "newsletter"
+  ]
+}

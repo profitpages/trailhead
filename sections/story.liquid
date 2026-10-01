@@ -1,0 +1,127 @@
+{%- comment -%}
+  Image with text. Block-based copy (kicker, heading, text, list, feature chips, button, product).
+  Layouts: band (colored band holding image + panel card) | split (image + copy) | full (full-bleed split)
+{%- endcomment -%}
+{{ 'section-story.css' | asset_url | stylesheet_tag }}
+{%- assign s = section.settings -%}
+<section class="story story--{{ s.layout }}{% if s.image_right %} story--image-right{% endif %}{% if s.layout != 'full' %} section{% endif %} color-{{ s.color_scheme }}">
+  {%- if s.texture -%}{%- render 'decor', preset: 'band' -%}{%- endif -%}
+  <div class="story__grid{% if s.layout != 'full' %} page-width{% endif %}">
+    <div class="story__inner{% if s.layout == 'band' %} color-{{ s.panel_scheme }}{% endif %}">
+      <div class="story__media">
+        <div class="story__frame{% if s.layout == 'split' %} frame frame--soft{% endif %}">
+          {%- render 'responsive-image', image: s.image, max: 1600, sizes: '(min-width: 990px) 50vw, 100vw', class: 'story__img', art: s.art, tone: 'sage' -%}
+        </div>
+        {%- if s.caption != blank -%}<span class="caption-chip story__caption">{{ s.caption | escape }}</span>{%- endif -%}
+      </div>
+
+      <div class="story__copy">
+        {%- for block in section.blocks -%}
+          {%- case block.type -%}
+            {%- when 'kicker' -%}
+              <p class="kicker" {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</p>
+            {%- when 'heading' -%}
+              <h2 class="{% if block.settings.size == 'sm' %}h3 title-font{% else %}h2{% endif %}" {{ block.shopify_attributes }}>{{ block.settings.heading | escape }}</h2>
+            {%- when 'text' -%}
+              <div class="rte story__text" {{ block.shopify_attributes }}>{{ block.settings.text }}</div>
+            {%- when 'benefits' -%}
+              {%- assign items = block.settings.items | newline_to_br | split: '<br />' -%}
+              <ul class="tick-list" role="list" {{ block.shopify_attributes }}>
+                {%- for item in items -%}{%- assign it = item | strip -%}{%- if it != blank -%}<li>{{ it | escape }}</li>{%- endif -%}{%- endfor -%}
+              </ul>
+            {%- when 'chips' -%}
+              {%- assign items = block.settings.items | newline_to_br | split: '<br />' -%}
+              <ul class="story__chips" role="list" {{ block.shopify_attributes }}>
+                {%- for item in items -%}{%- assign it = item | strip -%}{%- if it != blank -%}<li>{{ it | escape }}</li>{%- endif -%}{%- endfor -%}
+              </ul>
+            {%- when 'button' -%}
+              <div class="story__cta" {{ block.shopify_attributes }}>{%- render 'button', label: block.settings.label, url: block.settings.link, style: block.settings.style -%}</div>
+            {%- when 'product' -%}
+              {%- assign p = block.settings.product -%}
+              {%- if p != blank -%}
+                <a class="story__product" href="{{ p.url }}" {{ block.shopify_attributes }}>
+                  <span class="story__product-media">{%- render 'responsive-image', image: p.featured_media.preview_image, max: 200, sizes: '64px', art: 'tent' -%}</span>
+                  <span><span class="story__product-title">{{ p.title | escape }}</span>{%- render 'price', product: p -%}</span>
+                </a>
+              {%- endif -%}
+          {%- endcase -%}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Image with text",
+  "class": "section-story",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    {
+      "type": "select", "id": "layout", "label": "Layout",
+      "options": [
+        { "value": "band", "label": "Band with panel card" },
+        { "value": "split", "label": "Split (image + text)" },
+        { "value": "full", "label": "Full-bleed split" }
+      ],
+      "default": "band"
+    },
+    { "type": "checkbox", "id": "image_right", "label": "Image on the right", "default": false },
+    { "type": "text", "id": "caption", "label": "Caption chip" },
+    {
+      "type": "select", "id": "art", "label": "Placeholder art",
+      "options": [{ "value": "mountains", "label": "Mountains" }, { "value": "tent", "label": "Tent" }, { "value": "hiker", "label": "Hiker" }, { "value": "pack", "label": "Pack" }],
+      "default": "mountains"
+    },
+    { "type": "checkbox", "id": "texture", "label": "Topographic texture", "default": false },
+    { "type": "color_scheme", "id": "color_scheme", "label": "Section color scheme", "default": "scheme-5" },
+    { "type": "color_scheme", "id": "panel_scheme", "label": "Panel color scheme (band layout)", "default": "scheme-3" }
+  ],
+  "blocks": [
+    { "type": "kicker", "name": "Kicker", "settings": [{ "type": "text", "id": "text", "label": "Text", "default": "Our responsibility" }] },
+    {
+      "type": "heading", "name": "Heading",
+      "settings": [
+        { "type": "text", "id": "heading", "label": "Heading", "default": "Leave only footprints" },
+        { "type": "select", "id": "size", "label": "Size", "options": [{ "value": "lg", "label": "Large" }, { "value": "sm", "label": "Small" }], "default": "lg" }
+      ]
+    },
+    { "type": "text", "name": "Text", "settings": [{ "type": "richtext", "id": "text", "label": "Text", "default": "<p>The outdoors gives us everything. We build longer-lasting gear, choose lower-impact materials, and support the trails that take us farther.</p>" }] },
+    { "type": "benefits", "name": "List", "settings": [{ "type": "textarea", "id": "items", "label": "Items (one per line)", "default": "Repairable by design\nRecycled fabrics where it counts\n1% for the trails" }] },
+    { "type": "chips", "name": "Feature chips", "settings": [{ "type": "textarea", "id": "items", "label": "Chips (one per line)", "default": "Wind stability\nStorm protection\nFast setup" }] },
+    {
+      "type": "button", "name": "Button",
+      "settings": [
+        { "type": "text", "id": "label", "label": "Label", "default": "Our approach" },
+        { "type": "url", "id": "link", "label": "Link" },
+        { "type": "select", "id": "style", "label": "Style", "options": [{ "value": "accent", "label": "Pine" }, { "value": "solid", "label": "Orange" }, { "value": "outline", "label": "Outline" }, { "value": "link", "label": "Underlined link" }], "default": "accent" }
+      ]
+    },
+    { "type": "product", "name": "Featured product", "limit": 1, "settings": [{ "type": "product", "id": "product", "label": "Product" }] }
+  ],
+  "presets": [
+    { "name": "Image with text", "blocks": [{ "type": "kicker" }, { "type": "heading" }, { "type": "text" }, { "type": "button" }] },
+    {
+      "name": "Image with text — field notes",
+      "settings": { "layout": "split", "art": "tent", "texture": false, "color_scheme": "scheme-5" },
+      "blocks": [
+        { "type": "kicker", "settings": { "text": "Field notes · High country" } },
+        { "type": "heading", "settings": { "heading": "Tested where the trail gets tough", "size": "sm" } },
+        { "type": "text", "settings": { "text": "<p>We pitched it above treeline, where gusts roll in fast and weather shifts without warning. A confident, intuitive shelter makes the difference between watching the storm and worrying about it.</p>" } },
+        { "type": "chips" }
+      ]
+    },
+    {
+      "name": "Image with text — full bleed",
+      "settings": { "layout": "full", "color_scheme": "scheme-3" },
+      "blocks": [
+        { "type": "kicker", "settings": { "text": "Built to last" } },
+        { "type": "heading", "settings": { "heading": "Made to go further", "size": "sm" } },
+        { "type": "text", "settings": { "text": "<p>We select durable materials and repairable designs to keep dependable gear in the field.</p>" } },
+        { "type": "button", "settings": { "label": "Our approach", "style": "link" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

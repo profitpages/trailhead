@@ -1,0 +1,200 @@
+{
+  "sections": {
+    "banner": {
+      "type": "collection-hero",
+      "settings": {
+        "show_banner": true,
+        "use_collection_image": true,
+        "overlay": 85,
+        "banner_kicker": "Field-ready essentials",
+        "banner_heading": "Find your next wild",
+        "banner_text": "<p>Dependable gear for early starts, open trails, campfire dinners, and every weekend worth getting outside for.</p>",
+        "banner_button": "Shop the collection",
+        "banner_scheme": "scheme-5",
+        "kicker": "The collection",
+        "title": "Camping & hiking gear",
+        "text": "<p>From first light to final miles, this is hard-working equipment chosen for comfort, resilience, and a little more time beyond the trailhead.</p>",
+        "show_breadcrumb": true,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "chip_1": {
+          "type": "chip",
+          "settings": {
+            "label": "All gear"
+          }
+        },
+        "chip_2": {
+          "type": "chip",
+          "settings": {
+            "label": "Tents"
+          }
+        },
+        "chip_3": {
+          "type": "chip",
+          "settings": {
+            "label": "Packs"
+          }
+        },
+        "chip_4": {
+          "type": "chip",
+          "settings": {
+            "label": "Sleeping"
+          }
+        },
+        "chip_5": {
+          "type": "chip",
+          "settings": {
+            "label": "Cooking"
+          }
+        },
+        "chip_6": {
+          "type": "chip",
+          "settings": {
+            "label": "Lighting"
+          }
+        },
+        "chip_7": {
+          "type": "chip",
+          "settings": {
+            "label": "Apparel"
+          }
+        }
+      },
+      "block_order": [
+        "chip_1",
+        "chip_2",
+        "chip_3",
+        "chip_4",
+        "chip_5",
+        "chip_6",
+        "chip_7"
+      ]
+    },
+    "grid": {
+      "type": "main-collection",
+      "settings": {
+        "per_page": 12,
+        "columns": 4,
+        "columns_mobile": "2",
+        "load_more": true,
+        "enable_filters": true,
+        "filter_layout": "bar",
+        "open_filters": 2,
+        "enable_sorting": true,
+        "card_style": "field",
+        "image_ratio": "square",
+        "show_vendor": false,
+        "show_quick_add": true,
+        "filter_scheme": "scheme-2",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "promo_1": {
+          "type": "promo",
+          "settings": {
+            "position": 5,
+            "width": "full",
+            "kicker": "Trail notes",
+            "heading": "The best days start outside.",
+            "text": "<p>Route ideas, packing lists, and camp skills for turning a free weekend into a proper escape.</p>",
+            "link_label": "Explore trail guides",
+            "color_scheme": "scheme-5"
+          }
+        }
+      },
+      "block_order": [
+        "promo_1"
+      ]
+    },
+    "adventure": {
+      "type": "collection-tiles",
+      "settings": {
+        "kicker": "Choose your way out",
+        "heading": "Shop by adventure",
+        "link_label": "",
+        "columns": 3,
+        "shape": "landscape",
+        "show_count": false,
+        "texture": true,
+        "color_scheme": "scheme-5"
+      },
+      "blocks": {
+        "tile_1": {
+          "type": "tile",
+          "settings": {
+            "label": "Weekend camping"
+          }
+        },
+        "tile_2": {
+          "type": "tile",
+          "settings": {
+            "label": "Long-haul hiking"
+          }
+        },
+        "tile_3": {
+          "type": "tile",
+          "settings": {
+            "label": "Camp cooking"
+          }
+        }
+      },
+      "block_order": [
+        "tile_1",
+        "tile_2",
+        "tile_3"
+      ]
+    },
+    "statement": {
+      "type": "statement-strip",
+      "settings": {
+        "text": "<p>Made to go further, made to stay longer. We select durable materials and repairable designs to keep dependable gear in the field.</p>",
+        "link_label": "Our approach",
+        "icon": "none",
+        "color_scheme": "scheme-4"
+      }
+    },
+    "round_out": {
+      "type": "featured-products",
+      "settings": {
+        "kicker": "Good companions",
+        "heading": "Round out your kit",
+        "link_label": "View all",
+        "limit": 4,
+        "layout": "grid",
+        "columns": 4,
+        "columns_mobile": "2",
+        "panel": false,
+        "color_scheme": "scheme-1",
+        "card_style": "compact",
+        "image_ratio": "square",
+        "show_vendor": false,
+        "show_rating": false,
+        "show_badges": true,
+        "show_quick_add": true,
+        "show_secondary": true
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "inline",
+        "kicker": "From the field",
+        "heading": "Join the trail list",
+        "text": "<p>New arrivals, practical trail notes, and stories from the places worth going.</p>",
+        "button_label": "Sign me up",
+        "decor": false,
+        "color_scheme": "scheme-8",
+        "section_scheme": "scheme-7"
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "grid",
+    "adventure",
+    "statement",
+    "round_out",
+    "newsletter"
+  ]
+}

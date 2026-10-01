@@ -1,0 +1,180 @@
+{%- comment -%}
+  Trailhead product card. All data comes from Shopify; section options override theme defaults.
+  Styles: trail   (landscape image, badge + wishlist, rating, price + orange Quick add)
+          field   (type label, rating with count, price + stock, full-width pine Quick add)
+          kit     (rounded card, stars, serif title, outline full-width Quick add)
+          compact (square image, title, price + small Quick add)
+  Usage:
+    {% render 'product-card', product: product, style: 'trail', ratio: 'landscape',
+       show_vendor: nil, show_rating: nil, show_badges: nil, show_quick_add: nil,
+       show_secondary: nil, lazy: true, section_id: section.id, sizes: '...' %}
+  A placeholder card renders when product is blank (theme editor onboarding).
+{%- endcomment -%}
+{%- liquid
+  assign card_style = style | default: settings.card_style
+  assign card_ratio = ratio | default: settings.card_ratio
+  case card_ratio
+    when 'portrait'
+      assign ratio_value = 0.8
+    when 'square'
+      assign ratio_value = 1
+    when 'tall'
+      assign ratio_value = 0.75
+    else
+      assign ratio_value = 1.25
+  endcase
+
+  assign sv = settings.card_show_vendor
+  if show_vendor != nil
+    assign sv = show_vendor
+  endif
+  assign sr = settings.card_show_rating
+  if show_rating != nil
+    assign sr = show_rating
+  endif
+  assign sb = settings.card_show_badges
+  if show_badges != nil
+    assign sb = show_badges
+  endif
+  assign sq = settings.card_show_quick_add
+  if show_quick_add != nil
+    assign sq = show_quick_add
+  endif
+  assign s2 = settings.card_show_secondary
+  if show_secondary != nil
+    assign s2 = show_secondary
+  endif
+
+  assign img_sizes = sizes | default: '(min-width: 1100px) 25vw, (min-width: 750px) 33vw, 48vw'
+  assign load = 'lazy'
+  if lazy == false
+    assign load = 'eager'
+  endif
+  assign arts = 'tent,pack,boot,lantern,cookset,flask' | split: ','
+  assign art_i = product.id | default: 0 | modulo: 6
+  assign kind = product.metafields.custom.subtitle.value
+  if kind == blank and settings.card_show_type
+    assign kind = product.type
+  endif
+
+  assign qa_class = 'card__add card__add--ember'
+  case card_style
+    when 'field'
+      assign qa_class = 'card__add card__add--pine card__add--block'
+    when 'kit'
+      assign qa_class = 'card__add card__add--outline card__add--block'
+    when 'compact'
+      assign qa_class = 'card__add card__add--pine card__add--sm'
+  endcase
+
+  assign v = product.selected_or_first_available_variant
+  assign low = false
+  if v.inventory_management == 'shopify' and v.inventory_quantity > 0 and v.inventory_quantity <= 5
+    assign low = true
+  endif
+-%}
+
+{%- capture quick_add -%}
+  {%- if sq and product != blank -%}
+    {%- if product.available == false -%}
+      <button class="{{ qa_class }}" type="button" disabled>{{ 'products.sold_out' | t }}</button>
+    {%- elsif product.has_only_default_variant -%}
+      {%- assign card_form_id = 'card-' | append: section_id | append: '-' | append: product.id -%}
+      {%- form 'product', product, id: card_form_id, class: 'card__form', data-product-form: '', novalidate: 'novalidate' -%}
+        <input type="hidden" name="id" value="{{ v.id }}">
+        <button class="{{ qa_class }}" type="submit" name="add"><span>{{ 'products.quick_add' | t }}</span></button>
+      {%- endform -%}
+    {%- else -%}
+      <button class="{{ qa_class }}" type="button" data-quick-add="{{ product.url | split: '?' | first }}" aria-haspopup="dialog">
+        <span>{{ 'products.quick_add' | t }}</span>
+      </button>
+    {%- endif -%}
+  {%- endif -%}
+{%- endcapture -%}
+
+{%- capture price_html -%}
+  {%- if product != blank -%}
+    {%- render 'price', product: product -%}
+  {%- else -%}
+    <div class="price"><span class="price__now">{{ 18900 | money }}</span></div>
+  {%- endif -%}
+{%- endcapture -%}
+
+<article class="card card--{{ card_style }}" data-reveal>
+  <div class="card__media" style="--ratio: {{ ratio_value }};">
+    {%- if product != blank -%}
+      <a class="card__media-link" href="{{ product.url }}" tabindex="-1" aria-hidden="true">
+        {%- if product.featured_media -%}
+          {%- assign card_alt = product.featured_media.alt | default: product.title -%}
+          {{ product.featured_media | image_url: width: 900 | image_tag:
+            loading: load,
+            widths: '260, 360, 480, 640, 900',
+            sizes: img_sizes,
+            alt: card_alt,
+            class: 'card__img'
+          }}
+          {%- if s2 and product.media[1] -%}
+            {{ product.media[1] | image_url: width: 900 | image_tag:
+              loading: 'lazy',
+              widths: '260, 360, 480, 640, 900',
+              sizes: img_sizes,
+              alt: '',
+              class: 'card__img card__img--alt'
+            }}
+          {%- endif -%}
+        {%- else -%}
+          <div class="card__art">{%- render 'cosmetic-art', name: arts[art_i] -%}</div>
+        {%- endif -%}
+      </a>
+      {%- if sb -%}<div class="card__badges">{%- render 'badge', product: product -%}</div>{%- endif -%}
+      {%- unless card_style == 'compact' -%}{%- render 'wishlist-button', product: product, class: 'card__wish' -%}{%- endunless -%}
+    {%- else -%}
+      <div class="card__art">{%- render 'cosmetic-art', name: arts[art_i] -%}</div>
+    {%- endif -%}
+  </div>
+
+  <div class="card__info">
+    {%- if card_style == 'field' and kind != blank -%}<p class="card__kind">{{ kind | escape }}</p>{%- endif -%}
+    {%- if sv and product.vendor != blank -%}<p class="card__vendor">{{ product.vendor | escape }}</p>{%- endif -%}
+
+    {%- if sr and product != blank and card_style == 'trail' -%}
+      {%- render 'rating', product: product, show_count: true, size: 'sm', style: 'compact' -%}
+    {%- endif -%}
+    {%- if sr and product != blank and card_style == 'kit' -%}
+      {%- render 'rating', product: product, show_count: false, size: 'sm' -%}
+    {%- endif -%}
+
+    <h3 class="card__title">
+      {%- if product != blank -%}
+        <a class="card__link" href="{{ product.url }}">{{ product.title | escape }}</a>
+      {%- else -%}
+        {{ 'products.placeholder_title' | t }}
+      {%- endif -%}
+    </h3>
+
+    {%- if sr and product != blank and card_style == 'field' -%}
+      {%- render 'rating', product: product, show_count: true, size: 'sm' -%}
+    {%- endif -%}
+
+    {%- case card_style -%}
+      {%- when 'field' -%}
+        <div class="card__row">
+          {{ price_html }}
+          {%- if product != blank -%}
+            <span class="card__stock{% if low %} card__stock--low{% elsif product.available == false %} card__stock--out{% endif %}">
+              {%- if product.available == false -%}{{ 'products.sold_out' | t }}{%- elsif low -%}{{ 'products.low_stock_short' | t }}{%- else -%}{{ 'products.in_stock' | t }}{%- endif -%}
+            </span>
+          {%- endif -%}
+        </div>
+        <div class="card__foot card__foot--block">{{ quick_add }}</div>
+      {%- when 'kit' -%}
+        {{ price_html }}
+        <div class="card__foot card__foot--block">{{ quick_add }}</div>
+      {%- else -%}
+        <div class="card__foot">
+          {{ price_html }}
+          {{ quick_add }}
+        </div>
+    {%- endcase -%}
+  </div>
+</article>

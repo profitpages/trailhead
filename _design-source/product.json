@@ -1,0 +1,685 @@
+{
+ "accordion-care-copy": {
+  "text": "Always dry your tent completely before storage. Spot clean with water only, avoid detergents, and reapply water-repellent treatment as needed."
+ },
+ "v": {
+  "color": "#173d31",
+  "weight": "bold",
+  "size": 16.0
+ },
+ "accordion-care-title": {
+  "text": "Care instructions"
+ },
+ "accordion-included-copy": {
+  "text": "Tent body, waterproof rain fly, DAC-style aluminum poles, 10 stakes, repair sleeve, guy lines, and a compression stuff sack."
+ },
+ "accordion-included-title": {
+  "text": "What’s included"
+ },
+ "accordion-love-copy": {
+  "text": "The Summit Ridge balances storm protection with a liveable two-person layout. Its steep-wall architecture makes room for maps, layers, and the kind of long weather waits that become good stories."
+ },
+ "accordion-love-title": {
+  "text": "Why you’ll love it"
+ },
+ "accordion-shipping-copy": {
+  "text": "Orders over $75 ship free. Put it through its paces at home or on trail—unused gear may be returned within 30 days. We stand behind every seam."
+ },
+ "accordion-shipping-title": {
+  "text": "Shipping & returns"
+ },
+ "accordion-specs-copy": {
+  "text": "Trail weight: 1.85 kg. Packed size: 48 × 16 cm. Floor area: 2.8 m². Peak height: 108 cm. Rain fly: 20D ripstop nylon with 3,000 mm waterproof rating."
+ },
+ "accordion-specs-title": {
+  "text": "Specs"
+ },
+ "add-to-cart-button": {
+  "text": "Add to cart"
+ },
+ "announcement-bar": {
+  "bg": "#173d31"
+ },
+ "announcement-text": {
+  "text": "FREE SHIPPING ON ORDERS OVER $75 · GET OUT THERE"
+ },
+ "benefit-light-copy": {
+  "text": "More room for the route ahead, with a carry weight under two kilograms."
+ },
+ "benefit-light-title": {
+  "text": "Light to carry"
+ },
+ "benefit-repair-copy": {
+  "text": "Serviceable components and a repair sleeve keep good gear in the wild."
+ },
+ "benefit-repair-title": {
+  "text": "Repairable by design"
+ },
+ "benefit-setup-copy": {
+  "text": "An intuitive pole system gets camp sorted before the light is gone."
+ },
+ "benefit-setup-title": {
+  "text": "Fast setup"
+ },
+ "benefit-weather-copy": {
+  "text": "Storm-worthy fabrics and sealed seams when the forecast changes course."
+ },
+ "benefit-weather-title": {
+  "text": "Weather ready"
+ },
+ "benefits-kicker": {
+  "text": "THE BACKCOUNTRY STANDARD"
+ },
+ "benefits-section": {
+  "bg": "#173d31"
+ },
+ "benefits-title": {
+  "text": "Built for the backcountry."
+ },
+ "buy-now-button": {
+  "text": "Buy it now"
+ },
+ "camp-bag-add": {
+  "text": "Quick add"
+ },
+ "camp-bag-meta": {
+  "text": "★★★★★ · 4.8 (29)"
+ },
+ "camp-bag-name": {
+  "text": "Alpine Down Sleeping Bag"
+ },
+ "camp-bag-price": {
+  "text": "$249.00"
+ },
+ "camp-footprint-add": {
+  "text": "Quick add"
+ },
+ "camp-footprint-meta": {
+  "text": "★★★★★ · 4.8 (42)"
+ },
+ "camp-footprint-name": {
+  "text": "Summit Ridge Footprint"
+ },
+ "camp-footprint-price": {
+  "text": "$49.00"
+ },
+ "camp-lantern-add": {
+  "text": "Quick add"
+ },
+ "camp-lantern-meta": {
+  "text": "★★★★★ · 4.9 (51)"
+ },
+ "camp-lantern-name": {
+  "text": "Trailglow Lantern"
+ },
+ "camp-lantern-price": {
+  "text": "$44.00"
+ },
+ "camp-pad-add": {
+  "text": "Quick add"
+ },
+ "camp-pad-meta": {
+  "text": "★★★★★ · 4.7 (38)"
+ },
+ "camp-pad-name": {
+  "text": "Cloudrest Sleeping Pad"
+ },
+ "camp-pad-price": {
+  "text": "$129.00"
+ },
+ "camp-rail-kicker": {
+  "text": "ROUND OUT YOUR KIT"
+ },
+ "camp-rail-section": {
+  "bg": "#e9dfca"
+ },
+ "camp-rail-title": {
+  "text": "Complete your camp"
+ },
+ "cart-item-title": {
+  "text": "Trail gear added"
+ },
+ "cart-title": {
+  "text": "Your pack list"
+ },
+ "checkout-copy": {
+  "text": "This storefront prototype has prepared your Summit Ridge 2P Tent for checkout."
+ },
+ "checkout-title": {
+  "text": "Checkout ready"
+ },
+ "color-label": {
+  "text": "Colour"
+ },
+ "comparison-capacity-label": {
+  "text": "Capacity"
+ },
+ "comparison-capacity-one": {
+  "text": "1"
+ },
+ "comparison-capacity-summit": {
+  "text": "2"
+ },
+ "comparison-capacity-two": {
+  "text": "3"
+ },
+ "comparison-feature": {
+  "text": "COMPARE"
+ },
+ "comparison-kicker": {
+  "text": "CHOOSE YOUR SHELTER"
+ },
+ "comparison-option-one": {
+  "text": "Alpine Solo"
+ },
+ "comparison-option-two": {
+  "text": "Meadow 3P"
+ },
+ "comparison-rating-label": {
+  "text": "Waterproof rating"
+ },
+ "comparison-rating-one": {
+  "text": "3,000 mm"
+ },
+ "comparison-rating-summit": {
+  "text": "3,000 mm"
+ },
+ "comparison-rating-two": {
+  "text": "2,500 mm"
+ },
+ "comparison-section": {
+  "bg": "#e9dfca"
+ },
+ "comparison-setup-label": {
+  "text": "Setup time"
+ },
+ "comparison-setup-one": {
+  "text": "About 4 min"
+ },
+ "comparison-setup-summit": {
+  "text": "About 5 min"
+ },
+ "comparison-setup-two": {
+  "text": "About 7 min"
+ },
+ "comparison-summit": {
+  "text": "Summit Ridge 2P"
+ },
+ "comparison-title": {
+  "text": "Find your basecamp"
+ },
+ "comparison-use-label": {
+  "text": "Best use"
+ },
+ "comparison-use-one": {
+  "text": "Fast and light"
+ },
+ "comparison-use-summit": {
+  "text": "All-around trekking"
+ },
+ "comparison-use-two": {
+  "text": "Roomy basecamp"
+ },
+ "comparison-weight-label": {
+  "text": "Packed weight"
+ },
+ "comparison-weight-one": {
+  "text": "3.2 lb"
+ },
+ "comparison-weight-summit": {
+  "text": "4.8 lb"
+ },
+ "comparison-weight-two": {
+  "text": "6.1 lb"
+ },
+ "crumb-camping": {
+  "text": "Camping"
+ },
+ "crumb-current": {
+  "text": "Summit Ridge 2P Tent"
+ },
+ "crumb-home": {
+  "text": "Home"
+ },
+ "crumb-tents": {
+  "text": "Tents"
+ },
+ "drawer-checkout-button": {
+  "text": "Continue to checkout"
+ },
+ "faq-fit-answer": {
+  "text": "Yes. The two-person floor plan offers room for two sleepers and gear stored in the dual vestibules."
+ },
+ "faq-fit-question": {
+  "text": "Will two people fit comfortably?"
+ },
+ "faq-footprint-answer": {
+  "text": "Choose a footprint made specifically for the Summit Ridge 2P floor dimensions."
+ },
+ "faq-footprint-question": {
+  "text": "Which footprint fits this tent?"
+ },
+ "faq-kicker": {
+  "text": "GOOD TO KNOW"
+ },
+ "faq-returns-answer": {
+  "text": "Unused gear may be returned within 30 days. See the shipping and returns details above."
+ },
+ "faq-returns-question": {
+  "text": "What is the return policy?"
+ },
+ "faq-section": {
+  "bg": "#fffdf8"
+ },
+ "faq-setup-answer": {
+  "text": "The intuitive pole system is designed for a quick pitch; practice once at home before your trip."
+ },
+ "faq-setup-question": {
+  "text": "How long does setup take?"
+ },
+ "faq-title": {
+  "text": "Trail questions, answered"
+ },
+ "faq-weather-answer": {
+  "text": "The seam-sealed rain fly is rated to 3,000 mm. Stake and guy out the shelter fully when conditions turn."
+ },
+ "faq-weather-question": {
+  "text": "How does it handle rough weather?"
+ },
+ "feature-card": {
+  "bg": "#fffdf8"
+ },
+ "feature-card-title": {
+  "text": "TRAIL-READY, NO COMPROMISES"
+ },
+ "feature-packability": {
+  "text": "Lightweight, trail-ready packability"
+ },
+ "feature-poles": {
+  "text": "Quick-pitch aluminum pole architecture"
+ },
+ "feature-vestibules": {
+  "text": "Two vestibules for dry gear storage"
+ },
+ "feature-waterproof": {
+  "text": "Seam-sealed waterproof construction"
+ },
+ "field-test-copy": {
+  "text": "We pitched the Summit Ridge above treeline, where gusts roll in fast and weather shifts without warning. A confident, intuitive shelter makes the difference between watching the storm and worrying about it."
+ },
+ "field-test-kicker": {
+  "text": "FIELD NOTES · HIGH COUNTRY"
+ },
+ "field-test-section": {
+  "bg": "#173d31"
+ },
+ "field-test-title": {
+  "text": "Tested where the trail gets tough"
+ },
+ "field-tested-label": {
+  "text": "FIELD TESTED"
+ },
+ "footer-blurb": {
+  "text": "Hardworking goods for the wild places that keep calling."
+ },
+ "footer-brand": {
+  "text": "NORTHBOUND"
+ },
+ "footer-contact-copy": {
+  "text": "Questions from the trail? Our gear guides are here Monday–Friday."
+ },
+ "footer-contact-title": {
+  "text": "Say hello"
+ },
+ "footer-help-one": {
+  "text": "Shipping & returns"
+ },
+ "footer-help-three": {
+  "text": "Care & repair"
+ },
+ "footer-help-title": {
+  "text": "Help"
+ },
+ "footer-help-two": {
+  "text": "Trail reviews"
+ },
+ "footer-legal": {
+  "text": "© 2026 Northbound Supply Co. Built for long days outside."
+ },
+ "footer-shop-one": {
+  "text": "Camping gear"
+ },
+ "footer-shop-three": {
+  "text": "Outerwear"
+ },
+ "footer-shop-title": {
+  "text": "Shop"
+ },
+ "footer-shop-two": {
+  "text": "Hiking essentials"
+ },
+ "forest-swatch-text": {
+  "text": "Forest"
+ },
+ "gallery-caption": {
+  "text": "BUILT FOR THE WEATHER"
+ },
+ "gallery-frame": {
+  "bg": "#d8cfbb"
+ },
+ "material-recycled": {
+  "text": "Recycled ripstop"
+ },
+ "material-repair": {
+  "text": "Repair-ready"
+ },
+ "material-responsible": {
+  "text": "Responsible production"
+ },
+ "materials-copy": {
+  "text": "Durable recycled ripstop fabric stands up to seasons of use. Repairable components help keep good gear on the trail, while responsible production choices reduce unnecessary impact."
+ },
+ "materials-kicker": {
+  "text": "BUILT WITH INTENTION"
+ },
+ "materials-section": {
+  "bg": "#f7f3ea"
+ },
+ "materials-title": {
+  "text": "Made to go the distance"
+ },
+ "mobile-add-button": {
+  "text": "Add to cart"
+ },
+ "mobile-buy-copy": {
+  "text": "Free shipping over $75"
+ },
+ "mobile-camping": {
+  "text": "Camping"
+ },
+ "mobile-clothing": {
+  "text": "Clothing"
+ },
+ "mobile-guides": {
+  "text": "Guides"
+ },
+ "mobile-hiking": {
+  "text": "Hiking"
+ },
+ "mobile-price": {
+  "text": "$389.00"
+ },
+ "mobile-shop": {
+  "text": "Shop"
+ },
+ "nav-camping": {
+  "text": "Camping"
+ },
+ "nav-clothing": {
+  "text": "Clothing"
+ },
+ "nav-guides": {
+  "text": "Guides"
+ },
+ "nav-hiking": {
+  "text": "Hiking"
+ },
+ "nav-shop": {
+  "text": "Shop"
+ },
+ "newsletter-button": {
+  "text": "Sign me up"
+ },
+ "newsletter-copy": {
+  "text": "A useful dispatch from the outdoors, sent occasionally. No noise, just good reasons to get outside."
+ },
+ "newsletter-kicker": {
+  "text": "FIELD NOTES"
+ },
+ "newsletter-section": {
+  "bg": "#173d31"
+ },
+ "newsletter-success-text": {
+  "text": "You’re on the list. Watch your inbox for the next field note."
+ },
+ "newsletter-title": {
+  "text": "Routes, gear wisdom, and fresh air."
+ },
+ "product-price": {
+  "text": "$389.00"
+ },
+ "product-title": {
+  "text": "Summit Ridge 2P Tent"
+ },
+ "proof-setup-title": {
+  "text": "Fast setup"
+ },
+ "proof-storm-title": {
+  "text": "Storm protection"
+ },
+ "proof-wind-title": {
+  "text": "Wind stability"
+ },
+ "quantity-label": {
+  "text": "Quantity"
+ },
+ "rating-out-of": {
+  "text": "out of 5"
+ },
+ "rating-score": {
+  "text": "4.9"
+ },
+ "rating-summary": {
+  "bg": "#e9dfca"
+ },
+ "rating-summary-copy": {
+  "text": "Based on 126 trail reviews from hikers who have taken the Summit Ridge into real weather."
+ },
+ "related-cookset-add": {
+  "text": "Quick add"
+ },
+ "related-cookset-card": {
+  "bg": "#fffdf8"
+ },
+ "related-cookset-name": {
+  "text": "Ember Camp Cookset"
+ },
+ "related-cookset-price": {
+  "text": "$68.00"
+ },
+ "related-jacket-add": {
+  "text": "Quick add"
+ },
+ "related-jacket-card": {
+  "bg": "#fffdf8"
+ },
+ "related-jacket-name": {
+  "text": "Northline Insulated Jacket"
+ },
+ "related-jacket-price": {
+  "text": "$219.00"
+ },
+ "related-kicker": {
+  "text": "COMPLETE THE KIT"
+ },
+ "related-pack-add": {
+  "text": "Quick add"
+ },
+ "related-pack-card": {
+  "bg": "#fffdf8"
+ },
+ "related-pack-name": {
+  "text": "Trailhead 38L Pack"
+ },
+ "related-pack-price": {
+  "text": "$179.00"
+ },
+ "related-section": {
+  "bg": "#e9dfca"
+ },
+ "related-title": {
+  "text": "Keep moving after camp."
+ },
+ "review-count": {
+  "text": "4.9 · 126 trail reviews"
+ },
+ "review-form-label": {
+  "text": "Tell the trail community about your experience"
+ },
+ "review-one": {
+  "bg": "#fffdf8"
+ },
+ "review-one-author": {
+  "text": "Maya R. · Dharamshala"
+ },
+ "review-one-copy": {
+  "text": "Set up in a downpour near the treeline and woke up bone dry. The vestibules easily held two packs and muddy boots."
+ },
+ "review-one-date": {
+  "text": "14 Aug 2026"
+ },
+ "review-one-title": {
+  "text": "Dry through a wet mountain night"
+ },
+ "review-submit-button": {
+  "text": "Submit review"
+ },
+ "review-success-text": {
+  "text": "Thanks—your review has been received for the trail community."
+ },
+ "review-three": {
+  "bg": "#fffdf8"
+ },
+ "review-three-author": {
+  "text": "Elena K. · Kathmandu"
+ },
+ "review-three-copy": {
+  "text": "Light enough to split with my partner, sturdy enough for windy ridges. It has become the first thing we pack."
+ },
+ "review-three-date": {
+  "text": "21 May 2026"
+ },
+ "review-three-title": {
+  "text": "Worth every gram"
+ },
+ "review-two": {
+  "bg": "#fffdf8"
+ },
+ "review-two-author": {
+  "text": "Arjun P. · Manali"
+ },
+ "review-two-copy": {
+  "text": "The colour-coded corners make this tent refreshingly simple after a long day hiking. Enough shoulder room for two adults."
+ },
+ "review-two-date": {
+  "text": "02 Jul 2026"
+ },
+ "review-two-title": {
+  "text": "Smart layout, quick pitch"
+ },
+ "reviews-kicker": {
+  "text": "FROM THE TRAIL"
+ },
+ "reviews-title": {
+  "text": "Trusted beyond the trailhead."
+ },
+ "sand-swatch-text": {
+  "text": "Sand"
+ },
+ "shipping-reassurance": {
+  "text": "Free shipping over $75 · 30-day trail-tested returns"
+ },
+ "site-footer": {
+  "bg": "#102a21"
+ },
+ "site-header": {
+  "bg": "#f7f3ea"
+ },
+ "spec-kicker": {
+  "text": "FIELD SPECS"
+ },
+ "spec-packed": {
+  "bg": "#f7f3ea"
+ },
+ "spec-packed-label": {
+  "text": "Packed size"
+ },
+ "spec-packed-value": {
+  "text": "19 x 7 in"
+ },
+ "spec-season": {
+  "bg": "#f7f3ea"
+ },
+ "spec-season-label": {
+  "text": "Season"
+ },
+ "spec-season-value": {
+  "text": "3"
+ },
+ "spec-sleeps": {
+  "bg": "#f7f3ea"
+ },
+ "spec-sleeps-label": {
+  "text": "Sleeps"
+ },
+ "spec-sleeps-value": {
+  "text": "2"
+ },
+ "spec-strip": {
+  "bg": "#fffdf8"
+ },
+ "spec-title": {
+  "text": "Tent at a glance"
+ },
+ "spec-waterproof": {
+  "bg": "#f7f3ea"
+ },
+ "spec-waterproof-label": {
+  "text": "Waterproof rating"
+ },
+ "spec-waterproof-value": {
+  "text": "3,000 mm"
+ },
+ "spec-weight": {
+  "bg": "#f7f3ea"
+ },
+ "spec-weight-label": {
+  "text": "Trail weight"
+ },
+ "spec-weight-value": {
+  "text": "4.8 lb"
+ },
+ "stock-note": {
+  "text": "In stock · ships in 1–2 business days"
+ },
+ "trail-caption-four": {
+  "text": "The long way to sunrise"
+ },
+ "trail-caption-one": {
+  "text": "First light at the lake"
+ },
+ "trail-caption-three": {
+  "text": "A shelter under the stars"
+ },
+ "trail-caption-two": {
+  "text": "Miles before camp"
+ },
+ "trail-gallery-kicker": {
+  "text": "FIELD STORIES"
+ },
+ "trail-gallery-section": {
+  "bg": "#f7f3ea"
+ },
+ "trail-gallery-title": {
+  "text": "Out there with Summit Ridge"
+ },
+ "value-proposition": {
+  "text": "A weatherproof home base for two—engineered to disappear in your pack and stand up when the weather turns."
+ },
+ "wordmark": {
+  "text": "NORTHBOUND"
+ },
+ "write-review-button": {
+  "text": "Write a review"
+ }
+}

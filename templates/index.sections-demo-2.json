@@ -1,0 +1,875 @@
+{
+  "sections": {
+    "slideshow": {
+      "type": "slideshow",
+      "settings": {
+        "label": "Featured adventures",
+        "autoplay": true,
+        "interval": 6
+      },
+      "blocks": {
+        "slide_1": {
+          "type": "slide",
+          "settings": {
+            "kicker": "New season",
+            "heading": "Built for the wild",
+            "text": "<p>Dependable gear for weekends outside and big miles ahead.</p>",
+            "button_label": "Shop now",
+            "art": "serum",
+            "tone": "blush",
+            "art_left": false,
+            "color_scheme": "scheme-1",
+            "badge": "New · Summit Ridge"
+          }
+        },
+        "slide_2": {
+          "type": "slide",
+          "settings": {
+            "kicker": "Sleep systems",
+            "heading": "Sleep warm, wake up wild.",
+            "text": "<p>Dependable gear for weekends outside and big miles ahead.</p>",
+            "button_label": "Shop now",
+            "art": "jar",
+            "tone": "lilac",
+            "art_left": true,
+            "color_scheme": "scheme-3"
+          }
+        },
+        "slide_3": {
+          "type": "slide",
+          "settings": {
+            "kicker": "Camp kitchen",
+            "heading": "Dinner with a view.",
+            "text": "<p>Dependable gear for weekends outside and big miles ahead.</p>",
+            "button_label": "Shop now",
+            "art": "compact",
+            "tone": "peach",
+            "art_left": false,
+            "color_scheme": "scheme-4"
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2",
+        "slide_3"
+      ]
+    },
+    "marquee": {
+      "type": "marquee",
+      "settings": {
+        "label": "Brand promises",
+        "separator": "sparkle",
+        "serif": true,
+        "speed": 40,
+        "direction": "left",
+        "color_scheme": "scheme-4"
+      },
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "text": "Dermatologist tested"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "text": "Repairable by design"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "text": "Cruelty-free, always"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "text": "Two samples with every order"
+          }
+        },
+        "item_5": {
+          "type": "item",
+          "settings": {
+            "text": "Recyclable glass"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5"
+      ]
+    },
+    "spotlight": {
+      "type": "featured-product",
+      "settings": {
+        "kicker": "Hero product",
+        "heading": "The one everyone asks about.",
+        "sticker": "Cult favourite",
+        "show_description": true,
+        "color_scheme": "scheme-2",
+        "product": "construct-race-kit-for-kids"
+      }
+    },
+    "look": {
+      "type": "shop-the-look",
+      "settings": {
+        "frame": "corner",
+        "image_right": false,
+        "kicker": "Shop the camp",
+        "heading": "Camp, fully kitted.",
+        "text": "<p>Tap a point on the photo to see the gear in this camp.</p>",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "hotspot_1": {
+          "type": "hotspot",
+          "settings": {
+            "x": 34,
+            "y": 38
+          }
+        },
+        "hotspot_2": {
+          "type": "hotspot",
+          "settings": {
+            "x": 62,
+            "y": 56
+          }
+        },
+        "hotspot_3": {
+          "type": "hotspot",
+          "settings": {
+            "x": 46,
+            "y": 76
+          }
+        }
+      },
+      "block_order": [
+        "hotspot_1",
+        "hotspot_2",
+        "hotspot_3"
+      ]
+    },
+    "ampm": {
+      "type": "am-pm-ritual",
+      "settings": {
+        "kicker": "Pack lists",
+        "heading": "What goes in the pack.",
+        "am_title": "Day hike",
+        "am_text": "Light, fast and ready for changing weather.",
+        "am_scheme": "scheme-2",
+        "pm_title": "Overnight",
+        "pm_text": "Everything for a warm, dry night under the stars.",
+        "pm_scheme": "scheme-6",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "period": "am",
+            "label": "Carry"
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "period": "am",
+            "label": "Layer"
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "period": "am",
+            "label": "Hydrate"
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "period": "pm",
+            "label": "Shelter"
+          }
+        },
+        "step_5": {
+          "type": "step",
+          "settings": {
+            "period": "pm",
+            "label": "Sleep"
+          }
+        },
+        "step_6": {
+          "type": "step",
+          "settings": {
+            "period": "pm",
+            "label": "Cook"
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4",
+        "step_5",
+        "step_6"
+      ]
+    },
+    "collage": {
+      "type": "collage",
+      "settings": {
+        "kicker": "The edit",
+        "heading": "Everything for the long way around.",
+        "layout": "left",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "image_1": {
+          "type": "image",
+          "settings": {
+            "kicker": "New season",
+            "title": "The high country edit",
+            "link_label": "Discover"
+          }
+        },
+        "product_2": {
+          "type": "product",
+          "settings": {
+            "kicker": "Best seller",
+            "link_label": "Shop now"
+          }
+        },
+        "collection_3": {
+          "type": "collection",
+          "settings": {
+            "kicker": "Collection",
+            "link_label": "Explore",
+            "title": "Camp kitchen"
+          }
+        }
+      },
+      "block_order": [
+        "image_1",
+        "product_2",
+        "collection_3"
+      ]
+    },
+    "timeline": {
+      "type": "timeline",
+      "settings": {
+        "kicker": "Our journey",
+        "heading": "From a garage workbench to the backcountry.",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "milestone_1": {
+          "type": "milestone",
+          "settings": {
+            "year": "2019",
+            "title": "The first tent",
+            "text": "One shelter, hand-built and tested on local trails."
+          }
+        },
+        "milestone_2": {
+          "type": "milestone",
+          "settings": {
+            "year": "2021",
+            "title": "The kit grows",
+            "text": "Packs, layers and a camp kitchen join the tent."
+          }
+        },
+        "milestone_3": {
+          "type": "milestone",
+          "settings": {
+            "year": "2023",
+            "title": "Repair programme",
+            "text": "Lifetime repairs launch for every product."
+          }
+        },
+        "milestone_4": {
+          "type": "milestone",
+          "settings": {
+            "year": "Today",
+            "title": "Out there",
+            "text": "Field-tested gear for wherever the map pulls you."
+          }
+        }
+      },
+      "block_order": [
+        "milestone_1",
+        "milestone_2",
+        "milestone_3",
+        "milestone_4"
+      ]
+    },
+    "consult": {
+      "type": "consultation",
+      "settings": {
+        "image_right": false,
+        "caption": "Free, by appointment.",
+        "kicker": "Visit the shop",
+        "heading": "Book a gear fitting.",
+        "text": "<p>Thirty minutes with a trail specialist — in store or by video — to dial in packs, boots and layers for your next trip.</p>",
+        "button_label": "Book a time",
+        "button2_label": "Get directions",
+        "color_scheme": "scheme-5"
+      },
+      "blocks": {
+        "detail_1": {
+          "type": "detail",
+          "settings": {
+            "icon": "clock",
+            "label": "Hours",
+            "value": "<p>Tuesday – Saturday, 10am – 6pm</p>"
+          }
+        },
+        "detail_2": {
+          "type": "detail",
+          "settings": {
+            "icon": "user",
+            "label": "The shop",
+            "value": "<p>Add your studio address here</p>"
+          }
+        },
+        "detail_3": {
+          "type": "detail",
+          "settings": {
+            "icon": "mail",
+            "label": "Questions",
+            "value": "<p>hello@yourstore.com</p>"
+          }
+        }
+      },
+      "block_order": [
+        "detail_1",
+        "detail_2",
+        "detail_3"
+      ]
+    },
+    "founder": {
+      "type": "founder-note",
+      "settings": {
+        "image_right": false,
+        "kicker": "A note from our founder",
+        "text": "<p>We started Trailhead after one too many trips cut short by gear that gave up first. Everything we make is tested where it counts — out there, in real weather — so you can stay out longer.</p>",
+        "signature": "See you out there,",
+        "name": "Your name, Founder",
+        "button_label": "Our story",
+        "color_scheme": "scheme-4"
+      }
+    },
+    "best_for": {
+      "type": "skin-types",
+      "settings": {
+        "kicker": "Made for",
+        "heading": "Best for every kind of outing.",
+        "use_metafield": true,
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "type_1": {
+          "type": "type",
+          "settings": {
+            "icon": "drop",
+            "label": "Dry",
+            "text": "Craves cushion"
+          }
+        },
+        "type_2": {
+          "type": "type",
+          "settings": {
+            "icon": "sun",
+            "label": "Oily",
+            "text": "Needs balance"
+          }
+        },
+        "type_3": {
+          "type": "type",
+          "settings": {
+            "icon": "leaf",
+            "label": "Combination",
+            "text": "Wants both"
+          }
+        },
+        "type_4": {
+          "type": "type",
+          "settings": {
+            "icon": "heart",
+            "label": "Alpine",
+            "text": "Loves gentle"
+          }
+        },
+        "type_5": {
+          "type": "type",
+          "settings": {
+            "icon": "sparkle",
+            "label": "Normal",
+            "text": "Keeps it simple"
+          }
+        }
+      },
+      "block_order": [
+        "type_1",
+        "type_2",
+        "type_3",
+        "type_4",
+        "type_5"
+      ]
+    },
+    "quiz": {
+      "type": "skin-quiz",
+      "settings": {
+        "kicker": "Gear finder",
+        "heading": "Find your gear in three taps.",
+        "text": "<p>Tell us about your trip and we'll narrow the shelf for you.</p>",
+        "q_skin": "What kind of trip?",
+        "q_concern": "What would you love to change?",
+        "q_budget": "What's your budget?",
+        "done_heading": "Your edit is ready.",
+        "button_label": "See my gear",
+        "color_scheme": "scheme-3",
+        "section_scheme": "scheme-1"
+      },
+      "blocks": {
+        "skin_1": {
+          "type": "skin",
+          "settings": {
+            "label": "Dry",
+            "note": "Tight, craves comfort",
+            "icon": "drop",
+            "param": "filter.p.m.custom.skin_type=Dry"
+          }
+        },
+        "skin_2": {
+          "type": "skin",
+          "settings": {
+            "label": "Oily",
+            "note": "Shiny by midday",
+            "icon": "sun",
+            "param": "filter.p.m.custom.skin_type=Oily"
+          }
+        },
+        "skin_3": {
+          "type": "skin",
+          "settings": {
+            "label": "Combination",
+            "note": "A bit of both",
+            "icon": "leaf",
+            "param": "filter.p.m.custom.skin_type=Combination"
+          }
+        },
+        "skin_4": {
+          "type": "skin",
+          "settings": {
+            "label": "Alpine",
+            "note": "Reacts easily",
+            "icon": "heart",
+            "param": "filter.p.m.custom.skin_type=Sensitive"
+          }
+        },
+        "concern_5": {
+          "type": "concern",
+          "settings": {
+            "label": "Dullness",
+            "icon": "sun",
+            "param": "filter.p.product_type=Serum"
+          }
+        },
+        "concern_6": {
+          "type": "concern",
+          "settings": {
+            "label": "Fine lines",
+            "icon": "sparkle",
+            "param": "filter.p.product_type=Treatment"
+          }
+        },
+        "concern_7": {
+          "type": "concern",
+          "settings": {
+            "label": "Winter",
+            "icon": "drop",
+            "param": "filter.p.product_type=Moisturiser"
+          }
+        },
+        "concern_8": {
+          "type": "concern",
+          "settings": {
+            "label": "Breakouts",
+            "icon": "leaf",
+            "param": "filter.p.product_type=Cleanser"
+          }
+        },
+        "budget_9": {
+          "type": "budget",
+          "settings": {
+            "label": "Under $40",
+            "icon": "tag",
+            "param": "filter.v.price.lte=40"
+          }
+        },
+        "budget_10": {
+          "type": "budget",
+          "settings": {
+            "label": "Under $80",
+            "icon": "gift",
+            "param": "filter.v.price.lte=80"
+          }
+        },
+        "budget_11": {
+          "type": "budget",
+          "settings": {
+            "label": "Treat myself",
+            "icon": "sparkle",
+            "param": "filter.v.price.gte=80"
+          }
+        }
+      },
+      "block_order": [
+        "skin_1",
+        "skin_2",
+        "skin_3",
+        "skin_4",
+        "concern_5",
+        "concern_6",
+        "concern_7",
+        "concern_8",
+        "budget_9",
+        "budget_10",
+        "budget_11"
+      ]
+    },
+    "routine": {
+      "type": "routine",
+      "settings": {
+        "kicker": "Complete your kit",
+        "heading": "Shelter, sleep, cook.",
+        "text": "<p>The three pieces that make any night out comfortable — added to your cart together.</p>",
+        "bundle_kicker": "The full kit",
+        "bundle_title": "Take the whole routine home.",
+        "button_label": "Add the routine",
+        "bundle_scheme": "scheme-6",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "label": "Cleanse",
+            "use_current": false
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "label": "Treat",
+            "use_current": true
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "label": "Moisturize",
+            "use_current": false
+          }
+        },
+        "step_4": {
+          "type": "step",
+          "settings": {
+            "label": "Protect",
+            "use_current": false
+          }
+        }
+      },
+      "block_order": [
+        "step_1",
+        "step_2",
+        "step_3",
+        "step_4"
+      ]
+    },
+    "promos": {
+      "type": "promo-banner",
+      "settings": {
+        "kicker": "Chosen for you",
+        "heading": "A little more to love",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "promo_1": {
+          "type": "promo",
+          "settings": {
+            "layout": "side",
+            "kicker": "New season",
+            "heading": "Fresh layers for shoulder season.",
+            "link_label": "Shop layers",
+            "color_scheme": "scheme-5"
+          }
+        },
+        "promo_2": {
+          "type": "promo",
+          "settings": {
+            "layout": "side",
+            "kicker": "After dark",
+            "heading": "The evening edit, rich in replenishment.",
+            "link_label": "Explore night care",
+            "color_scheme": "scheme-3"
+          }
+        }
+      },
+      "block_order": [
+        "promo_1",
+        "promo_2"
+      ]
+    },
+    "video": {
+      "type": "video",
+      "settings": {
+        "kicker": "Field footage",
+        "heading": "Watch it pitch in the wind.",
+        "full_width": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "vrev": {
+      "type": "video-reviews",
+      "settings": {
+        "kicker": "#OutWithTrailhead",
+        "heading": "Seen on the trail.",
+        "text": "<p>Real routines from our community — tap to play.</p>",
+        "autoplay": true,
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "video_1": {
+          "type": "video",
+          "settings": {
+            "handle": "@yourcustomer",
+            "quote": "Three days of rain, bone dry inside."
+          }
+        },
+        "video_2": {
+          "type": "video",
+          "settings": {
+            "handle": "@yourcustomer",
+            "quote": "Pitched it in five minutes flat."
+          }
+        },
+        "video_3": {
+          "type": "video",
+          "settings": {
+            "handle": "@yourcustomer",
+            "quote": "Sunrise from the summit."
+          }
+        },
+        "video_4": {
+          "type": "video",
+          "settings": {
+            "handle": "@yourcustomer",
+            "quote": "My go-to for every overnight."
+          }
+        },
+        "video_5": {
+          "type": "video",
+          "settings": {
+            "handle": "@yourcustomer"
+          }
+        }
+      },
+      "block_order": [
+        "video_1",
+        "video_2",
+        "video_3",
+        "video_4",
+        "video_5"
+      ]
+    },
+    "countdown": {
+      "type": "countdown",
+      "settings": {
+        "end_date": "2026-12-24",
+        "end_time": "23:59",
+        "when_expired": "hide",
+        "expired_text": "This sale has ended — new gear drops soon.",
+        "kicker": "End of season",
+        "heading": "Trail sale, for a few days only.",
+        "text": "<p>Season-end savings on shelters, packs and layers.</p>",
+        "button_label": "Shop the sale",
+        "color_scheme": "scheme-7",
+        "section_scheme": "scheme-1"
+      }
+    },
+    "ugc": {
+      "type": "shoppable-gallery",
+      "settings": {
+        "kicker": "#OutWithTrailhead",
+        "heading": "On real shelves, in real light.",
+        "text": "<p>Tap a moment to shop the gear behind it.</p>",
+        "link_label": "Follow along",
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "photo_1": {
+          "type": "photo",
+          "settings": {
+            "handle": "@maya.glows"
+          }
+        },
+        "photo_2": {
+          "type": "photo",
+          "settings": {
+            "handle": "@anika.skin"
+          }
+        },
+        "photo_3": {
+          "type": "photo",
+          "settings": {
+            "handle": "@leena.rituals"
+          }
+        },
+        "photo_4": {
+          "type": "photo",
+          "settings": {
+            "handle": "@shelfie.daily"
+          }
+        },
+        "photo_5": {
+          "type": "photo",
+          "settings": {
+            "handle": "@softmorningrituals"
+          }
+        }
+      },
+      "block_order": [
+        "photo_1",
+        "photo_2",
+        "photo_3",
+        "photo_4",
+        "photo_5"
+      ]
+    },
+    "logos": {
+      "type": "logo-list",
+      "settings": {
+        "heading": "As seen on the trail",
+        "mono": true,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "logo_1": {
+          "type": "logo",
+          "settings": {
+            "name": "Backcountry Weekly",
+            "quote": "The tent we keep recommending."
+          }
+        },
+        "logo_2": {
+          "type": "logo",
+          "settings": {
+            "name": "Outside Notes",
+            "quote": "Quietly brilliant."
+          }
+        },
+        "logo_3": {
+          "type": "logo",
+          "settings": {
+            "name": "Gear Review",
+            "quote": "Built like it means it."
+          }
+        },
+        "logo_4": {
+          "type": "logo",
+          "settings": {
+            "name": "Summit Daily",
+            "quote": "A modern classic."
+          }
+        }
+      },
+      "block_order": [
+        "logo_1",
+        "logo_2",
+        "logo_3",
+        "logo_4"
+      ]
+    },
+    "richtext": {
+      "type": "rich-text",
+      "settings": {
+        "alignment": "center",
+        "width": 800,
+        "card": false,
+        "color_scheme": "scheme-3",
+        "section_scheme": "scheme-1"
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "text": "Our philosophy"
+          }
+        },
+        "heading_2": {
+          "type": "heading",
+          "settings": {
+            "heading": "Fewer, better things for the outdoors.",
+            "size": "section"
+          }
+        },
+        "text_3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We make fewer, better things: gear you can repair, trust in bad weather, and keep for years.</p>"
+          }
+        },
+        "signature_4": {
+          "type": "signature",
+          "settings": {
+            "text": "— The studio"
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "heading_2",
+        "text_3",
+        "signature_4"
+      ]
+    },
+    "custom": {
+      "type": "custom-liquid",
+      "settings": {
+        "contain": true,
+        "no_padding": false,
+        "color_scheme": "scheme-1",
+        "custom_liquid": "<div class='panel-card' style='text-align:center'><p class='kicker'>Custom Liquid</p><p>Rendered at {{ 'now' | date: '%H:%M' }}</p></div>"
+      }
+    }
+  },
+  "order": [
+    "slideshow",
+    "marquee",
+    "spotlight",
+    "look",
+    "ampm",
+    "collage",
+    "timeline",
+    "consult",
+    "founder",
+    "best_for",
+    "quiz",
+    "routine",
+    "promos",
+    "video",
+    "vrev",
+    "countdown",
+    "ugc",
+    "logos",
+    "richtext",
+    "custom"
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {
+        "show_breadcrumb": true,
+        "enable_zoom": true,
+        "sticky_bar": true,
+        "color_scheme": "scheme-1",
+        "media_badge": "Built for the weather"
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "show_save": false,
+            "show_share": true,
+            "text": ""
+          }
+        },
+        "title_2": {
+          "type": "title",
+          "settings": {
+            "show_vendor": false
+          }
+        },
+        "rating_3": {
+          "type": "rating",
+          "settings": {}
+        },
+        "price_4": {
+          "type": "price",
+          "settings": {
+            "show_stock": false
+          }
+        },
+        "description_5": {
+          "type": "description",
+          "settings": {
+            "words": 25
+          }
+        },
+        "highlight_card_6": {
+          "type": "highlight_card",
+          "settings": {
+            "heading": "Trail-ready, no compromises",
+            "items": "Seam-sealed waterproof construction\nQuick-pitch aluminum pole architecture\nTwo vestibules for dry gear storage\nLightweight, trail-ready packability"
+          }
+        },
+        "variant_picker_7": {
+          "type": "variant_picker",
+          "settings": {}
+        },
+        "buy_buttons_8": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_buy_now": true,
+            "show_wishlist": false,
+            "qty_note": "ships in 1–2 business days"
+          }
+        },
+        "shipping_note_9": {
+          "type": "shipping_note",
+          "settings": {
+            "text": "Free shipping over $75 · 30-day trail-tested returns",
+            "style": "line",
+            "icon": "gift",
+            "color_scheme": "scheme-4"
+          }
+        },
+        "collapsible_10": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Why you'll love it",
+            "source": "description"
+          }
+        },
+        "collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Specs",
+            "source": "custom",
+            "content": "<p>Connect your specs metafield here with the dynamic-source button.</p>"
+          }
+        },
+        "collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "What's included",
+            "source": "custom",
+            "content": "<p>Connect the custom.included metafield.</p>"
+          }
+        },
+        "collapsible_13": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Shipping & returns",
+            "source": "custom",
+            "content": "<p>Free shipping over $75. 30-day trail-tested returns.</p>"
+          }
+        },
+        "collapsible_14": {
+          "type": "collapsible",
+          "settings": {
+            "heading": "Care instructions",
+            "source": "custom",
+            "content": "<p>Connect the custom.care metafield.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "title_2",
+        "rating_3",
+        "price_4",
+        "description_5",
+        "highlight_card_6",
+        "variant_picker_7",
+        "buy_buttons_8",
+        "shipping_note_9",
+        "collapsible_10",
+        "collapsible_11",
+        "collapsible_12",
+        "collapsible_13",
+        "collapsible_14"
+      ]
+    },
+    "standard": {
+      "type": "benefits",
+      "settings": {
+        "kicker": "The backcountry standard",
+        "heading": "Built for the backcountry.",
+        "style": "standard",
+        "columns": 4,
+        "texture": true,
+        "color_scheme": "scheme-2",
+        "section_scheme": "scheme-5"
+      },
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "rain",
+            "title": "Weather ready",
+            "text": "<p>Storm-worthy fabrics and sealed seams when the forecast changes course.</p>"
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "timer",
+            "title": "Fast setup",
+            "text": "<p>An intuitive pole system gets camp sorted before the light is gone.</p>"
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "backpack",
+            "title": "Light to carry",
+            "text": "<p>More room for the route ahead, with a carry weight under two kilograms.</p>"
+          }
+        },
+        "benefit_4": {
+          "type": "benefit",
+          "settings": {
+            "icon": "wrench",
+            "title": "Repairable by design",
+            "text": "<p>Serviceable components and a repair sleeve keep good gear in the wild.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3",
+        "benefit_4"
+      ]
+    },
+    "reviews": {
+      "type": "reviews",
+      "settings": {
+        "kicker": "From the trail",
+        "heading": "Trusted beyond the trailhead.",
+        "write_label": "Write a review",
+        "color_scheme": "scheme-1"
+      }
+    },
+    "complete_kit": {
+      "type": "product-recommendations",
+      "settings": {
+        "intent": "related",
+        "kicker": "Complete the kit",
+        "heading": "Keep moving after camp.",
+        "limit": 3,
+        "columns": 3,
+        "layout": "grid",
+        "card_style": "kit",
+        "color_scheme": "scheme-3"
+      }
+    },
+    "specs": {
+      "type": "spec-tiles",
+      "settings": {
+        "kicker": "Field specs",
+        "heading": "At a glance",
+        "use_product_title": false,
+        "heading_suffix": "at a glance",
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "spec_1": {
+          "type": "spec",
+          "settings": {
+            "label": "Trail weight",
+            "value": "<p>4.8 lb</p>",
+            "icon": "none"
+          }
+        },
+        "spec_2": {
+          "type": "spec",
+          "settings": {
+            "label": "Sleeps",
+            "value": "<p>2</p>",
+            "icon": "none"
+          }
+        },
+        "spec_3": {
+          "type": "spec",
+          "settings": {
+            "label": "Packed size",
+            "value": "<p>19 x 7 in</p>",
+            "icon": "none"
+          }
+        },
+        "spec_4": {
+          "type": "spec",
+          "settings": {
+            "label": "Waterproof rating",
+            "value": "<p>3,000 mm</p>",
+            "icon": "none"
+          }
+        },
+        "spec_5": {
+          "type": "spec",
+          "settings": {
+            "label": "Season",
+            "value": "<p>3</p>",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "spec_1",
+        "spec_2",
+        "spec_3",
+        "spec_4",
+        "spec_5"
+      ]
+    },
+    "field_notes": {
+      "type": "story",
+      "settings": {
+        "layout": "split",
+        "image_right": false,
+        "art": "tent",
+        "texture": false,
+        "color_scheme": "scheme-5",
+        "panel_scheme": "scheme-3"
+      },
+      "blocks": {
+        "kicker_1": {
+          "type": "kicker",
+          "settings": {
+            "text": "Field notes · High country"
+          }
+        },
+        "heading_2": {
+          "type": "heading",
+          "settings": {
+            "heading": "Tested where the trail gets tough",
+            "size": "sm"
+          }
+        },
+        "text_3": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We pitched it above treeline, where gusts roll in fast and weather shifts without warning. A confident, intuitive shelter makes the difference between watching the storm and worrying about it.</p>"
+          }
+        },
+        "chips_4": {
+          "type": "chips",
+          "settings": {
+            "items": "Wind stability\nStorm protection\nFast setup"
+          }
+        }
+      },
+      "block_order": [
+        "kicker_1",
+        "heading_2",
+        "text_3",
+        "chips_4"
+      ]
+    },
+    "intention": {
+      "type": "benefits",
+      "settings": {
+        "kicker": "Built with intention",
+        "heading": "Made to go the distance",
+        "style": "cards",
+        "columns": 3,
+        "texture": false,
+        "color_scheme": "scheme-2",
+        "section_scheme": "scheme-1"
+      },
+      "blocks": {
+        "benefit_1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "recycle",
+            "title": "Recycled ripstop",
+            "text": "<p>Durable recycled fabric that stands up to seasons of use.</p>"
+          }
+        },
+        "benefit_2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "wrench",
+            "title": "Repair-ready",
+            "text": "<p>Replaceable parts keep good gear on the trail.</p>"
+          }
+        },
+        "benefit_3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "leaf",
+            "title": "Responsible production",
+            "text": "<p>Production choices that reduce unnecessary impact.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "benefit_1",
+        "benefit_2",
+        "benefit_3"
+      ]
+    },
+    "compare": {
+      "type": "comparison-table",
+      "settings": {
+        "kicker": "Choose your shelter",
+        "heading": "Find your basecamp",
+        "rows": "Capacity\nPacked weight\nWaterproof rating\nSetup time\nBest use",
+        "flag": "Most popular",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "values": "2\n4.8 lb\n3,000 mm\nAbout 5 min\nAll-around trekking",
+            "highlight": false,
+            "title": "Summit Ridge 2P"
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "values": "1\n3.2 lb\n3,000 mm\nAbout 4 min\nFast and light",
+            "highlight": true,
+            "title": "Alpine Solo"
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "values": "3\n6.1 lb\n2,500 mm\nAbout 7 min\nRoomy basecamp",
+            "highlight": false,
+            "title": "Meadow 3P"
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3"
+      ]
+    },
+    "field_stories": {
+      "type": "multicolumn",
+      "settings": {
+        "kicker": "Field stories",
+        "heading": "Out there with our gear",
+        "heading_align": "left",
+        "style": "open",
+        "shape": "portrait",
+        "columns": 4,
+        "text_align": "left",
+        "swipe": true,
+        "color_scheme": "scheme-1"
+      },
+      "blocks": {
+        "column_1": {
+          "type": "column",
+          "settings": {
+            "icon": "sparkle",
+            "title": "First light at the lake",
+            "text": "",
+            "link_label": ""
+          }
+        },
+        "column_2": {
+          "type": "column",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Miles before camp",
+            "text": "",
+            "link_label": ""
+          }
+        },
+        "column_3": {
+          "type": "column",
+          "settings": {
+            "icon": "sparkle",
+            "title": "A shelter under the stars",
+            "text": "",
+            "link_label": ""
+          }
+        },
+        "column_4": {
+          "type": "column",
+          "settings": {
+            "icon": "sparkle",
+            "title": "The long way to sunrise",
+            "text": "",
+            "link_label": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_1",
+        "column_2",
+        "column_3",
+        "column_4"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {
+        "kicker": "Good to know",
+        "heading": "Trail questions, answered",
+        "layout": "stacked",
+        "style": "plus",
+        "align": "left",
+        "schema_markup": true,
+        "color_scheme": "scheme-2"
+      },
+      "blocks": {
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Will two people fit comfortably?",
+            "answer": "<p>Add your sizing details here.</p>",
+            "open": false
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "How does it handle rough weather?",
+            "answer": "<p>Add your weather testing details here.</p>",
+            "open": false
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "How long does setup take?",
+            "answer": "<p>Add setup time and tips here.</p>",
+            "open": false
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "What is the return policy?",
+            "answer": "<p>30-day trail-tested returns.</p>",
+            "open": false
+          }
+        }
+      },
+      "block_order": [
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4"
+      ]
+    },
+    "complete_camp": {
+      "type": "product-recommendations",
+      "settings": {
+        "intent": "complementary",
+        "kicker": "Round out your kit",
+        "heading": "Complete your camp",
+        "limit": 4,
+        "columns": 4,
+        "layout": "grid",
+        "card_style": "kit",
+        "color_scheme": "scheme-3"
+      }
+    },
+    "recent": {
+      "type": "recently-viewed",
+      "settings": {
+        "kicker": "Recently viewed",
+        "heading": "Recently viewed",
+        "link_label": "Shop all",
+        "limit": 4,
+        "color_scheme": "scheme-4"
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "layout": "band",
+        "kicker": "Field notes",
+        "heading": "Routes, gear wisdom, and fresh air.",
+        "text": "<p>A useful dispatch from the outdoors, sent occasionally. No noise, just good reasons to get outside.</p>",
+        "button_label": "Sign me up",
+        "decor": false,
+        "color_scheme": "scheme-5",
+        "section_scheme": "scheme-7"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "standard",
+    "reviews",
+    "complete_kit",
+    "specs",
+    "field_notes",
+    "intention",
+    "compare",
+    "field_stories",
+    "faq",
+    "complete_camp",
+    "recent",
+    "newsletter"
+  ]
+}

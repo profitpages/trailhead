@@ -1,0 +1,57 @@
+{
+  "type": "header",
+  "name": "Header group",
+  "sections": {
+    "announcement": {
+      "type": "announcement-bar",
+      "blocks": {
+        "a1": {
+          "type": "announcement",
+          "settings": {
+            "text": "Free shipping on orders over $75 · Gear up. Get out there.",
+            "link": "",
+            "icon": "none"
+          }
+        },
+        "a2": {
+          "type": "announcement",
+          "settings": {
+            "text": "Field-tested gear, 60-day trail guarantee",
+            "link": "",
+            "icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "a1",
+        "a2"
+      ],
+      "settings": {
+        "enable": true,
+        "color_scheme": "scheme-5",
+        "caps": false,
+        "interval": 5
+      }
+    },
+    "header": {
+      "type": "header",
+      "settings": {
+        "menu": "main-menu",
+        "logo_position": "left",
+        "nav_style": "caps",
+        "sticky": true,
+        "cart_style": "pill",
+        "show_search": true,
+        "show_account": true,
+        "show_wishlist": false,
+        "color_scheme": "scheme-1",
+        "menu_scheme": "scheme-2",
+        "sheet_note": "Free shipping on orders over $75."
+      }
+    }
+  },
+  "order": [
+    "announcement",
+    "header"
+  ]
+}

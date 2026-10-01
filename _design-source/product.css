@@ -1,0 +1,39 @@
+
+    :root { --pine:#173d31; --ink:#1b211d; --sand:#e9dfca; --paper:#f7f3ea; --orange:#dd5a25; --moss:#799567; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:"Work Sans",sans-serif; color:var(--ink); overflow-x:hidden; }
+    h1,h2,h3,h4 { font-family:"Fraunces",serif; }
+    button,a,input { -webkit-tap-highlight-color:transparent; }
+    button:focus-visible,a:focus-visible,input:focus-visible { outline:3px solid #dd5a25; outline-offset:3px; }
+    .topo {
+      background-image: repeating-radial-gradient(ellipse at 75% 12%, transparent 0 21px, rgba(255,255,255,.10) 22px 23px, transparent 24px 38px);
+    }
+    .hero-image { transition:opacity .28s ease,transform .4s ease; }
+    .gallery-thumb.is-active { border-color:var(--orange); box-shadow:0 0 0 2px rgba(221,90,37,.22); }
+    .gallery-thumb.is-active img { opacity:1; }
+    .gallery-thumb img { opacity:.72; transition:opacity .2s; }
+    .accordion-content { display:grid; grid-template-rows:0fr; transition:grid-template-rows .25s ease; }
+    .accordion-content > div { overflow:hidden; }
+    .accordion.is-open .accordion-content { grid-template-rows:1fr; }
+    .accordion.is-open .accordion-icon { transform:rotate(45deg); }
+    .accordion-icon { transition:transform .2s ease; }
+    .swatch.is-selected { outline:3px solid var(--pine); outline-offset:3px; }
+    .mobile-menu { max-height:0; overflow:hidden; transition:max-height .3s ease; }
+    .mobile-menu.open { max-height:420px; }
+    .cart-drawer { transform:translateX(110%); transition:transform .3s ease; }
+    .cart-drawer.open { transform:translateX(0); }
+    .veil { opacity:0; visibility:hidden; transition:.25s ease; }
+    .veil.show { opacity:1; visibility:visible; }
+    .checkout-panel { opacity:0; pointer-events:none; transform:translateY(14px); transition:.25s ease; }
+    .checkout-panel.show { opacity:1; pointer-events:auto; transform:translateY(0); }
+    .review-form { display:none; }
+    .review-form.show { display:block; }
+    .success-state { display:none; }
+    .success-state.show { display:flex; }
+    @media (max-width: 767px) {
+      .mobile-buy { display:flex; }
+      .desktop-actions { display:none; }
+    }
+    @media (min-width: 768px) { .mobile-buy { display:none; } }
+  

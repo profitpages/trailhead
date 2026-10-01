@@ -1,0 +1,358 @@
+{
+ "announcement-bar": {
+  "text": "Free shipping on orders over $75 · Gear up. Get out there."
+ },
+ "v": {
+  "color": "#ffffff",
+  "weight": "normal",
+  "size": 18.0
+ },
+ "brand-wordmark": {
+  "text": "Trailhead"
+ },
+ "cart-empty": {
+  "text": "Your pack is empty. Time to pick a trail."
+ },
+ "cart-kicker": {
+  "text": "Ready when you are"
+ },
+ "cart-note": {
+  "text": "Taxes and shipping calculated at checkout."
+ },
+ "cart-subtotal-label": {
+  "text": "Subtotal"
+ },
+ "cart-title": {
+  "text": "Your pack"
+ },
+ "cart-toast": {
+  "text": "Added to your pack."
+ },
+ "categories-kicker": {
+  "text": "Start here"
+ },
+ "categories-link": {
+  "text": "View all gear"
+ },
+ "categories-title": {
+  "text": "Gear by the mission"
+ },
+ "category-camp-label": {
+  "text": "Camp essentials"
+ },
+ "category-cook-label": {
+  "text": "Cooking outdoors"
+ },
+ "category-layer-label": {
+  "text": "Layers & outerwear"
+ },
+ "category-pack-label": {
+  "text": "Trail-ready packs"
+ },
+ "checkout-button": {
+  "text": "Checkout"
+ },
+ "checkout-note": {
+  "text": "This storefront prototype demonstrates the cart experience; checkout is not available here."
+ },
+ "editorial-button": {
+  "text": "Our approach"
+ },
+ "editorial-copy": {
+  "text": "The outdoors gives us everything. We build longer-lasting gear, choose lower-impact materials, and support the trails that take us farther."
+ },
+ "editorial-kicker": {
+  "text": "Our responsibility"
+ },
+ "editorial-title": {
+  "text": "Leave only footprints"
+ },
+ "filter-all": {
+  "text": "All gear"
+ },
+ "filter-camping": {
+  "text": "Camping"
+ },
+ "filter-clothing": {
+  "text": "Clothing"
+ },
+ "filter-hiking": {
+  "text": "Hiking"
+ },
+ "footer-brand": {
+  "text": "Trailhead Supply Co."
+ },
+ "footer-copy": {
+  "text": "Good gear for wherever the map pulls you next."
+ },
+ "footer-copyright": {
+  "text": "© 2026 Trailhead Supply Co. All trails reserved."
+ },
+ "footer-help-heading": {
+  "text": "Help"
+ },
+ "footer-help-one": {
+  "text": "Shipping & returns"
+ },
+ "footer-help-three": {
+  "text": "Contact us"
+ },
+ "footer-help-two": {
+  "text": "Gear care"
+ },
+ "footer-note-copy": {
+  "text": "A quick reminder: field notes, fresh trails, no junk."
+ },
+ "footer-note-heading": {
+  "text": "Stay in the loop"
+ },
+ "footer-note-link": {
+  "text": "Join the newsletter"
+ },
+ "footer-reassurance": {
+  "text": "Secure payment · Easy returns · Free shipping $75+"
+ },
+ "footer-shop-heading": {
+  "text": "Shop"
+ },
+ "footer-shop-one": {
+  "text": "Camping gear"
+ },
+ "footer-shop-three": {
+  "text": "New arrivals"
+ },
+ "footer-shop-two": {
+  "text": "Hiking gear"
+ },
+ "guide-one-link": {
+  "text": "Read field note →"
+ },
+ "guide-one-tag": {
+  "text": "Camp smarter"
+ },
+ "guide-one-title": {
+  "text": "The weekend camping checklist"
+ },
+ "guide-three-link": {
+  "text": "Read field note →"
+ },
+ "guide-three-tag": {
+  "text": "Know the way"
+ },
+ "guide-three-title": {
+  "text": "Beginner trail navigation"
+ },
+ "guide-two-link": {
+  "text": "Read field note →"
+ },
+ "guide-two-tag": {
+  "text": "Stay ready"
+ },
+ "guide-two-title": {
+  "text": "Choosing the right hiking layers"
+ },
+ "guides-kicker": {
+  "text": "Trail notes"
+ },
+ "guides-title": {
+  "text": "Plan your next escape"
+ },
+ "hero-badge": {
+  "text": "Find your north"
+ },
+ "hero-copy": {
+  "text": "Dependable gear for weekends outside, big miles ahead, and stories worth bringing home."
+ },
+ "hero-eyebrow": {
+  "text": "Field-tested since 2014"
+ },
+ "hero-primary-button": {
+  "text": "Shop best sellers"
+ },
+ "hero-secondary-button": {
+  "text": "Explore the trail"
+ },
+ "hero-title": {
+  "text": "Built for the wild"
+ },
+ "mobile-camping": {
+  "text": "Camping"
+ },
+ "mobile-clothing": {
+  "text": "Clothing"
+ },
+ "mobile-guides": {
+  "text": "Guides"
+ },
+ "mobile-hiking": {
+  "text": "Hiking"
+ },
+ "mobile-shop": {
+  "text": "Shop"
+ },
+ "nav-camping": {
+  "text": "Camping"
+ },
+ "nav-clothing": {
+  "text": "Clothing"
+ },
+ "nav-guides": {
+  "text": "Guides"
+ },
+ "nav-hiking": {
+  "text": "Hiking"
+ },
+ "nav-shop": {
+  "text": "Shop"
+ },
+ "newsletter-button": {
+  "text": "Sign me up"
+ },
+ "newsletter-copy": {
+  "text": "Monthly field notes, new gear drops, and useful reasons to get outside."
+ },
+ "newsletter-input": {
+  "text": "Your email address"
+ },
+ "newsletter-kicker": {
+  "text": "The long way around"
+ },
+ "newsletter-success": {
+  "text": "You’re on the list. See you out there."
+ },
+ "newsletter-title": {
+  "text": "More trail, less scrolling"
+ },
+ "no-products": {
+  "text": "No gear found in this collection."
+ },
+ "product-cook-add": {
+  "text": "Quick add"
+ },
+ "product-cook-name": {
+  "text": "Trail Kitchen Set"
+ },
+ "product-cook-price": {
+  "text": "$79"
+ },
+ "product-cook-rating": {
+  "text": "4.8 · 89 reviews"
+ },
+ "product-cook-tag": {
+  "text": "Camp kitchen"
+ },
+ "product-jacket-add": {
+  "text": "Quick add"
+ },
+ "product-jacket-name": {
+  "text": "Northbound Insulated Jacket"
+ },
+ "product-jacket-price": {
+  "text": "$220"
+ },
+ "product-jacket-rating": {
+  "text": "4.9 · 76 reviews"
+ },
+ "product-jacket-tag": {
+  "text": "Cold weather"
+ },
+ "product-lamp-add": {
+  "text": "Quick add"
+ },
+ "product-lamp-name": {
+  "text": "Beacon 500 Headlamp"
+ },
+ "product-lamp-price": {
+  "text": "$54"
+ },
+ "product-lamp-rating": {
+  "text": "4.8 · 143 reviews"
+ },
+ "product-lamp-tag": {
+  "text": "After dark"
+ },
+ "product-pack-add": {
+  "text": "Quick add"
+ },
+ "product-pack-name": {
+  "text": "Ridgeline 38L Pack"
+ },
+ "product-pack-price": {
+  "text": "$165"
+ },
+ "product-pack-rating": {
+  "text": "4.8 · 98 reviews"
+ },
+ "product-pack-tag": {
+  "text": "Trail tested"
+ },
+ "product-shoes-add": {
+  "text": "Quick add"
+ },
+ "product-shoes-name": {
+  "text": "Traverse Trail Shoe"
+ },
+ "product-shoes-price": {
+  "text": "$138"
+ },
+ "product-shoes-rating": {
+  "text": "4.7 · 211 reviews"
+ },
+ "product-shoes-tag": {
+  "text": "New color"
+ },
+ "product-tent-add": {
+  "text": "Quick add"
+ },
+ "product-tent-name": {
+  "text": "Alpine Shelter 2P"
+ },
+ "product-tent-price": {
+  "text": "$289"
+ },
+ "product-tent-rating": {
+  "text": "4.9 · 124 reviews"
+ },
+ "product-tent-tag": {
+  "text": "Weatherproof"
+ },
+ "products-kicker": {
+  "text": "Trailhead favorites"
+ },
+ "products-title": {
+  "text": "Best sellers"
+ },
+ "testimonial-kicker": {
+  "text": "Out there, together"
+ },
+ "testimonial-one-detail": {
+  "text": "Weekend backpacker · Portland"
+ },
+ "testimonial-one-name": {
+  "text": "Maya R."
+ },
+ "testimonial-one-quote": {
+  "text": "“The pack carried beautifully over three muddy days. Nothing flashy, just genuinely dialed-in gear.”"
+ },
+ "testimonial-three-detail": {
+  "text": "Road tripper · Bend"
+ },
+ "testimonial-three-name": {
+  "text": "Jon E."
+ },
+ "testimonial-three-quote": {
+  "text": "“From coffee at camp to the final switchback, every piece earns its place in the truck.”"
+ },
+ "testimonial-title": {
+  "text": "Trusted on the trail"
+ },
+ "testimonial-two-detail": {
+  "text": "Day hiker · Asheville"
+ },
+ "testimonial-two-name": {
+  "text": "Rina K."
+ },
+ "testimonial-two-quote": {
+  "text": "“Trailhead makes it easy to choose gear I trust when the weather has other plans.”"
+ }
+}

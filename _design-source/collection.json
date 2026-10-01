@@ -1,0 +1,273 @@
+{
+ "adventure-camping-title": {
+  "text": "Weekend camping"
+ },
+ "v": {
+  "color": "#315846",
+  "weight": "semibold",
+  "size": 16.0
+ },
+ "adventure-cooking-title": {
+  "text": "Camp cooking"
+ },
+ "adventure-hiking-title": {
+  "text": "Long-haul hiking"
+ },
+ "adventure-kicker": {
+  "text": "Choose your way out"
+ },
+ "adventure-title": {
+  "text": "Shop by adventure"
+ },
+ "announcement-bar": {
+  "color": "#ffffff",
+  "bg": "#173d32"
+ },
+ "announcement-text": {
+  "text": "Free shipping on orders over $150 · Built for the long way out"
+ },
+ "brand-wordmark": {
+  "text": "RIDGE & ROAM"
+ },
+ "collection-description": {
+  "text": "From first light to final miles, this is hard-working equipment chosen for comfort, resilience, and a little more time beyond the trailhead."
+ },
+ "collection-hero": {
+  "bg": "#173d32"
+ },
+ "collection-kicker": {
+  "text": "The collection"
+ },
+ "collection-title": {
+  "text": "Camping & Hiking Gear"
+ },
+ "cookset-badge": {
+  "text": "Field tested"
+ },
+ "cookset-category": {
+  "text": "Camp kitchen"
+ },
+ "cookset-name": {
+  "text": "Ember Camp Cookset"
+ },
+ "cookset-price": {
+  "text": "$74"
+ },
+ "cookset-stock": {
+  "text": "In stock"
+ },
+ "footer-brand": {
+  "text": "RIDGE & ROAM"
+ },
+ "footer-copy": {
+  "text": "Reliable equipment for people who choose the scenic route, whatever the weather."
+ },
+ "footer-follow-title": {
+  "text": "Follow"
+ },
+ "footer-legal": {
+  "text": "© 2026 Ridge & Roam. Designed for the miles ahead."
+ },
+ "footer-shop-title": {
+  "text": "Shop"
+ },
+ "footer-support-title": {
+  "text": "Support"
+ },
+ "guide-promo": {
+  "bg": "#173d32"
+ },
+ "guide-promo-copy": {
+  "text": "Route ideas, packing lists, and camp skills for turning a free weekend into a proper escape."
+ },
+ "guide-promo-kicker": {
+  "text": "Trail notes"
+ },
+ "guide-promo-link": {
+  "text": "Explore trail guides →"
+ },
+ "guide-promo-title": {
+  "text": "The best days start outside."
+ },
+ "headlamp-badge": {
+  "text": "Best seller"
+ },
+ "headlamp-category": {
+  "text": "Lighting"
+ },
+ "headlamp-name": {
+  "text": "Ridgeway Headlamp"
+ },
+ "headlamp-price": {
+  "text": "$49"
+ },
+ "headlamp-stock": {
+  "text": "In stock"
+ },
+ "hero-button": {
+  "text": "Shop the collection"
+ },
+ "hero-copy": {
+  "text": "Dependable gear for early starts, open trails, campfire dinners, and every weekend worth getting outside for."
+ },
+ "hero-eyebrow": {
+  "text": "Field-ready essentials"
+ },
+ "hero-title": {
+  "text": "Find your next wild"
+ },
+ "jacket-badge": {
+  "text": "New"
+ },
+ "jacket-category": {
+  "text": "Apparel"
+ },
+ "jacket-name": {
+  "text": "Northline Insulated Jacket"
+ },
+ "jacket-price": {
+  "text": "$219"
+ },
+ "jacket-stock": {
+  "text": "In stock"
+ },
+ "mobile-filter-title": {
+  "text": "Filter your gear"
+ },
+ "mobile-menu-title": {
+  "text": "RIDGE & ROAM"
+ },
+ "newsletter-button": {
+  "text": "Sign me up"
+ },
+ "newsletter-copy": {
+  "text": "New arrivals, practical trail notes, and stories from the places worth going."
+ },
+ "newsletter-kicker": {
+  "text": "From the field"
+ },
+ "newsletter-label": {
+  "text": "Your email address"
+ },
+ "newsletter-section": {
+  "color": "#ffffff",
+  "bg": "#dc5a2a"
+ },
+ "newsletter-title": {
+  "text": "Join the trail list"
+ },
+ "pack-badge": {
+  "text": "Field tested"
+ },
+ "pack-category": {
+  "text": "Packs"
+ },
+ "pack-name": {
+  "text": "Trailhead 38L Pack"
+ },
+ "pack-price": {
+  "text": "$189"
+ },
+ "pack-stock": {
+  "text": "In stock"
+ },
+ "pad-badge": {
+  "text": "New"
+ },
+ "pad-category": {
+  "text": "Sleeping"
+ },
+ "pad-name": {
+  "text": "Basecamp Sleeping Pad"
+ },
+ "pad-price": {
+  "text": "$119"
+ },
+ "pad-stock": {
+  "text": "In stock"
+ },
+ "recommend-bottle-name": {
+  "text": "Summit Flask"
+ },
+ "recommend-bottle-price": {
+  "text": "$32"
+ },
+ "recommend-chair-name": {
+  "text": "Trail Rest Chair"
+ },
+ "recommend-chair-price": {
+  "text": "$85"
+ },
+ "recommend-lantern-name": {
+  "text": "Fireside Lantern"
+ },
+ "recommend-lantern-price": {
+  "text": "$42"
+ },
+ "recommend-poles-name": {
+  "text": "Traverse Trek Poles"
+ },
+ "recommend-poles-price": {
+  "text": "$98"
+ },
+ "recommended-kicker": {
+  "text": "Good companions"
+ },
+ "recommended-title": {
+  "text": "Round out your kit"
+ },
+ "responsibility-banner": {
+  "bg": "#dfe7d9"
+ },
+ "responsibility-copy": {
+  "text": "Made to go further, made to stay longer. We select durable materials and repairable designs to keep dependable gear in the field."
+ },
+ "responsibility-link": {
+  "text": "Our approach →"
+ },
+ "shell-badge": {
+  "text": "Limited run"
+ },
+ "shell-category": {
+  "text": "Outerwear"
+ },
+ "shell-name": {
+  "text": "Stormproof Shell"
+ },
+ "shell-price": {
+  "text": "$279"
+ },
+ "shell-stock": {
+  "text": "Low stock"
+ },
+ "shoes-badge": {
+  "text": "Field tested"
+ },
+ "shoes-category": {
+  "text": "Footwear"
+ },
+ "shoes-name": {
+  "text": "Alpine Trail Shoes"
+ },
+ "shoes-price": {
+  "text": "$159"
+ },
+ "shoes-stock": {
+  "text": "In stock"
+ },
+ "tent-badge": {
+  "text": "Best seller"
+ },
+ "tent-category": {
+  "text": "Shelter"
+ },
+ "tent-name": {
+  "text": "Summit Ridge 2P Tent"
+ },
+ "tent-price": {
+  "text": "$329"
+ },
+ "tent-stock": {
+  "text": "In stock"
+ }
+}

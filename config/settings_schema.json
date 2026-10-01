@@ -1,0 +1,686 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Trailhead",
+    "theme_version": "1.0.0",
+    "theme_author": "Profit Pages",
+    "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com/manual/online-store/themes"
+  },
+  {
+    "name": "Getting started",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Welcome to Trailhead. These steps make your store match the demo:"
+      },
+      {
+        "type": "header",
+        "content": "1. Menus"
+      },
+      {
+        "type": "paragraph",
+        "content": "Online Store › Navigation: build a Main menu (Shop, Camping, Hiking, Clothing, Guides) and footer menus (Shop, Help). Nested links become dropdowns."
+      },
+      {
+        "type": "header",
+        "content": "2. Beauty product details"
+      },
+      {
+        "type": "paragraph",
+        "content": "Settings › Custom data › Products: add the optional metafields custom.subtitle, custom.badge, custom.highlights (list), custom.specs, custom.included, custom.care and custom.media_badge. Connect them with the dynamic-source button."
+      },
+      {
+        "type": "header",
+        "content": "3. Filters & routines"
+      },
+      {
+        "type": "paragraph",
+        "content": "Install Shopify Search & Discovery for collection filters and to pick complementary products for 'Complete your camp'."
+      },
+      {
+        "type": "header",
+        "content": "4. Reviews"
+      },
+      {
+        "type": "paragraph",
+        "content": "Install a reviews app (Judge.me, Okendo, Shopify Product Reviews…). Ratings appear automatically; add the app block to the Reviews section on product pages."
+      }
+    ]
+  },
+  {
+    "name": "Logo & favicon",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Logo",
+        "info": "Leave empty to show your store name as a wordmark."
+      },
+      {
+        "type": "range",
+        "id": "logo_width",
+        "min": 60,
+        "max": 260,
+        "step": 5,
+        "unit": "px",
+        "label": "Logo width",
+        "default": 120
+      },
+      {
+        "type": "image_picker",
+        "id": "logo_inverse",
+        "label": "Logo on dark backgrounds",
+        "info": "Used in dark color schemes, e.g. a dark footer."
+      },
+      {
+        "type": "select",
+        "id": "wordmark_style",
+        "label": "Wordmark style (when no logo)",
+        "options": [
+          {
+            "value": "spaced",
+            "label": "Uppercase, letter-spaced"
+          },
+          {
+            "value": "plain",
+            "label": "As typed"
+          }
+        ],
+        "default": "spaced"
+      },
+      {
+        "type": "select",
+        "id": "wordmark_font",
+        "label": "Wordmark font",
+        "options": [
+          {
+            "value": "display",
+            "label": "Condensed display"
+          },
+          {
+            "value": "heading",
+            "label": "Serif"
+          },
+          {
+            "value": "body",
+            "label": "Body (sans)"
+          }
+        ],
+        "default": "display"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_logo_mark",
+        "label": "Show mountain mark beside the wordmark",
+        "default": true
+      },
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon",
+        "info": "32 × 32px .png"
+      }
+    ]
+  },
+  {
+    "name": "Colors",
+    "settings": [
+      {
+        "type": "color_scheme_group",
+        "id": "color_schemes",
+        "definition": [
+          {
+            "type": "color",
+            "id": "background",
+            "label": "Background",
+            "default": "#f7f4ed"
+          },
+          {
+            "type": "color_background",
+            "id": "background_gradient",
+            "label": "Background gradient",
+            "info": "Overrides the background color when set."
+          },
+          {
+            "type": "color",
+            "id": "text",
+            "label": "Text",
+            "default": "#19201d"
+          },
+          {
+            "type": "color",
+            "id": "muted",
+            "label": "Secondary text",
+            "default": "#5b635e"
+          },
+          {
+            "type": "color",
+            "id": "accent",
+            "label": "Accent (kickers, stars, links)",
+            "default": "#ee5a24"
+          },
+          {
+            "type": "color",
+            "id": "card",
+            "label": "Card surface",
+            "default": "#fbf8f1"
+          },
+          {
+            "type": "color",
+            "id": "border",
+            "label": "Borders",
+            "default": "#ddd5c6"
+          },
+          {
+            "type": "color",
+            "id": "button",
+            "label": "Primary button",
+            "default": "#ee5a24"
+          },
+          {
+            "type": "color",
+            "id": "button_label",
+            "label": "Primary button label",
+            "default": "#ffffff"
+          },
+          {
+            "type": "color",
+            "id": "secondary_button_label",
+            "label": "Secondary button / outline",
+            "default": "#173b32"
+          },
+          {
+            "type": "color",
+            "id": "shadow",
+            "label": "Shadow tint",
+            "default": "#19201d"
+          }
+        ],
+        "role": {
+          "text": "text",
+          "background": {
+            "solid": "background",
+            "gradient": "background_gradient"
+          },
+          "links": "secondary_button_label",
+          "icons": "text",
+          "primary_button": "button",
+          "on_primary_button": "button_label",
+          "primary_button_border": "button",
+          "secondary_button": "background",
+          "on_secondary_button": "secondary_button_label",
+          "secondary_button_border": "secondary_button_label"
+        }
+      },
+      {
+        "type": "header",
+        "content": "Secondary button"
+      },
+      {
+        "type": "color",
+        "id": "color_accent_button",
+        "label": "Background",
+        "default": "#173b32",
+        "info": "Pine buttons (collection Quick add, 'Our approach')."
+      },
+      {
+        "type": "color",
+        "id": "color_accent_button_label",
+        "label": "Label",
+        "default": "#ffffff"
+      },
+      {
+        "type": "header",
+        "content": "Outdoor palette"
+      },
+      {
+        "type": "color",
+        "id": "color_blush",
+        "label": "Sand (chips, soft fills)",
+        "default": "#e9dfca"
+      },
+      {
+        "type": "color",
+        "id": "color_linen",
+        "label": "Image stage",
+        "default": "#e2d9c6"
+      },
+      {
+        "type": "color",
+        "id": "color_champagne",
+        "label": "Gold (field-tested badge)",
+        "default": "#e2b04a"
+      },
+      {
+        "type": "color",
+        "id": "color_badge",
+        "label": "Product badge",
+        "default": "#173b32"
+      },
+      {
+        "type": "color",
+        "id": "color_badge_text",
+        "label": "Product badge text",
+        "default": "#ffffff"
+      },
+      {
+        "type": "header",
+        "content": "Details"
+      },
+      {
+        "type": "color",
+        "id": "color_stars",
+        "label": "Rating stars",
+        "default": "#ee5a24"
+      },
+      {
+        "type": "color",
+        "id": "color_sale",
+        "label": "Sale badge",
+        "default": "#ee5a24"
+      },
+      {
+        "type": "color",
+        "id": "color_sale_text",
+        "label": "Sale badge text",
+        "default": "#ffffff"
+      }
+    ]
+  },
+  {
+    "name": "Typography",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "use_signature_fonts",
+        "label": "Use Trailhead fonts (Roboto Condensed + Fraunces + Fira Sans)",
+        "default": true,
+        "info": "Loaded from Google Fonts. Untick to use the Shopify font pickers below."
+      },
+      {
+        "type": "font_picker",
+        "id": "type_display_font",
+        "label": "Display font (hero & section titles)",
+        "default": "roboto_condensed_n7"
+      },
+      {
+        "type": "font_picker",
+        "id": "type_heading_font",
+        "label": "Title font (product & editorial titles)",
+        "default": "fraunces_n6"
+      },
+      {
+        "type": "font_picker",
+        "id": "type_body_font",
+        "label": "Body font",
+        "default": "fira_sans_n4"
+      },
+      {
+        "type": "select",
+        "id": "section_title_style",
+        "label": "Section titles",
+        "options": [
+          {
+            "value": "condensed",
+            "label": "Condensed caps (rugged)"
+          },
+          {
+            "value": "serif",
+            "label": "Serif (editorial)"
+          }
+        ],
+        "default": "condensed"
+      },
+      {
+        "type": "range",
+        "id": "heading_scale",
+        "min": 80,
+        "max": 130,
+        "step": 5,
+        "unit": "%",
+        "label": "Heading size",
+        "default": 100
+      },
+      {
+        "type": "range",
+        "id": "body_scale",
+        "min": 90,
+        "max": 120,
+        "step": 5,
+        "unit": "%",
+        "label": "Body text size",
+        "default": 100
+      },
+      {
+        "type": "select",
+        "id": "heading_case",
+        "label": "Kicker (small label) style",
+        "options": [
+          {
+            "value": "uppercase",
+            "label": "Uppercase, spaced"
+          },
+          {
+            "value": "none",
+            "label": "Sentence case"
+          }
+        ],
+        "default": "uppercase"
+      }
+    ]
+  },
+  {
+    "name": "Layout",
+    "settings": [
+      {
+        "type": "range",
+        "id": "page_width",
+        "min": 1100,
+        "max": 1600,
+        "step": 20,
+        "unit": "px",
+        "label": "Content width",
+        "default": 1280
+      },
+      {
+        "type": "range",
+        "id": "section_spacing",
+        "min": 40,
+        "max": 140,
+        "step": 4,
+        "unit": "px",
+        "label": "Section spacing (desktop)",
+        "default": 96
+      },
+      {
+        "type": "range",
+        "id": "radius_card",
+        "min": 0,
+        "max": 40,
+        "step": 2,
+        "unit": "px",
+        "label": "Card radius",
+        "default": 4,
+        "info": "Product cards, tiles and panels."
+      },
+      {
+        "type": "range",
+        "id": "radius_image",
+        "min": 0,
+        "max": 40,
+        "step": 2,
+        "unit": "px",
+        "label": "Soft media radius",
+        "default": 22,
+        "info": "Product gallery, review and spec panels."
+      },
+      {
+        "type": "range",
+        "id": "radius_button",
+        "min": 0,
+        "max": 40,
+        "step": 2,
+        "unit": "px",
+        "label": "Button radius",
+        "default": 4,
+        "info": "40 = fully rounded pill."
+      }
+    ]
+  },
+  {
+    "name": "Texture & depth",
+    "settings": [
+      {
+        "type": "range",
+        "id": "shadow_intensity",
+        "min": 0,
+        "max": 150,
+        "step": 10,
+        "unit": "%",
+        "label": "Shadow intensity",
+        "default": 100
+      },
+      {
+        "type": "range",
+        "id": "depth",
+        "min": 0,
+        "max": 16,
+        "step": 1,
+        "unit": "px",
+        "label": "Hover depth (card lift)",
+        "default": 5
+      },
+      {
+        "type": "checkbox",
+        "id": "decor_enable",
+        "label": "Topographic contour lines on dark bands",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "float_enable",
+        "label": "Gentle motion on badges",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "reveal_enable",
+        "label": "Soft reveal animation on scroll",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "grain_enable",
+        "label": "Film-grain texture on imagery and dark bands",
+        "default": true
+      },
+      {
+        "type": "paragraph",
+        "content": "Motion is always turned off for visitors who ask their device to reduce motion."
+      }
+    ]
+  },
+  {
+    "name": "Product cards",
+    "settings": [
+      {
+        "type": "select",
+        "id": "card_style",
+        "label": "Default card style",
+        "options": [
+          {
+            "value": "trail",
+            "label": "Trail (orange quick add)"
+          },
+          {
+            "value": "field",
+            "label": "Field (type, stock, full-width button)"
+          },
+          {
+            "value": "kit",
+            "label": "Kit (rounded, outline button)"
+          },
+          {
+            "value": "compact",
+            "label": "Compact (small button)"
+          }
+        ],
+        "default": "trail"
+      },
+      {
+        "type": "select",
+        "id": "card_ratio",
+        "label": "Image ratio",
+        "options": [
+          {
+            "value": "landscape",
+            "label": "Landscape 5:4"
+          },
+          {
+            "value": "square",
+            "label": "Square"
+          },
+          {
+            "value": "portrait",
+            "label": "Portrait 4:5"
+          }
+        ],
+        "default": "landscape"
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_secondary",
+        "label": "Show second image on hover",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_vendor",
+        "label": "Show vendor",
+        "default": false
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_type",
+        "label": "Show subtitle (custom.subtitle, else product type)",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_rating",
+        "label": "Show rating",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_badges",
+        "label": "Show badges",
+        "default": true,
+        "info": "Sale, sold out and custom badges from the custom.badge metafield or a 'badge:New' tag."
+      },
+      {
+        "type": "checkbox",
+        "id": "card_show_quick_add",
+        "label": "Show quick add",
+        "default": true
+      }
+    ]
+  },
+  {
+    "name": "Cart",
+    "settings": [
+      {
+        "type": "select",
+        "id": "cart_type",
+        "label": "Cart type",
+        "options": [
+          {
+            "value": "drawer",
+            "label": "Drawer"
+          },
+          {
+            "value": "page",
+            "label": "Page"
+          }
+        ],
+        "default": "drawer"
+      },
+      {
+        "type": "number",
+        "id": "free_shipping_threshold",
+        "label": "Free shipping threshold",
+        "default": 75,
+        "info": "In your store currency. 0 hides the progress bar."
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_recommendations",
+        "label": "Show recommended products",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_promo",
+        "label": "Show promo code field",
+        "default": true
+      },
+      {
+        "type": "checkbox",
+        "id": "cart_note",
+        "label": "Enable order note",
+        "default": false
+      },
+      {
+        "type": "text",
+        "id": "cart_reassurance",
+        "label": "Reassurance line",
+        "default": "Secure checkout · 30-day easy returns"
+      }
+    ]
+  },
+  {
+    "name": "Wishlist",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "wishlist_enable",
+        "label": "Show wishlist hearts",
+        "default": true,
+        "info": "Saves to the shopper's browser. Most wishlist apps can replace this — turn it off if you install one."
+      },
+      {
+        "type": "page",
+        "id": "wishlist_page",
+        "label": "Wishlist page",
+        "info": "Create a page with the 'wishlist' template and select it here."
+      }
+    ]
+  },
+  {
+    "name": "Search",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "predictive_search",
+        "label": "Search suggestions",
+        "default": true
+      }
+    ]
+  },
+  {
+    "name": "Social media",
+    "settings": [
+      {
+        "type": "text",
+        "id": "social_instagram",
+        "label": "Instagram",
+        "placeholder": "https://instagram.com/"
+      },
+      {
+        "type": "text",
+        "id": "social_tiktok",
+        "label": "TikTok",
+        "placeholder": "https://tiktok.com/@"
+      },
+      {
+        "type": "text",
+        "id": "social_pinterest",
+        "label": "Pinterest",
+        "placeholder": "https://pinterest.com/"
+      },
+      {
+        "type": "text",
+        "id": "social_facebook",
+        "label": "Facebook",
+        "placeholder": "https://facebook.com/"
+      },
+      {
+        "type": "text",
+        "id": "social_youtube",
+        "label": "YouTube",
+        "placeholder": "https://youtube.com/"
+      }
+    ]
+  }
+]
