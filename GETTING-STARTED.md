@@ -103,7 +103,7 @@ Blog posts (field notes) · Testimonials · Newsletter.
 - Filter dropdowns submit when a value changes. The page reloads with the new filter, which keeps URLs shareable and search-friendly.
 - `templates/index.sections-demo*.json` are QA pages (`?view=sections-demo` and `-2`) and are excluded from the release zip.
 
-## 11. QA checklist
+## 11. QA checklist (verified on a development store)
 - [x] Online Store 2.0 architecture: sections everywhere, `{% schema %}` with settings, blocks and presets
 - [x] JSON templates (index, product, collection, list-collections, cart, search, page, page.contact, page.wishlist, blog, article, 404, password, customers/*)
 - [x] Section groups (header-group and footer-group) rendered from `layout/theme.liquid`

@@ -85,7 +85,8 @@ ol.look__list { display: grid; width: 100%; list-style: none; margin: 6px 0 4px;
 .ampm__form .link-underline, .ampm__form.link-underline { font-size: .66rem; }
 
 /* ---------- Collection tabs ---------- */
-.ctabs { display: grid; gap: clamp(24px, 3vw, 36px); }
+.ctabs { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(24px, 3vw, 36px); }
+.ctabs__head > * { min-width: 0; max-width: 100%; }
 .ctabs__head { display: flex; align-items: flex-end; justify-content: space-between; gap: 18px 32px; flex-wrap: wrap; }
 .ctabs__head .sec-head__main > * { margin: 0; }
 .ctabs__list { gap: 26px; }
