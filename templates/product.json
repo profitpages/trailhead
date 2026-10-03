@@ -106,6 +106,18 @@
             "source": "custom",
             "content": "<p>Connect the custom.care metafield.</p>"
           }
+        },
+        "quantity_breaks": {
+          "type": "quantity_breaks",
+          "settings": {
+            "heading": "Stock up and save"
+          }
+        },
+        "bundle": {
+          "type": "bundle",
+          "settings": {
+            "heading": "Round out your kit"
+          }
         }
       },
       "block_order": [
@@ -116,7 +128,9 @@
         "description_5",
         "highlight_card_6",
         "variant_picker_7",
+        "quantity_breaks",
         "buy_buttons_8",
+        "bundle",
         "shipping_note_9",
         "collapsible_10",
         "collapsible_11",
