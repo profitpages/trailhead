@@ -8,14 +8,14 @@
   case b.source
     when 'description'
       assign body = product.description
-    when 'ingredients'
-      assign body = product.metafields.custom.ingredients | metafield_tag
+    when 'materials'
+      assign body = product.metafields.custom.materials | metafield_tag
     when 'how_to_use'
       assign body = product.metafields.custom.how_to_use | metafield_tag
-    when 'results'
-      assign body = product.metafields.custom.results | metafield_tag
-    when 'skin_type'
-      assign body = product.metafields.custom.skin_type | metafield_tag
+    when 'specs'
+      assign body = product.metafields.custom.specs | metafield_tag
+    when 'best_for'
+      assign body = product.metafields.custom.best_for | metafield_tag
     when 'size'
       assign body = product.metafields.custom.size | metafield_tag
   endcase

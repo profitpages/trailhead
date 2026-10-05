@@ -69,7 +69,7 @@
         "item_1": {
           "type": "item",
           "settings": {
-            "text": "Dermatologist tested"
+            "text": "Field tested"
           }
         },
         "item_2": {
@@ -81,19 +81,19 @@
         "item_3": {
           "type": "item",
           "settings": {
-            "text": "Cruelty-free, always"
+            "text": "Leave no trace"
           }
         },
         "item_4": {
           "type": "item",
           "settings": {
-            "text": "Two samples with every order"
+            "text": "Free trail map with every order"
           }
         },
         "item_5": {
           "type": "item",
           "settings": {
-            "text": "Recyclable glass"
+            "text": "Recycled fabrics"
           }
         }
       },
@@ -153,72 +153,6 @@
         "hotspot_1",
         "hotspot_2",
         "hotspot_3"
-      ]
-    },
-    "ampm": {
-      "type": "am-pm-ritual",
-      "settings": {
-        "kicker": "Pack lists",
-        "heading": "What goes in the pack.",
-        "am_title": "Day hike",
-        "am_text": "Light, fast and ready for changing weather.",
-        "am_scheme": "scheme-2",
-        "pm_title": "Overnight",
-        "pm_text": "Everything for a warm, dry night under the stars.",
-        "pm_scheme": "scheme-6",
-        "color_scheme": "scheme-1"
-      },
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "period": "am",
-            "label": "Carry"
-          }
-        },
-        "step_2": {
-          "type": "step",
-          "settings": {
-            "period": "am",
-            "label": "Layer"
-          }
-        },
-        "step_3": {
-          "type": "step",
-          "settings": {
-            "period": "am",
-            "label": "Hydrate"
-          }
-        },
-        "step_4": {
-          "type": "step",
-          "settings": {
-            "period": "pm",
-            "label": "Shelter"
-          }
-        },
-        "step_5": {
-          "type": "step",
-          "settings": {
-            "period": "pm",
-            "label": "Sleep"
-          }
-        },
-        "step_6": {
-          "type": "step",
-          "settings": {
-            "period": "pm",
-            "label": "Cook"
-          }
-        }
-      },
-      "block_order": [
-        "step_1",
-        "step_2",
-        "step_3",
-        "step_4",
-        "step_5",
-        "step_6"
       ]
     },
     "collage": {
@@ -364,235 +298,6 @@
         "color_scheme": "scheme-4"
       }
     },
-    "best_for": {
-      "type": "skin-types",
-      "settings": {
-        "kicker": "Made for",
-        "heading": "Best for every kind of outing.",
-        "use_metafield": true,
-        "color_scheme": "scheme-2"
-      },
-      "blocks": {
-        "type_1": {
-          "type": "type",
-          "settings": {
-            "icon": "drop",
-            "label": "Dry",
-            "text": "Craves cushion"
-          }
-        },
-        "type_2": {
-          "type": "type",
-          "settings": {
-            "icon": "sun",
-            "label": "Oily",
-            "text": "Needs balance"
-          }
-        },
-        "type_3": {
-          "type": "type",
-          "settings": {
-            "icon": "leaf",
-            "label": "Combination",
-            "text": "Wants both"
-          }
-        },
-        "type_4": {
-          "type": "type",
-          "settings": {
-            "icon": "heart",
-            "label": "Alpine",
-            "text": "Loves gentle"
-          }
-        },
-        "type_5": {
-          "type": "type",
-          "settings": {
-            "icon": "sparkle",
-            "label": "Normal",
-            "text": "Keeps it simple"
-          }
-        }
-      },
-      "block_order": [
-        "type_1",
-        "type_2",
-        "type_3",
-        "type_4",
-        "type_5"
-      ]
-    },
-    "quiz": {
-      "type": "skin-quiz",
-      "settings": {
-        "kicker": "Gear finder",
-        "heading": "Find your gear in three taps.",
-        "text": "<p>Tell us about your trip and we'll narrow the shelf for you.</p>",
-        "q_skin": "What kind of trip?",
-        "q_concern": "What would you love to change?",
-        "q_budget": "What's your budget?",
-        "done_heading": "Your edit is ready.",
-        "button_label": "See my gear",
-        "color_scheme": "scheme-3",
-        "section_scheme": "scheme-1"
-      },
-      "blocks": {
-        "skin_1": {
-          "type": "skin",
-          "settings": {
-            "label": "Dry",
-            "note": "Tight, craves comfort",
-            "icon": "drop",
-            "param": "filter.p.m.custom.skin_type=Dry"
-          }
-        },
-        "skin_2": {
-          "type": "skin",
-          "settings": {
-            "label": "Oily",
-            "note": "Shiny by midday",
-            "icon": "sun",
-            "param": "filter.p.m.custom.skin_type=Oily"
-          }
-        },
-        "skin_3": {
-          "type": "skin",
-          "settings": {
-            "label": "Combination",
-            "note": "A bit of both",
-            "icon": "leaf",
-            "param": "filter.p.m.custom.skin_type=Combination"
-          }
-        },
-        "skin_4": {
-          "type": "skin",
-          "settings": {
-            "label": "Alpine",
-            "note": "Reacts easily",
-            "icon": "heart",
-            "param": "filter.p.m.custom.skin_type=Sensitive"
-          }
-        },
-        "concern_5": {
-          "type": "concern",
-          "settings": {
-            "label": "Dullness",
-            "icon": "sun",
-            "param": "filter.p.product_type=Serum"
-          }
-        },
-        "concern_6": {
-          "type": "concern",
-          "settings": {
-            "label": "Fine lines",
-            "icon": "sparkle",
-            "param": "filter.p.product_type=Treatment"
-          }
-        },
-        "concern_7": {
-          "type": "concern",
-          "settings": {
-            "label": "Winter",
-            "icon": "drop",
-            "param": "filter.p.product_type=Moisturiser"
-          }
-        },
-        "concern_8": {
-          "type": "concern",
-          "settings": {
-            "label": "Breakouts",
-            "icon": "leaf",
-            "param": "filter.p.product_type=Cleanser"
-          }
-        },
-        "budget_9": {
-          "type": "budget",
-          "settings": {
-            "label": "Under $40",
-            "icon": "tag",
-            "param": "filter.v.price.lte=40"
-          }
-        },
-        "budget_10": {
-          "type": "budget",
-          "settings": {
-            "label": "Under $80",
-            "icon": "gift",
-            "param": "filter.v.price.lte=80"
-          }
-        },
-        "budget_11": {
-          "type": "budget",
-          "settings": {
-            "label": "Treat myself",
-            "icon": "sparkle",
-            "param": "filter.v.price.gte=80"
-          }
-        }
-      },
-      "block_order": [
-        "skin_1",
-        "skin_2",
-        "skin_3",
-        "skin_4",
-        "concern_5",
-        "concern_6",
-        "concern_7",
-        "concern_8",
-        "budget_9",
-        "budget_10",
-        "budget_11"
-      ]
-    },
-    "routine": {
-      "type": "routine",
-      "settings": {
-        "kicker": "Complete your kit",
-        "heading": "Shelter, sleep, cook.",
-        "text": "<p>The three pieces that make any night out comfortable — added to your cart together.</p>",
-        "bundle_kicker": "The full kit",
-        "bundle_title": "Take the whole routine home.",
-        "button_label": "Add the routine",
-        "bundle_scheme": "scheme-6",
-        "color_scheme": "scheme-1"
-      },
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "label": "Cleanse",
-            "use_current": false
-          }
-        },
-        "step_2": {
-          "type": "step",
-          "settings": {
-            "label": "Treat",
-            "use_current": true
-          }
-        },
-        "step_3": {
-          "type": "step",
-          "settings": {
-            "label": "Moisturize",
-            "use_current": false
-          }
-        },
-        "step_4": {
-          "type": "step",
-          "settings": {
-            "label": "Protect",
-            "use_current": false
-          }
-        }
-      },
-      "block_order": [
-        "step_1",
-        "step_2",
-        "step_3",
-        "step_4"
-      ]
-    },
     "promos": {
       "type": "promo-banner",
       "settings": {
@@ -717,31 +422,31 @@
         "photo_1": {
           "type": "photo",
           "settings": {
-            "handle": "@maya.glows"
+            "handle": "@maya.outside"
           }
         },
         "photo_2": {
           "type": "photo",
           "settings": {
-            "handle": "@anika.skin"
+            "handle": "@anika.trails"
           }
         },
         "photo_3": {
           "type": "photo",
           "settings": {
-            "handle": "@leena.rituals"
+            "handle": "@leena.camps"
           }
         },
         "photo_4": {
           "type": "photo",
           "settings": {
-            "handle": "@shelfie.daily"
+            "handle": "@basecamp.daily"
           }
         },
         "photo_5": {
           "type": "photo",
           "settings": {
-            "handle": "@softmorningrituals"
+            "handle": "@earlymorningsummits"
           }
         }
       },
@@ -855,14 +560,10 @@
     "marquee",
     "spotlight",
     "look",
-    "ampm",
     "collage",
     "timeline",
     "consult",
     "founder",
-    "best_for",
-    "quiz",
-    "routine",
     "promos",
     "video",
     "vrev",

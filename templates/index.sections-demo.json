@@ -54,53 +54,6 @@
         "item_3"
       ]
     },
-    "activities": {
-      "type": "shop-by-concern",
-      "settings": {
-        "layout": "cards",
-        "kicker": "Find your way out",
-        "heading": "Shop by activity",
-        "link_label": "Discover",
-        "columns": 4,
-        "color_scheme": "scheme-1"
-      },
-      "blocks": {
-        "concern_1": {
-          "type": "concern",
-          "settings": {
-            "title": "Camping",
-            "text": "Shelter, sleep and camp kitchen."
-          }
-        },
-        "concern_2": {
-          "type": "concern",
-          "settings": {
-            "title": "Hiking",
-            "text": "Packs, boots and trail layers."
-          }
-        },
-        "concern_3": {
-          "type": "concern",
-          "settings": {
-            "title": "Climbing",
-            "text": "Light, technical and tough."
-          }
-        },
-        "concern_4": {
-          "type": "concern",
-          "settings": {
-            "title": "Travel",
-            "text": "Carry-on ready gear."
-          }
-        }
-      },
-      "block_order": [
-        "concern_1",
-        "concern_2",
-        "concern_3",
-        "concern_4"
-      ]
-    },
     "tiles": {
       "type": "collection-tiles",
       "settings": {
@@ -247,203 +200,13 @@
         "button_4"
       ]
     },
-    "feature_tabs": {
-      "type": "ingredients",
-      "settings": {
-        "layout": "feature",
-        "kicker": "Materials & tech",
-        "heading": "What it's made of",
-        "color_scheme": "scheme-2"
-      },
-      "blocks": {
-        "ingredient_1": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Ripstop shell",
-            "benefit": "Tough + light",
-            "text": "<p>A recycled ripstop weave that shrugs off abrasion without adding weight.</p>"
-          }
-        },
-        "ingredient_2": {
-          "type": "ingredient",
-          "settings": {
-            "name": "PFAS-free DWR",
-            "benefit": "Shed + dry",
-            "text": "<p>A durable water-repellent finish that beads rain without forever chemicals.</p>"
-          }
-        },
-        "ingredient_3": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Aluminum poles",
-            "benefit": "Stable + fast",
-            "text": "<p>Color-coded DAC poles pitch in minutes and hold steady when the wind picks up.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "ingredient_1",
-        "ingredient_2",
-        "ingredient_3"
-      ]
-    },
-    "steps": {
-      "type": "ritual-steps",
-      "settings": {
-        "kicker": "How to use",
-        "heading": "Pitched in three steps.",
-        "use_metafield": false,
-        "panel": false,
-        "color_scheme": "scheme-2",
-        "section_scheme": "scheme-6"
-      },
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "title": "Lay out",
-            "text": "Unroll the footprint and tent body, door facing away from the wind."
-          }
-        },
-        "step_2": {
-          "type": "step",
-          "settings": {
-            "title": "Clip",
-            "text": "Match the color-coded poles to their corners and clip the body on."
-          }
-        },
-        "step_3": {
-          "type": "step",
-          "settings": {
-            "title": "Stake",
-            "text": "Throw the fly, stake the corners and tension the guylines."
-          }
-        }
-      },
-      "block_order": [
-        "step_1",
-        "step_2",
-        "step_3"
-      ]
-    },
-    "step_tabs": {
-      "type": "ritual-tabs",
-      "settings": {
-        "kicker": "Plan your trip",
-        "heading": "From trailhead to tent",
-        "recommended_label": "Recommended",
-        "color_scheme": "scheme-1"
-      },
-      "blocks": {
-        "step_1": {
-          "type": "step",
-          "settings": {
-            "label": "Plan",
-            "title": "Pick the route, check the weather.",
-            "text": "<p>Match the trail to your days and your crew, and know your bail-out points before you leave.</p>"
-          }
-        },
-        "step_2": {
-          "type": "step",
-          "settings": {
-            "label": "Pack",
-            "title": "Carry less, bring what matters.",
-            "text": "<p>A dialed-in pack keeps you moving — shelter, layers, water and light come first.</p>"
-          }
-        },
-        "step_3": {
-          "type": "step",
-          "settings": {
-            "label": "Camp",
-            "title": "Pitch fast, sleep warm.",
-            "text": "<p>Get the tent up before dark and the stove going before the cold sets in.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "step_1",
-        "step_2",
-        "step_3"
-      ]
-    },
-    "before_after": {
-      "type": "before-after",
-      "settings": {
-        "layout": "reveal",
-        "before_label": "Before",
-        "after_label": "After repair",
-        "range_label": "Reveal image",
-        "start": 70,
-        "kicker": "Repair programme",
-        "heading": "Restored, not replaced",
-        "text": "<p>Drag to see a well-travelled pack before and after our repair team.</p>",
-        "note": "Repairs on us for the life of the product.",
-        "color_scheme": "scheme-1"
-      }
-    },
-    "made_without": {
-      "type": "free-from",
-      "settings": {
-        "kicker": "Our materials promise",
-        "heading": "Made without.",
-        "text": "<p>What we leave out matters as much as what goes in. Our gear is made without:</p>",
-        "button_label": "Read our standards",
-        "color_scheme": "scheme-2"
-      },
-      "blocks": {
-        "item_1": {
-          "type": "item",
-          "settings": {
-            "label": "PFAS water repellents"
-          }
-        },
-        "item_2": {
-          "type": "item",
-          "settings": {
-            "label": "Virgin polyester (where recycled works)"
-          }
-        },
-        "item_3": {
-          "type": "item",
-          "settings": {
-            "label": "Single-use plastic packaging"
-          }
-        },
-        "item_4": {
-          "type": "item",
-          "settings": {
-            "label": "Conflict down"
-          }
-        },
-        "item_5": {
-          "type": "item",
-          "settings": {
-            "label": "Planned obsolescence"
-          }
-        },
-        "item_6": {
-          "type": "item",
-          "settings": {
-            "label": "Greenwashing"
-          }
-        }
-      },
-      "block_order": [
-        "item_1",
-        "item_2",
-        "item_3",
-        "item_4",
-        "item_5",
-        "item_6"
-      ]
-    },
     "stats": {
       "type": "results-stats",
       "settings": {
         "kicker": "By the numbers",
         "heading": "Proof, not promises.",
         "show_image": true,
-        "note": "Example figures — replace with results from your own consumer or clinical study, including the number of participants and duration.",
+        "note": "Example figures — replace with results from your own field tests or customer survey, including how many people and how long.",
         "color_scheme": "scheme-3"
       },
       "blocks": {
@@ -674,17 +437,11 @@
   "order": [
     "hero_split",
     "trust",
-    "activities",
     "tiles",
     "featured",
     "field_cards",
     "kit_cards",
     "story_full",
-    "feature_tabs",
-    "steps",
-    "step_tabs",
-    "before_after",
-    "made_without",
     "stats",
     "multirow",
     "mcol_icons",

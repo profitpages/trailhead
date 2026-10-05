@@ -40,10 +40,10 @@
           "options": [
             { "value": "custom", "label": "Text below" },
             { "value": "description", "label": "Product description" },
-            { "value": "ingredients", "label": "Metafield: ingredients" },
+            { "value": "materials", "label": "Metafield: materials (custom.materials)" },
             { "value": "how_to_use", "label": "Metafield: how to use" },
-            { "value": "results", "label": "Metafield: results / benefits" },
-            { "value": "skin_type", "label": "Metafield: best for (custom.skin_type)" },
+            { "value": "specs", "label": "Metafield: specs (custom.specs)" },
+            { "value": "best_for", "label": "Metafield: best for (custom.best_for)" },
             { "value": "size", "label": "Metafield: size" }
           ],
           "default": "description"
@@ -59,10 +59,10 @@
       "name": "Product details",
       "blocks": [
         { "type": "row", "settings": { "heading": "Why you'll love it", "source": "description", "open": true } },
-        { "type": "row", "settings": { "heading": "Inside the bottle", "source": "ingredients" } },
+        { "type": "row", "settings": { "heading": "Materials", "source": "materials" } },
         { "type": "row", "settings": { "heading": "How to use", "source": "how_to_use" } },
-        { "type": "row", "settings": { "heading": "Clinical results", "source": "results" } },
-        { "type": "row", "settings": { "heading": "Best for", "source": "skin_type" } },
+        { "type": "row", "settings": { "heading": "Specs", "source": "specs" } },
+        { "type": "row", "settings": { "heading": "Best for", "source": "best_for" } },
         { "type": "row", "settings": { "heading": "Size", "source": "size" } },
         { "type": "row", "settings": { "heading": "Shipping & returns", "source": "custom", "content": "<p>Orders are prepared within 24 hours on business days. Unopened products can be returned within 30 days.</p>" } }
       ]
