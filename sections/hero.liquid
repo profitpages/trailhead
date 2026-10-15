@@ -67,54 +67,226 @@
 
 {% schema %}
 {
-  "name": "Hero",
+  "name": "t:sections.hero.name",
   "class": "section-hero",
   "settings": [
     {
-      "type": "select", "id": "layout", "label": "Layout",
-      "options": [{ "value": "cover", "label": "Full-bleed photo" }, { "value": "split", "label": "Split (photo right)" }],
+      "type": "select",
+      "id": "layout",
+      "label": "t:sections.hero.settings.layout.label",
+      "options": [
+        {
+          "value": "cover",
+          "label": "t:sections.hero.settings.layout.options__1.label"
+        },
+        {
+          "value": "split",
+          "label": "t:sections.hero.settings.layout.options__2.label"
+        }
+      ],
       "default": "cover"
     },
-    { "type": "image_picker", "id": "image", "label": "Image", "info": "Landscape, at least 2400px wide for full-bleed." },
-    { "type": "image_picker", "id": "mobile_image", "label": "Mobile image", "info": "Optional portrait crop for phones." },
     {
-      "type": "select", "id": "image_position", "label": "Image focal point",
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.hero.settings.image.label",
+      "info": "t:sections.hero.settings.image.info"
+    },
+    {
+      "type": "image_picker",
+      "id": "mobile_image",
+      "label": "t:sections.hero.settings.mobile_image.label",
+      "info": "t:sections.hero.settings.mobile_image.info"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "t:sections.hero.settings.image_position.label",
       "options": [
-        { "value": "center center", "label": "Center" }, { "value": "center top", "label": "Top" }, { "value": "center bottom", "label": "Bottom" },
-        { "value": "left center", "label": "Left" }, { "value": "right center", "label": "Right" }
+        {
+          "value": "center center",
+          "label": "t:sections.hero.settings.image_position.options__1.label"
+        },
+        {
+          "value": "center top",
+          "label": "t:sections.hero.settings.image_position.options__2.label"
+        },
+        {
+          "value": "center bottom",
+          "label": "t:sections.hero.settings.image_position.options__3.label"
+        },
+        {
+          "value": "left center",
+          "label": "t:sections.hero.settings.image_position.options__4.label"
+        },
+        {
+          "value": "right center",
+          "label": "t:sections.hero.settings.image_position.options__5.label"
+        }
       ],
       "default": "center center"
     },
-    { "type": "range", "id": "overlay", "label": "Shade strength", "min": 0, "max": 100, "step": 5, "unit": "%", "default": 85 },
-    { "type": "header", "content": "Content" },
-    { "type": "text", "id": "badge", "label": "Badge", "default": "Field-tested since 2014" },
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Built for the wild" },
     {
-      "type": "select", "id": "title_style", "label": "Heading style",
-      "options": [{ "value": "condensed", "label": "Condensed caps" }, { "value": "serif", "label": "Serif" }],
+      "type": "range",
+      "id": "overlay",
+      "label": "t:sections.hero.settings.overlay.label",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 85
+    },
+    {
+      "type": "header",
+      "content": "t:sections.hero.settings.header__6.content"
+    },
+    {
+      "type": "text",
+      "id": "badge",
+      "label": "t:sections.hero.settings.badge.label",
+      "default": "Field-tested since 2014"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.hero.settings.heading.label",
+      "default": "Built for the wild"
+    },
+    {
+      "type": "select",
+      "id": "title_style",
+      "label": "t:sections.hero.settings.title_style.label",
+      "options": [
+        {
+          "value": "condensed",
+          "label": "t:sections.hero.settings.title_style.options__1.label"
+        },
+        {
+          "value": "serif",
+          "label": "t:sections.hero.settings.title_style.options__2.label"
+        }
+      ],
       "default": "condensed"
     },
-    { "type": "richtext", "id": "text", "label": "Text", "default": "<p>Dependable gear for weekends outside, big miles ahead, and stories worth bringing home.</p>" },
-    { "type": "text", "id": "button_label", "label": "Primary button", "default": "Shop best sellers" },
-    { "type": "url", "id": "button_link", "label": "Primary link" },
-    { "type": "text", "id": "button2_label", "label": "Secondary button", "default": "Explore the trail" },
-    { "type": "url", "id": "button2_link", "label": "Secondary link" },
     {
-      "type": "select", "id": "content_position", "label": "Content position",
-      "options": [{ "value": "bottom-left", "label": "Bottom left" }, { "value": "middle-left", "label": "Middle left" }, { "value": "center", "label": "Center" }],
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.hero.settings.text.label",
+      "default": "<p>Dependable gear for weekends outside, big miles ahead, and stories worth bringing home.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "t:sections.hero.settings.button_label.label",
+      "default": "Shop best sellers"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.hero.settings.button_link.label"
+    },
+    {
+      "type": "text",
+      "id": "button2_label",
+      "label": "t:sections.hero.settings.button2_label.label",
+      "default": "Explore the trail"
+    },
+    {
+      "type": "url",
+      "id": "button2_link",
+      "label": "t:sections.hero.settings.button2_link.label"
+    },
+    {
+      "type": "select",
+      "id": "content_position",
+      "label": "t:sections.hero.settings.content_position.label",
+      "options": [
+        {
+          "value": "bottom-left",
+          "label": "t:sections.hero.settings.content_position.options__1.label"
+        },
+        {
+          "value": "middle-left",
+          "label": "t:sections.hero.settings.content_position.options__2.label"
+        },
+        {
+          "value": "center",
+          "label": "t:sections.hero.settings.content_position.options__3.label"
+        }
+      ],
       "default": "bottom-left"
     },
     {
-      "type": "select", "id": "height", "label": "Height",
-      "options": [{ "value": "md", "label": "Medium" }, { "value": "lg", "label": "Large" }, { "value": "full", "label": "Full screen" }],
+      "type": "select",
+      "id": "height",
+      "label": "t:sections.hero.settings.height.label",
+      "options": [
+        {
+          "value": "md",
+          "label": "t:sections.hero.settings.height.options__1.label"
+        },
+        {
+          "value": "lg",
+          "label": "t:sections.hero.settings.height.options__2.label"
+        },
+        {
+          "value": "full",
+          "label": "t:sections.hero.settings.height.options__3.label"
+        }
+      ],
       "default": "lg"
     },
-    { "type": "header", "content": "Compass seal" },
-    { "type": "textarea", "id": "seal_text", "label": "Seal text", "default": "Find your\nnorth", "info": "Leave empty to hide." },
-    { "type": "select", "id": "seal_icon", "label": "Seal icon", "options": [{ "value": "compass", "label": "Compass" }, { "value": "mountain", "label": "Mountain" }, { "value": "tent", "label": "Tent" }, { "value": "map", "label": "Map" }], "default": "compass" },
-    { "type": "url", "id": "seal_link", "label": "Seal link" },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Color scheme", "default": "scheme-5" }
+    {
+      "type": "header",
+      "content": "t:sections.hero.settings.header__17.content"
+    },
+    {
+      "type": "textarea",
+      "id": "seal_text",
+      "label": "t:sections.hero.settings.seal_text.label",
+      "default": "Find your\nnorth",
+      "info": "t:sections.hero.settings.seal_text.info"
+    },
+    {
+      "type": "select",
+      "id": "seal_icon",
+      "label": "t:sections.hero.settings.seal_icon.label",
+      "options": [
+        {
+          "value": "compass",
+          "label": "t:sections.hero.settings.seal_icon.options__1.label"
+        },
+        {
+          "value": "mountain",
+          "label": "t:sections.hero.settings.seal_icon.options__2.label"
+        },
+        {
+          "value": "tent",
+          "label": "t:sections.hero.settings.seal_icon.options__3.label"
+        },
+        {
+          "value": "map",
+          "label": "t:sections.hero.settings.seal_icon.options__4.label"
+        }
+      ],
+      "default": "compass"
+    },
+    {
+      "type": "url",
+      "id": "seal_link",
+      "label": "t:sections.hero.settings.seal_link.label"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.hero.settings.color_scheme.label",
+      "default": "scheme-5"
+    }
   ],
-  "presets": [{ "name": "Hero" }]
+  "presets": [
+    {
+      "name": "t:sections.hero.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

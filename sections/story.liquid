@@ -53,73 +53,304 @@
 
 {% schema %}
 {
-  "name": "Image with text",
+  "name": "t:sections.story.name",
   "class": "section-story",
   "max_blocks": 8,
   "settings": [
-    { "type": "image_picker", "id": "image", "label": "Image" },
     {
-      "type": "select", "id": "layout", "label": "Layout",
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.story.settings.image.label"
+    },
+    {
+      "type": "select",
+      "id": "layout",
+      "label": "t:sections.story.settings.layout.label",
       "options": [
-        { "value": "band", "label": "Band with panel card" },
-        { "value": "split", "label": "Split (image + text)" },
-        { "value": "full", "label": "Full-bleed split" }
+        {
+          "value": "band",
+          "label": "t:sections.story.settings.layout.options__1.label"
+        },
+        {
+          "value": "split",
+          "label": "t:sections.story.settings.layout.options__2.label"
+        },
+        {
+          "value": "full",
+          "label": "t:sections.story.settings.layout.options__3.label"
+        }
       ],
       "default": "band"
     },
-    { "type": "checkbox", "id": "image_right", "label": "Image on the right", "default": false },
-    { "type": "text", "id": "caption", "label": "Caption chip" },
     {
-      "type": "select", "id": "art", "label": "Placeholder art",
-      "options": [{ "value": "mountains", "label": "Mountains" }, { "value": "tent", "label": "Tent" }, { "value": "hiker", "label": "Hiker" }, { "value": "pack", "label": "Pack" }],
+      "type": "checkbox",
+      "id": "image_right",
+      "label": "t:sections.story.settings.image_right.label",
+      "default": false
+    },
+    {
+      "type": "text",
+      "id": "caption",
+      "label": "t:sections.story.settings.caption.label"
+    },
+    {
+      "type": "select",
+      "id": "art",
+      "label": "t:sections.story.settings.art.label",
+      "options": [
+        {
+          "value": "mountains",
+          "label": "t:sections.story.settings.art.options__1.label"
+        },
+        {
+          "value": "tent",
+          "label": "t:sections.story.settings.art.options__2.label"
+        },
+        {
+          "value": "hiker",
+          "label": "t:sections.story.settings.art.options__3.label"
+        },
+        {
+          "value": "pack",
+          "label": "t:sections.story.settings.art.options__4.label"
+        }
+      ],
       "default": "mountains"
     },
-    { "type": "checkbox", "id": "texture", "label": "Topographic texture", "default": false },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Section color scheme", "default": "scheme-5" },
-    { "type": "color_scheme", "id": "panel_scheme", "label": "Panel color scheme (band layout)", "default": "scheme-3" }
+    {
+      "type": "checkbox",
+      "id": "texture",
+      "label": "t:sections.story.settings.texture.label",
+      "default": false
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.story.settings.color_scheme.label",
+      "default": "scheme-5"
+    },
+    {
+      "type": "color_scheme",
+      "id": "panel_scheme",
+      "label": "t:sections.story.settings.panel_scheme.label",
+      "default": "scheme-3"
+    }
   ],
   "blocks": [
-    { "type": "kicker", "name": "Kicker", "settings": [{ "type": "text", "id": "text", "label": "Text", "default": "Our responsibility" }] },
     {
-      "type": "heading", "name": "Heading",
+      "type": "kicker",
+      "name": "t:sections.story.blocks.kicker.name",
       "settings": [
-        { "type": "text", "id": "heading", "label": "Heading", "default": "Leave only footprints" },
-        { "type": "select", "id": "size", "label": "Size", "options": [{ "value": "lg", "label": "Large" }, { "value": "sm", "label": "Small" }], "default": "lg" }
+        {
+          "type": "text",
+          "id": "text",
+          "label": "t:sections.story.blocks.kicker.settings.text.label",
+          "default": "Our responsibility"
+        }
       ]
     },
-    { "type": "text", "name": "Text", "settings": [{ "type": "richtext", "id": "text", "label": "Text", "default": "<p>The outdoors gives us everything. We build longer-lasting gear, choose lower-impact materials, and support the trails that take us farther.</p>" }] },
-    { "type": "benefits", "name": "List", "settings": [{ "type": "textarea", "id": "items", "label": "Items (one per line)", "default": "Repairable by design\nRecycled fabrics where it counts\n1% for the trails" }] },
-    { "type": "chips", "name": "Feature chips", "settings": [{ "type": "textarea", "id": "items", "label": "Chips (one per line)", "default": "Wind stability\nStorm protection\nFast setup" }] },
     {
-      "type": "button", "name": "Button",
+      "type": "heading",
+      "name": "t:sections.story.blocks.heading.name",
       "settings": [
-        { "type": "text", "id": "label", "label": "Label", "default": "Our approach" },
-        { "type": "url", "id": "link", "label": "Link" },
-        { "type": "select", "id": "style", "label": "Style", "options": [{ "value": "accent", "label": "Pine" }, { "value": "solid", "label": "Orange" }, { "value": "outline", "label": "Outline" }, { "value": "link", "label": "Underlined link" }], "default": "accent" }
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "t:sections.story.blocks.heading.settings.heading.label",
+          "default": "Leave only footprints"
+        },
+        {
+          "type": "select",
+          "id": "size",
+          "label": "t:sections.story.blocks.heading.settings.size.label",
+          "options": [
+            {
+              "value": "lg",
+              "label": "t:sections.story.blocks.heading.settings.size.options__1.label"
+            },
+            {
+              "value": "sm",
+              "label": "t:sections.story.blocks.heading.settings.size.options__2.label"
+            }
+          ],
+          "default": "lg"
+        }
       ]
     },
-    { "type": "product", "name": "Featured product", "limit": 1, "settings": [{ "type": "product", "id": "product", "label": "Product" }] }
+    {
+      "type": "text",
+      "name": "t:sections.story.blocks.text.name",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "t:sections.story.blocks.text.settings.text.label",
+          "default": "<p>The outdoors gives us everything. We build longer-lasting gear, choose lower-impact materials, and support the trails that take us farther.</p>"
+        }
+      ]
+    },
+    {
+      "type": "benefits",
+      "name": "t:sections.story.blocks.benefits.name",
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "items",
+          "label": "t:sections.story.blocks.benefits.settings.items.label",
+          "default": "Repairable by design\nRecycled fabrics where it counts\n1% for the trails"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "name": "t:sections.story.blocks.chips.name",
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "items",
+          "label": "t:sections.story.blocks.chips.settings.items.label",
+          "default": "Wind stability\nStorm protection\nFast setup"
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "name": "t:sections.story.blocks.button.name",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.story.blocks.button.settings.label.label",
+          "default": "Our approach"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.story.blocks.button.settings.link.label"
+        },
+        {
+          "type": "select",
+          "id": "style",
+          "label": "t:sections.story.blocks.button.settings.style.label",
+          "options": [
+            {
+              "value": "accent",
+              "label": "t:sections.story.blocks.button.settings.style.options__1.label"
+            },
+            {
+              "value": "solid",
+              "label": "t:sections.story.blocks.button.settings.style.options__2.label"
+            },
+            {
+              "value": "outline",
+              "label": "t:sections.story.blocks.button.settings.style.options__3.label"
+            },
+            {
+              "value": "link",
+              "label": "t:sections.story.blocks.button.settings.style.options__4.label"
+            }
+          ],
+          "default": "accent"
+        }
+      ]
+    },
+    {
+      "type": "product",
+      "name": "t:sections.story.blocks.product.name",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "t:sections.story.blocks.product.settings.product.label"
+        }
+      ]
+    }
   ],
   "presets": [
-    { "name": "Image with text", "blocks": [{ "type": "kicker" }, { "type": "heading" }, { "type": "text" }, { "type": "button" }] },
     {
-      "name": "Image with text — field notes",
-      "settings": { "layout": "split", "art": "tent", "texture": false, "color_scheme": "scheme-5" },
+      "name": "t:sections.story.presets.presets__1.name",
       "blocks": [
-        { "type": "kicker", "settings": { "text": "Field notes · High country" } },
-        { "type": "heading", "settings": { "heading": "Tested where the trail gets tough", "size": "sm" } },
-        { "type": "text", "settings": { "text": "<p>We pitched it above treeline, where gusts roll in fast and weather shifts without warning. A confident, intuitive shelter makes the difference between watching the storm and worrying about it.</p>" } },
-        { "type": "chips" }
+        {
+          "type": "kicker"
+        },
+        {
+          "type": "heading"
+        },
+        {
+          "type": "text"
+        },
+        {
+          "type": "button"
+        }
       ]
     },
     {
-      "name": "Image with text — full bleed",
-      "settings": { "layout": "full", "color_scheme": "scheme-3" },
+      "name": "t:sections.story.presets.presets__2.name",
+      "settings": {
+        "layout": "split",
+        "art": "tent",
+        "texture": false,
+        "color_scheme": "scheme-5"
+      },
       "blocks": [
-        { "type": "kicker", "settings": { "text": "Built to last" } },
-        { "type": "heading", "settings": { "heading": "Made to go further", "size": "sm" } },
-        { "type": "text", "settings": { "text": "<p>We select durable materials and repairable designs to keep dependable gear in the field.</p>" } },
-        { "type": "button", "settings": { "label": "Our approach", "style": "link" } }
+        {
+          "type": "kicker",
+          "settings": {
+            "text": "Field notes · High country"
+          }
+        },
+        {
+          "type": "heading",
+          "settings": {
+            "heading": "Tested where the trail gets tough",
+            "size": "sm"
+          }
+        },
+        {
+          "type": "text",
+          "settings": {
+            "text": "<p>We pitched it above treeline, where gusts roll in fast and weather shifts without warning. A confident, intuitive shelter makes the difference between watching the storm and worrying about it.</p>"
+          }
+        },
+        {
+          "type": "chips"
+        }
+      ]
+    },
+    {
+      "name": "t:sections.story.presets.presets__3.name",
+      "settings": {
+        "layout": "full",
+        "color_scheme": "scheme-3"
+      },
+      "blocks": [
+        {
+          "type": "kicker",
+          "settings": {
+            "text": "Built to last"
+          }
+        },
+        {
+          "type": "heading",
+          "settings": {
+            "heading": "Made to go further",
+            "size": "sm"
+          }
+        },
+        {
+          "type": "text",
+          "settings": {
+            "text": "<p>We select durable materials and repairable designs to keep dependable gear in the field.</p>"
+          }
+        },
+        {
+          "type": "button",
+          "settings": {
+            "label": "Our approach",
+            "style": "link"
+          }
+        }
       ]
     }
   ]

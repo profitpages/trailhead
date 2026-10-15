@@ -1,0 +1,4004 @@
+{
+  "sections": {
+    "announcement-bar": {
+      "name": "Meddelelsesbjælke",
+      "settings": {
+        "enable": {
+          "label": "Vis meddelelsesbjælke"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        },
+        "caps": {
+          "label": "Tekst med store bogstaver"
+        },
+        "interval": {
+          "label": "Skift hvert"
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "Meddelelse",
+          "settings": {
+            "text": {
+              "label": "Tekst"
+            },
+            "link": {
+              "label": "Link"
+            },
+            "icon": {
+              "label": "Ikon",
+              "options__1": {
+                "label": "Ingen"
+              },
+              "options__2": {
+                "label": "Glimt"
+              },
+              "options__3": {
+                "label": "Levering"
+              },
+              "options__4": {
+                "label": "Gave"
+              },
+              "options__5": {
+                "label": "Blad"
+              },
+              "options__6": {
+                "label": "Returneringer"
+              },
+              "options__7": {
+                "label": "Tag"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Meddelelsesbjælke"
+        }
+      }
+    },
+    "benefits": {
+      "name": "Fordele",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "style": {
+          "label": "Stil",
+          "options__1": {
+            "label": "Udsagn + kolonner"
+          },
+          "options__2": {
+            "label": "Kort"
+          },
+          "options__3": {
+            "label": "I et panel"
+          },
+          "options__4": {
+            "label": "Kompakte piller"
+          }
+        },
+        "columns": {
+          "label": "Kolonner (computer)"
+        },
+        "texture": {
+          "label": "Topografisk tekstur"
+        },
+        "color_scheme": {
+          "label": "Panelets farveskema"
+        },
+        "section_scheme": {
+          "label": "Sektionens farveskema"
+        }
+      },
+      "blocks": {
+        "benefit": {
+          "name": "Fordel",
+          "settings": {
+            "icon": {
+              "label": "Ikon",
+              "options__1": {
+                "label": "Vejr / vandtæthed"
+              },
+              "options__2": {
+                "label": "Hurtig opsætning"
+              },
+              "options__3": {
+                "label": "Pakning / transport"
+              },
+              "options__4": {
+                "label": "Kan repareres"
+              },
+              "options__5": {
+                "label": "Bjerg"
+              },
+              "options__6": {
+                "label": "Telt"
+              },
+              "options__7": {
+                "label": "Kompas"
+              },
+              "options__8": {
+                "label": "Kort"
+              },
+              "options__9": {
+                "label": "Varme"
+              },
+              "options__10": {
+                "label": "Kold"
+              },
+              "options__11": {
+                "label": "Letvægt"
+              },
+              "options__12": {
+                "label": "Hastighed"
+              },
+              "options__13": {
+                "label": "Beskyttelse"
+              },
+              "options__14": {
+                "label": "Genanvendt"
+              },
+              "options__15": {
+                "label": "Lav påvirkning"
+              },
+              "options__16": {
+                "label": "Levering"
+              },
+              "options__17": {
+                "label": "Returneringer"
+              },
+              "options__18": {
+                "label": "Gave"
+              }
+            },
+            "image": {
+              "label": "Tilpasset ikon"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Tekst"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Fordele"
+        },
+        "presets__2": {
+          "name": "Fordele — felter"
+        }
+      }
+    },
+    "blog-posts": {
+      "name": "Blogopslag",
+      "settings": {
+        "blog": {
+          "label": "Blog"
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "link_label": {
+          "label": "Linktekst"
+        },
+        "read_label": {
+          "label": "Etiket for kortlink"
+        },
+        "show_excerpt": {
+          "label": "Vis uddrag"
+        },
+        "limit": {
+          "label": "Opslag"
+        },
+        "show_date": {
+          "label": "Vis dato"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Blogopslag"
+        }
+      }
+    },
+    "card-render": {
+      "name": "Kortvisning"
+    },
+    "cart-drawer": {
+      "name": "Kurvskuffe",
+      "settings": {
+        "color_scheme": {
+          "label": "Farveskema"
+        },
+        "empty_link": {
+          "label": "Link til knap for tom pose"
+        }
+      }
+    },
+    "cart-icon-bubble": {
+      "name": "Antal varer i kurven"
+    },
+    "cart-recommendations": {
+      "name": "Kurvanbefalinger"
+    },
+    "collage": {
+      "name": "Redaktionelt collage",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "layout": {
+          "label": "Layout",
+          "options__1": {
+            "label": "Stor flise til venstre"
+          },
+          "options__2": {
+            "label": "Stor flise til højre"
+          }
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Billedflise",
+          "settings": {
+            "image": {
+              "label": "Billede"
+            },
+            "kicker": {
+              "label": "Indledning"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "link_label": {
+              "label": "Linktekst"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        },
+        "product": {
+          "name": "Produktflise",
+          "settings": {
+            "product": {
+              "label": "Produkt"
+            },
+            "image": {
+              "label": "Tilpasset billede"
+            },
+            "kicker": {
+              "label": "Indledning"
+            },
+            "title": {
+              "label": "Titel",
+              "info": "Bruger som standard produkttitlen."
+            },
+            "link_label": {
+              "label": "Linktekst"
+            },
+            "link": {
+              "label": "Tilpasset link"
+            }
+          }
+        },
+        "collection": {
+          "name": "Kollektionflise",
+          "settings": {
+            "collection": {
+              "label": "Kollektion"
+            },
+            "image": {
+              "label": "Tilpasset billede"
+            },
+            "kicker": {
+              "label": "Indledning"
+            },
+            "title": {
+              "label": "Titel",
+              "info": "Bruger som standard kollektionens titel."
+            },
+            "link_label": {
+              "label": "Linktekst"
+            },
+            "link": {
+              "label": "Tilpasset link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Redaktionelt collage"
+        }
+      }
+    },
+    "collection-hero": {
+      "name": "Kollektionsbanner",
+      "settings": {
+        "header__1": {
+          "content": "Fotobanner"
+        },
+        "show_banner": {
+          "label": "Vis fotobanner"
+        },
+        "image": {
+          "label": "Bannerbillede"
+        },
+        "use_collection_image": {
+          "label": "Brug kollektionsbilledet, hvis der ikke er valgt et bannerbillede"
+        },
+        "overlay": {
+          "label": "Dækningsgrad"
+        },
+        "banner_kicker": {
+          "label": "Indledning"
+        },
+        "banner_heading": {
+          "label": "Overskrift"
+        },
+        "banner_text": {
+          "label": "Tekst"
+        },
+        "banner_button": {
+          "label": "Knaptekst"
+        },
+        "banner_link": {
+          "label": "Knaplink",
+          "info": "Viser som standard produktgitteret."
+        },
+        "banner_scheme": {
+          "label": "Bannerets farveskema"
+        },
+        "header__12": {
+          "content": "Introduktion"
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "title": {
+          "label": "Titel (uden for kollektionssider)"
+        },
+        "text": {
+          "label": "Tekst (hvis kollektionen ikke har en beskrivelse)"
+        },
+        "show_breadcrumb": {
+          "label": "Vis brødkrummesti"
+        },
+        "color_scheme": {
+          "label": "Introens farveskema"
+        }
+      },
+      "blocks": {
+        "chip": {
+          "name": "Kategorimærke",
+          "settings": {
+            "collection": {
+              "label": "Kollektion"
+            },
+            "label": {
+              "label": "Etiket",
+              "info": "Bruger som standard kollektionens titel."
+            },
+            "link": {
+              "label": "Tilpasset link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kollektionsbanner"
+        }
+      }
+    },
+    "collection-tabs": {
+      "name": "Kollektionsfaner",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "limit": {
+          "label": "Produkter pr. fane"
+        },
+        "columns": {
+          "label": "Produkter pr. række (computer)"
+        },
+        "card_style": {
+          "label": "Kortstil",
+          "options__1": {
+            "label": "Trail (orange hurtig tilføjelse)"
+          },
+          "options__2": {
+            "label": "Field (type, lager, knap i fuld bredde)"
+          },
+          "options__3": {
+            "label": "Kit (afrundet)"
+          },
+          "options__4": {
+            "label": "Støvle"
+          }
+        },
+        "link_label": {
+          "label": "Linkpræfiks"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Fane",
+          "settings": {
+            "collection": {
+              "label": "Kollektion"
+            },
+            "label": {
+              "label": "Faneetiket",
+              "info": "Bruger som standard kollektionens titel."
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kollektionsfaner"
+        }
+      }
+    },
+    "collection-tiles": {
+      "name": "Kollektionsfelter",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "link_label": {
+          "label": "Linktekst"
+        },
+        "link": {
+          "label": "Link"
+        },
+        "columns": {
+          "label": "Fliser pr. række (computer)"
+        },
+        "shape": {
+          "label": "Fliseform",
+          "options__1": {
+            "label": "Portræt"
+          },
+          "options__2": {
+            "label": "Landskab"
+          },
+          "options__3": {
+            "label": "Kvadrat"
+          }
+        },
+        "show_count": {
+          "label": "Vis antal produkter"
+        },
+        "texture": {
+          "label": "Topografisk tekstur"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "tile": {
+          "name": "Felt",
+          "settings": {
+            "collection": {
+              "label": "Kollektion"
+            },
+            "label": {
+              "label": "Etiket",
+              "info": "Bruger som standard kollektionens titel."
+            },
+            "text": {
+              "label": "Kort tekst"
+            },
+            "image": {
+              "label": "Billede",
+              "info": "Bruger som standard kollektionsbilledet."
+            },
+            "link": {
+              "label": "Tilpasset link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kollektionsfelter"
+        },
+        "presets__2": {
+          "name": "Køb efter eventyr"
+        }
+      }
+    },
+    "comparison-table": {
+      "name": "Sammenligningstabel",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "rows": {
+          "label": "Rækkeetiketter",
+          "info": "Én pr. linje. Kolonnerne viser værdier i samme rækkefølge; ja/nej bliver til ikoner."
+        },
+        "flag": {
+          "label": "Markering af fremhævet kolonne"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Kolonne",
+          "settings": {
+            "product": {
+              "label": "Produkt"
+            },
+            "title": {
+              "label": "Titel",
+              "info": "Bruger som standard produkttitlen."
+            },
+            "image": {
+              "label": "Billede"
+            },
+            "values": {
+              "label": "Værdier (én pr. linje)"
+            },
+            "highlight": {
+              "label": "Fremhæv denne kolonne"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Sammenligningstabel"
+        }
+      }
+    },
+    "consultation": {
+      "name": "Visit / gear fitting",
+      "settings": {
+        "image": {
+          "label": "Billede"
+        },
+        "image_right": {
+          "label": "Billede til højre"
+        },
+        "caption": {
+          "label": "Billedtekst-chip"
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "button_label": {
+          "label": "Primær knap"
+        },
+        "button_link": {
+          "label": "Primært link",
+          "info": "Din bookingapp eller kontaktside."
+        },
+        "button2_label": {
+          "label": "Sekundær knap"
+        },
+        "button2_link": {
+          "label": "Sekundært link"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "detail": {
+          "name": "Detaljerække",
+          "settings": {
+            "icon": {
+              "label": "Ikon",
+              "options__1": {
+                "label": "Åbningstider"
+              },
+              "options__2": {
+                "label": "Person"
+              },
+              "options__3": {
+                "label": "E-mail"
+              },
+              "options__4": {
+                "label": "Gave"
+              },
+              "options__5": {
+                "label": "Glimt"
+              },
+              "options__6": {
+                "label": "Hånd"
+              }
+            },
+            "label": {
+              "label": "Etiket"
+            },
+            "value": {
+              "label": "Detaljer"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Visit / gear fitting"
+        }
+      }
+    },
+    "contact-form": {
+      "name": "Kontaktformular",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kontaktformular"
+        }
+      }
+    },
+    "countdown": {
+      "name": "Nedtællingsbanner",
+      "settings": {
+        "end_date": {
+          "label": "Slutdato",
+          "info": "ÅÅÅÅ-MM-DD"
+        },
+        "end_time": {
+          "label": "Sluttidspunkt",
+          "info": "24-timers HH:MM, butikkens tidszone"
+        },
+        "when_expired": {
+          "label": "Når nedtællingen slutter",
+          "options__1": {
+            "label": "Skjul sektionen"
+          },
+          "options__2": {
+            "label": "Vis en besked"
+          }
+        },
+        "expired_text": {
+          "label": "Besked efter udløb"
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "button_label": {
+          "label": "Knaptekst"
+        },
+        "button_link": {
+          "label": "Knaplink"
+        },
+        "color_scheme": {
+          "label": "Panelets farveskema"
+        },
+        "section_scheme": {
+          "label": "Sektionens farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Nedtællingsbanner"
+        }
+      }
+    },
+    "custom-liquid": {
+      "name": "Tilpasset Liquid",
+      "settings": {
+        "custom_liquid": {
+          "label": "Tilpasset Liquid",
+          "info": "Tilføj appudsnit eller anden Liquid-kode."
+        },
+        "contain": {
+          "label": "Hold dig inden for indholdets bredde"
+        },
+        "no_padding": {
+          "label": "Fjern afstand omkring sektionen"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Tilpasset Liquid"
+        }
+      }
+    },
+    "faq": {
+      "name": "FAQ",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "layout": {
+          "label": "Layout",
+          "options__1": {
+            "label": "Smal, stablet"
+          },
+          "options__2": {
+            "label": "Overskrift ved siden af spørgsmålene"
+          }
+        },
+        "style": {
+          "label": "Spørgsmålsstil",
+          "options__1": {
+            "label": "Pilmarkør, uden serif"
+          },
+          "options__2": {
+            "label": "Serif med plustegn"
+          }
+        },
+        "align": {
+          "label": "Overskriftsjustering",
+          "options__1": {
+            "label": "Venstre"
+          },
+          "options__2": {
+            "label": "Midten"
+          }
+        },
+        "schema_markup": {
+          "label": "Tilføj FAQ-markup til søgemaskiner"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "question": {
+          "name": "Spørgsmål",
+          "settings": {
+            "question": {
+              "label": "Spørgsmål"
+            },
+            "answer": {
+              "label": "Svar"
+            },
+            "open": {
+              "label": "Åbn som standard"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "FAQ"
+        },
+        "presets__2": {
+          "name": "FAQ — produkt"
+        }
+      }
+    },
+    "featured-product": {
+      "name": "Fremhævet produkt",
+      "settings": {
+        "product": {
+          "label": "Produkt"
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "sticker": {
+          "label": "Rundt klistermærke"
+        },
+        "show_description": {
+          "label": "Vis beskrivelse"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Fremhævet produkt"
+        }
+      }
+    },
+    "featured-products": {
+      "name": "Udvalgte produkter",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Beskrivelse"
+        },
+        "link_label": {
+          "label": "Linktekst"
+        },
+        "link": {
+          "label": "Link",
+          "info": "Bruger som standard kollektionen."
+        },
+        "header__6": {
+          "content": "Produkter"
+        },
+        "collection": {
+          "label": "Kollektion"
+        },
+        "products": {
+          "label": "Eller vælg produkter",
+          "info": "Tilsidesætter kollektionen."
+        },
+        "limit": {
+          "label": "Antal produkter"
+        },
+        "header__10": {
+          "content": "Layout"
+        },
+        "layout": {
+          "label": "Layout",
+          "options__1": {
+            "label": "Gitter"
+          },
+          "options__2": {
+            "label": "Karrusel med pile"
+          }
+        },
+        "columns": {
+          "label": "Produkter pr. række (computer)"
+        },
+        "columns_mobile": {
+          "label": "Produkter pr. række (mobil)",
+          "options__1": {
+            "label": "1"
+          },
+          "options__2": {
+            "label": "2"
+          }
+        },
+        "panel": {
+          "label": "Vis i et panel"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        },
+        "header__16": {
+          "content": "Produktkort"
+        },
+        "card_style": {
+          "label": "Kortstil",
+          "options__1": {
+            "label": "Trail (orange hurtig tilføjelse)"
+          },
+          "options__2": {
+            "label": "Field (type, lager, knap i fuld bredde)"
+          },
+          "options__3": {
+            "label": "Kit (afrundet)"
+          },
+          "options__4": {
+            "label": "Støvle"
+          }
+        },
+        "image_ratio": {
+          "label": "Billedformat",
+          "options__1": {
+            "label": "Tilpas til billede"
+          },
+          "options__2": {
+            "label": "Liggende 5:4"
+          },
+          "options__3": {
+            "label": "Kvadrat"
+          },
+          "options__4": {
+            "label": "Portræt 4:5"
+          }
+        },
+        "show_vendor": {
+          "label": "Vis leverandør"
+        },
+        "show_rating": {
+          "label": "Vis bedømmelse"
+        },
+        "show_badges": {
+          "label": "Vis badges"
+        },
+        "show_quick_add": {
+          "label": "Vis hurtig tilføj"
+        },
+        "show_secondary": {
+          "label": "Vis andet billede ved markør"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Udvalgte produkter"
+        },
+        "presets__2": {
+          "name": "Fuldend dit udstyr"
+        },
+        "presets__3": {
+          "name": "Bestsellerkarrusel"
+        }
+      }
+    },
+    "footer": {
+      "name": "Sidefod",
+      "settings": {
+        "color_scheme": {
+          "label": "Farveskema"
+        },
+        "blurb": {
+          "label": "Brandtekst"
+        },
+        "show_social": {
+          "label": "Vis sociale ikoner under brandet",
+          "info": "Tilføj links under Temainstillinger › Sociale medier."
+        },
+        "copyright": {
+          "label": "Copyrightnote"
+        },
+        "show_policies": {
+          "label": "Vis politiklinks"
+        },
+        "show_payment": {
+          "label": "Vis betalingsikoner"
+        }
+      },
+      "blocks": {
+        "menu": {
+          "name": "Menu",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "menu": {
+              "label": "Menu"
+            }
+          }
+        },
+        "social": {
+          "name": "Sociale links",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "paragraph__2": {
+              "content": "Viser profilerne, der er tilføjet under Temainstillinger › Sociale medier."
+            }
+          }
+        },
+        "text": {
+          "name": "Tekst / kontakt",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "text": {
+              "label": "Tekst"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "Nyhedsbrev",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "text": {
+              "label": "Tekst"
+            }
+          }
+        }
+      }
+    },
+    "founder-note": {
+      "name": "Grundlæggerens note",
+      "settings": {
+        "image": {
+          "label": "Portræt"
+        },
+        "image_right": {
+          "label": "Portræt til højre"
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "text": {
+          "label": "Brev"
+        },
+        "signature": {
+          "label": "Underskrift"
+        },
+        "name": {
+          "label": "Navn og rolle"
+        },
+        "button_label": {
+          "label": "Linktekst"
+        },
+        "button_link": {
+          "label": "Link"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Grundlæggerens note"
+        }
+      }
+    },
+    "header": {
+      "name": "Sidehoved",
+      "settings": {
+        "menu": {
+          "label": "Menu"
+        },
+        "logo_position": {
+          "label": "Logoplacering (computer)",
+          "options__1": {
+            "label": "Venstre"
+          },
+          "options__2": {
+            "label": "Midten"
+          }
+        },
+        "nav_style": {
+          "label": "Menustil",
+          "options__1": {
+            "label": "Sætningstil"
+          },
+          "options__2": {
+            "label": "Små versaler med bogstavafstand"
+          }
+        },
+        "sticky": {
+          "label": "Fastgjort sidehoved"
+        },
+        "cart_style": {
+          "label": "Kurvknap",
+          "options__1": {
+            "label": "Ikon"
+          },
+          "options__2": {
+            "label": "Fyldt cirkel"
+          }
+        },
+        "show_search": {
+          "label": "Vis søgning"
+        },
+        "show_account": {
+          "label": "Vis konto"
+        },
+        "show_wishlist": {
+          "label": "Vis ønskeliste"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        },
+        "menu_scheme": {
+          "label": "Farveskema for rullemenu og mobilmenu"
+        },
+        "sheet_note": {
+          "label": "Note i mobilmenu"
+        }
+      },
+      "blocks": {
+        "promo": {
+          "name": "Promovering i megamenu",
+          "settings": {
+            "menu_item": {
+              "label": "Vis i menupunkt",
+              "info": "Skriv titlen på menupunktet på øverste niveau præcis, f.eks. 'Shop'."
+            },
+            "image": {
+              "label": "Billede"
+            },
+            "kicker": {
+              "label": "Indledning"
+            },
+            "heading": {
+              "label": "Overskrift"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        }
+      }
+    },
+    "hero": {
+      "name": "Hero",
+      "settings": {
+        "layout": {
+          "label": "Layout",
+          "options__1": {
+            "label": "Foto i fuld bredde"
+          },
+          "options__2": {
+            "label": "Delt (foto til højre)"
+          }
+        },
+        "image": {
+          "label": "Billede",
+          "info": "Liggende, mindst 2400 px bredt til fuld bredde."
+        },
+        "mobile_image": {
+          "label": "Mobilbillede",
+          "info": "Valgfri beskæring til portrætformat på telefoner."
+        },
+        "image_position": {
+          "label": "Billedets fokuspunkt",
+          "options__1": {
+            "label": "Midten"
+          },
+          "options__2": {
+            "label": "Øverst"
+          },
+          "options__3": {
+            "label": "Nederst"
+          },
+          "options__4": {
+            "label": "Venstre"
+          },
+          "options__5": {
+            "label": "Højre"
+          }
+        },
+        "overlay": {
+          "label": "Dækningsgrad"
+        },
+        "header__6": {
+          "content": "Indhold"
+        },
+        "badge": {
+          "label": "Badge"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "title_style": {
+          "label": "Overskriftsstil",
+          "options__1": {
+            "label": "Smal skrift med versaler"
+          },
+          "options__2": {
+            "label": "Serif"
+          }
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "button_label": {
+          "label": "Primær knap"
+        },
+        "button_link": {
+          "label": "Primært link"
+        },
+        "button2_label": {
+          "label": "Sekundær knap"
+        },
+        "button2_link": {
+          "label": "Sekundært link"
+        },
+        "content_position": {
+          "label": "Indholdsplacering",
+          "options__1": {
+            "label": "Nederst til venstre"
+          },
+          "options__2": {
+            "label": "Midt til venstre"
+          },
+          "options__3": {
+            "label": "Midten"
+          }
+        },
+        "height": {
+          "label": "Højde",
+          "options__1": {
+            "label": "Mellem"
+          },
+          "options__2": {
+            "label": "Stor"
+          },
+          "options__3": {
+            "label": "Fuld skærm"
+          }
+        },
+        "header__17": {
+          "content": "Kompasemblem"
+        },
+        "seal_text": {
+          "label": "Segltekst",
+          "info": "Lad feltet være tomt for at skjule det."
+        },
+        "seal_icon": {
+          "label": "Emblemikon",
+          "options__1": {
+            "label": "Kompas"
+          },
+          "options__2": {
+            "label": "Bjerg"
+          },
+          "options__3": {
+            "label": "Telt"
+          },
+          "options__4": {
+            "label": "Kort"
+          }
+        },
+        "seal_link": {
+          "label": "Emblemlink"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Hero"
+        }
+      }
+    },
+    "logo-list": {
+      "name": "Presseomtale og logoer",
+      "settings": {
+        "heading": {
+          "label": "Overskrift"
+        },
+        "mono": {
+          "label": "Vis logoer nedtonet, indtil markøren holdes over dem"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logo",
+          "settings": {
+            "image": {
+              "label": "Logo"
+            },
+            "name": {
+              "label": "Navn"
+            },
+            "quote": {
+              "label": "Kort presseomtale"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Presseomtale og logoer"
+        }
+      }
+    },
+    "main-404": {
+      "name": "404",
+      "settings": {
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      }
+    },
+    "main-account": {
+      "name": "Konto"
+    },
+    "main-addresses": {
+      "name": "Adresser"
+    },
+    "main-article": {
+      "name": "Blogindlæg",
+      "settings": {
+        "show_author": {
+          "label": "Vis forfatter"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      }
+    },
+    "main-blog": {
+      "name": "Blogopslag",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "per_page": {
+          "label": "Opslag pr. side"
+        },
+        "show_date": {
+          "label": "Vis dato"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      }
+    },
+    "main-cart": {
+      "name": "Kurv",
+      "settings": {
+        "express": {
+          "label": "Vis knapper til ekspresbetaling"
+        },
+        "summary_scheme": {
+          "label": "Farveskema for oversigt"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      }
+    },
+    "main-collection": {
+      "name": "Produktgitter",
+      "settings": {
+        "per_page": {
+          "label": "Produkter pr. side"
+        },
+        "columns": {
+          "label": "Produkter pr. række (computer)"
+        },
+        "columns_mobile": {
+          "label": "Produkter pr. række (mobil)",
+          "options__1": {
+            "label": "1"
+          },
+          "options__2": {
+            "label": "2"
+          }
+        },
+        "load_more": {
+          "label": "Vis knappen \"Indlæs flere\"",
+          "info": "Søgemaskiner kan stadig finde sider med sidetal."
+        },
+        "note": {
+          "label": "Note ved siden af antallet (sidebjælkelayout)"
+        },
+        "header__6": {
+          "content": "Filtre og sortering"
+        },
+        "enable_filters": {
+          "label": "Aktivér filtre",
+          "info": "Konfigurer filtre med Shopify Search & Discovery-appen."
+        },
+        "filter_layout": {
+          "label": "Filterlayout",
+          "options__1": {
+            "label": "Rullemenu (værktøjslinje)"
+          },
+          "options__2": {
+            "label": "Skuffe (filterknap)"
+          },
+          "options__3": {
+            "label": "Sidebjælke på computer"
+          }
+        },
+        "open_filters": {
+          "label": "Filtergrupper åbne som standard"
+        },
+        "enable_sorting": {
+          "label": "Aktivér sortering"
+        },
+        "header__11": {
+          "content": "Produktkort"
+        },
+        "card_style": {
+          "label": "Kortstil",
+          "options__1": {
+            "label": "Trail"
+          },
+          "options__2": {
+            "label": "Field (type, lager, knap i fuld bredde)"
+          },
+          "options__3": {
+            "label": "Kit (afrundet)"
+          },
+          "options__4": {
+            "label": "Støvle"
+          }
+        },
+        "image_ratio": {
+          "label": "Billedformat",
+          "options__1": {
+            "label": "Tilpas til billede"
+          },
+          "options__2": {
+            "label": "Liggende 5:4"
+          },
+          "options__3": {
+            "label": "Kvadrat"
+          },
+          "options__4": {
+            "label": "Portræt 4:5"
+          }
+        },
+        "show_vendor": {
+          "label": "Vis leverandør"
+        },
+        "show_quick_add": {
+          "label": "Vis hurtig tilføj"
+        },
+        "filter_scheme": {
+          "label": "Farveskema for filterpanel"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "tab": {
+          "name": "Kategorifane",
+          "settings": {
+            "collection": {
+              "label": "Kollektion",
+              "info": "Lad feltet være tomt for »Alle«."
+            },
+            "label": {
+              "label": "Etiket"
+            }
+          }
+        },
+        "promo": {
+          "name": "Kampagnefelt i gitter",
+          "settings": {
+            "position": {
+              "label": "Vis før produkt"
+            },
+            "width": {
+              "label": "Bredde",
+              "options__1": {
+                "label": "Banner i fuld bredde"
+              },
+              "options__2": {
+                "label": "To kolonner"
+              }
+            },
+            "image": {
+              "label": "Billede"
+            },
+            "kicker": {
+              "label": "Indledning"
+            },
+            "heading": {
+              "label": "Overskrift"
+            },
+            "text": {
+              "label": "Tekst"
+            },
+            "link_label": {
+              "label": "Linktekst"
+            },
+            "link": {
+              "label": "Link"
+            },
+            "color_scheme": {
+              "label": "Farveskema"
+            }
+          }
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Kollektioner",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "style": {
+          "label": "Kortstil",
+          "options__1": {
+            "label": "Skulpturel billedflade"
+          },
+          "options__2": {
+            "label": "Buevindue"
+          }
+        },
+        "columns": {
+          "label": "Kort pr. række"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      }
+    },
+    "main-login": {
+      "name": "Log ind"
+    },
+    "main-order": {
+      "name": "Ordre"
+    },
+    "main-page": {
+      "name": "Sideindhold",
+      "settings": {
+        "show_title": {
+          "label": "Vis titel"
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      }
+    },
+    "main-password": {
+      "name": "Adgangskodebeskyttet side",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      }
+    },
+    "main-product": {
+      "name": "Produktoplysninger",
+      "settings": {
+        "show_breadcrumb": {
+          "label": "Vis brødkrummesti"
+        },
+        "enable_zoom": {
+          "label": "Aktivér billedzoom"
+        },
+        "media_badge": {
+          "label": "Billedmærke",
+          "info": "Lille mærke på hovedbilledet, f.eks. 'Skabt til al slags vejr'. Produktets metafelt custom.media_badge tilsidesætter dette."
+        },
+        "sticky_bar": {
+          "label": "Fast bjælke til tilføjelse til kurv"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "kicker": {
+          "name": "Mærke og deling",
+          "settings": {
+            "text": {
+              "label": "Badge",
+              "info": "Bruger som standard metafeltet custom.badge og derefter produkttypen."
+            },
+            "show_save": {
+              "label": "Vis knappen Gem (ønskeliste)"
+            },
+            "show_share": {
+              "label": "Vis delingsknap"
+            }
+          }
+        },
+        "title": {
+          "name": "Titel",
+          "settings": {
+            "show_vendor": {
+              "label": "Vis leverandør"
+            }
+          }
+        },
+        "description": {
+          "name": "Kort beskrivelse",
+          "settings": {
+            "text": {
+              "label": "Tekst",
+              "info": "Tilknyt et metafelt, eller lad feltet være tomt for at bruge begyndelsen af beskrivelsen."
+            },
+            "words": {
+              "label": "Ord fra beskrivelsen"
+            }
+          }
+        },
+        "rating": {
+          "name": "Bedømmelse"
+        },
+        "divider": {
+          "name": "Skillelinje"
+        },
+        "price": {
+          "name": "Pris",
+          "settings": {
+            "show_stock": {
+              "label": "Vis lagerstatus ved siden af prisen"
+            }
+          }
+        },
+        "inventory": {
+          "name": "Lagerstatus",
+          "settings": {
+            "in_stock_text": {
+              "label": "Besked om lager"
+            },
+            "threshold": {
+              "label": "Vis lav lagerbeholdning nedenfor"
+            }
+          }
+        },
+        "highlights": {
+          "name": "Fremhævede mærkater",
+          "settings": {
+            "items": {
+              "label": "Mærkater (én pr. linje)",
+              "info": "Produktets metafelt custom.highlights (liste) tilsidesætter disse."
+            }
+          }
+        },
+        "highlight_card": {
+          "name": "Kort med højdepunkter",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "items": {
+              "label": "Højdepunkter (ét pr. linje)",
+              "info": "Produktets metafelt custom.highlights (liste) tilsidesætter disse."
+            }
+          }
+        },
+        "variant_picker": {
+          "name": "Variantvælger"
+        },
+        "quantity_breaks": {
+          "name": "Mængderabatter",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "paragraph__2": {
+              "content": "Viser de niveauer, du har konfigureret i Profit Pages → Bundle Offers → Quantity breaks. Skjules for produkter uden en regel."
+            }
+          }
+        },
+        "bundle": {
+          "name": "Købes sammen",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "paragraph__2": {
+              "content": "Viser den pakke, du har konfigureret i Profit Pages → Bundle Offers → Bought together. Skjules for produkter uden en pakke."
+            }
+          }
+        },
+        "buy_buttons": {
+          "name": "Købsknapper",
+          "settings": {
+            "show_buy_now": {
+              "label": "Vis Køb nu"
+            },
+            "show_wishlist": {
+              "label": "Vis ønskelisteknap"
+            },
+            "qty_note": {
+              "label": "Tekst efter lagerstatus"
+            }
+          }
+        },
+        "reassurance": {
+          "name": "Tryghedspanel",
+          "settings": {
+            "text_1": {
+              "label": "Forsendelse"
+            },
+            "text_2": {
+              "label": "Returneringer"
+            },
+            "text_3": {
+              "label": "Sikkerhed"
+            },
+            "text_4": {
+              "label": "Gave"
+            },
+            "color_scheme": {
+              "label": "Farveskema"
+            }
+          }
+        },
+        "shipping_note": {
+          "name": "Tryghedstekst",
+          "settings": {
+            "text": {
+              "label": "Tekst"
+            },
+            "style": {
+              "label": "Stil",
+              "options__1": {
+                "label": "Centreret linje"
+              },
+              "options__2": {
+                "label": "Panel"
+              }
+            },
+            "icon": {
+              "label": "Ikon",
+              "options__1": {
+                "label": "Pakke"
+              },
+              "options__2": {
+                "label": "Levering"
+              },
+              "options__3": {
+                "label": "Returneringer"
+              },
+              "options__4": {
+                "label": "Blad"
+              },
+              "options__5": {
+                "label": "Garanti"
+              }
+            },
+            "icon_2": {
+              "label": "Ikon for andet element",
+              "info": "Når teksten viser elementer adskilt af ·",
+              "options__1": {
+                "label": "Pakke"
+              },
+              "options__2": {
+                "label": "Levering"
+              },
+              "options__3": {
+                "label": "Returneringer"
+              },
+              "options__4": {
+                "label": "Blad"
+              },
+              "options__5": {
+                "label": "Garanti"
+              }
+            },
+            "icon_3": {
+              "label": "Ikon for tredje element",
+              "options__1": {
+                "label": "Pakke"
+              },
+              "options__2": {
+                "label": "Levering"
+              },
+              "options__3": {
+                "label": "Returneringer"
+              },
+              "options__4": {
+                "label": "Blad"
+              },
+              "options__5": {
+                "label": "Garanti"
+              }
+            },
+            "color_scheme": {
+              "label": "Farveskema"
+            }
+          }
+        },
+        "collapsible": {
+          "name": "Sammenklappelig række",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "source": {
+              "label": "Indholdskilde",
+              "options__1": {
+                "label": "Tekst nedenfor"
+              },
+              "options__2": {
+                "label": "Produktbeskrivelse"
+              },
+              "options__3": {
+                "label": "Metafelt: materialer (custom.materials)"
+              },
+              "options__4": {
+                "label": "Metafelt: sådan bruger du produktet"
+              },
+              "options__5": {
+                "label": "Metafelt: specifikationer (custom.specs)"
+              },
+              "options__6": {
+                "label": "Metafelt: bedst til (custom.best_for)"
+              },
+              "options__7": {
+                "label": "Metafelt: størrelse"
+              }
+            },
+            "content": {
+              "label": "Tekst"
+            },
+            "page": {
+              "label": "Indhold fra side"
+            }
+          }
+        },
+        "share": {
+          "name": "Del"
+        },
+        "custom_liquid": {
+          "name": "Tilpasset Liquid",
+          "settings": {
+            "custom_liquid": {
+              "label": "Tilpasset Liquid"
+            }
+          }
+        },
+        "benefit_list": {
+          "name": "Fordele med emojis",
+          "settings": {
+            "source": {
+              "label": "Fordele",
+              "options__1": {
+                "label": "Produktfremhævelser eller listen nedenfor"
+              },
+              "options__2": {
+                "label": "Altid listen nedenfor"
+              }
+            },
+            "items": {
+              "label": "Liste",
+              "info": "Én pr. linje. Start linjen med en emoji for at bruge den som markør."
+            },
+            "marker": {
+              "label": "Markør",
+              "options__1": {
+                "label": "Emoji først på linjen"
+              },
+              "options__2": {
+                "label": "Flueben"
+              },
+              "options__3": {
+                "label": "Prik"
+              }
+            }
+          }
+        },
+        "urgency": {
+          "name": "Tekst om tidspres",
+          "settings": {
+            "paragraph__1": {
+              "content": "Kun reelt tidspres: en nedtælling til dagens afsendelsesfrist eller din egen sande tekst. Opfind aldrig lagerantal eller antal besøgende."
+            },
+            "mode": {
+              "label": "Vis",
+              "options__1": {
+                "label": "Nedtælling til afsendelsesfristen"
+              },
+              "options__2": {
+                "label": "Min egen tekst"
+              }
+            },
+            "cutoff_hour": {
+              "label": "Afsendelsesfrist (butikstid, time)"
+            },
+            "weekdays_only": {
+              "label": "Afsend kun på hverdage"
+            },
+            "before_text": {
+              "label": "Før fristen",
+              "info": "[time] bliver til nedtællingen."
+            },
+            "after_text": {
+              "label": "Efter fristen"
+            },
+            "text": {
+              "label": "Min egen tekst"
+            },
+            "icon": {
+              "label": "Ikon",
+              "options__1": {
+                "label": "Ur"
+              },
+              "options__2": {
+                "label": "Levering"
+              },
+              "options__3": {
+                "label": "Æske"
+              },
+              "options__4": {
+                "label": "Lyn"
+              },
+              "options__5": {
+                "label": "Gave"
+              },
+              "options__6": {
+                "label": "Glimt"
+              }
+            }
+          }
+        },
+        "discount_code": {
+          "name": "Klikbar rabat",
+          "settings": {
+            "paragraph__1": {
+              "content": "Opret først koden i Shopify-administratoren › Rabatter. Når der trykkes på knappen, kopieres koden og anvendes ved betaling."
+            },
+            "code": {
+              "label": "Rabatkode"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Linje"
+            },
+            "button_label": {
+              "label": "Knaptekst"
+            },
+            "applied_label": {
+              "label": "Etiket for anvendt"
+            }
+          }
+        },
+        "checkpoints": {
+          "name": "Leveringsmilepæle",
+          "settings": {
+            "paragraph__1": {
+              "content": "Datoer tælles fra i dag i din butiks tidszone. Angiv dine faktiske afsendelses- og leveringstider."
+            },
+            "ship_days": {
+              "label": "Dage til afsendelse"
+            },
+            "min_days": {
+              "label": "Leveres efter mindst (dage)"
+            },
+            "max_days": {
+              "label": "Leveres efter højst (dage)"
+            },
+            "skip_weekends": {
+              "label": "Tæl kun hverdage"
+            },
+            "ordered_label": {
+              "label": "Første trin"
+            },
+            "shipped_label": {
+              "label": "Andet trin"
+            },
+            "delivered_label": {
+              "label": "Tredje trin"
+            }
+          }
+        },
+        "quantity": {
+          "name": "Antalsvælger",
+          "settings": {
+            "paragraph__1": {
+              "content": "Når denne blok bruges, skjules antalsvælgeren i Købsknapper automatisk."
+            },
+            "label": {
+              "label": "Etiket"
+            }
+          }
+        }
+      }
+    },
+    "main-register": {
+      "name": "Registrer"
+    },
+    "main-reset-password": {
+      "name": "Adgangskodeformular"
+    },
+    "main-search": {
+      "name": "Søgeresultater",
+      "settings": {
+        "per_page": {
+          "label": "Resultater pr. side"
+        },
+        "suggestions": {
+          "label": "Populære søgninger",
+          "info": "Adskil med komma."
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      }
+    },
+    "main-wishlist": {
+      "name": "Ønskeliste",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      }
+    },
+    "marquee": {
+      "name": "Rullende tekst",
+      "settings": {
+        "label": {
+          "label": "Tilgængeligt navn"
+        },
+        "separator": {
+          "label": "Adskiller",
+          "options__1": {
+            "label": "Glimt"
+          },
+          "options__2": {
+            "label": "Blomst"
+          },
+          "options__3": {
+            "label": "Prik"
+          },
+          "options__4": {
+            "label": "Blad"
+          }
+        },
+        "serif": {
+          "label": "Stor tekst med seriffer"
+        },
+        "speed": {
+          "label": "Gentagelsens varighed (højere = langsommere)"
+        },
+        "direction": {
+          "label": "Retning",
+          "options__1": {
+            "label": "Venstre"
+          },
+          "options__2": {
+            "label": "Højre"
+          }
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "item": {
+          "name": "Tekst",
+          "settings": {
+            "text": {
+              "label": "Tekst"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Rullende tekst"
+        }
+      }
+    },
+    "multicolumn": {
+      "name": "Flere kolonner",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "heading_align": {
+          "label": "Overskriftsjustering",
+          "options__1": {
+            "label": "Venstre"
+          },
+          "options__2": {
+            "label": "Midten"
+          }
+        },
+        "style": {
+          "label": "Kolonnestil",
+          "options__1": {
+            "label": "Redaktionelle kort (papirramme)"
+          },
+          "options__2": {
+            "label": "Åben (billede + fin linje)"
+          },
+          "options__3": {
+            "label": "Nummereret (store tal)"
+          },
+          "options__4": {
+            "label": "Ikoner"
+          }
+        },
+        "shape": {
+          "label": "Billedform",
+          "options__1": {
+            "label": "Kvadrat"
+          },
+          "options__2": {
+            "label": "Portræt 4:5"
+          },
+          "options__3": {
+            "label": "Liggende 4:3"
+          },
+          "options__4": {
+            "label": "Bue"
+          },
+          "options__5": {
+            "label": "Afrundet hjørne"
+          },
+          "options__6": {
+            "label": "Cirkel"
+          },
+          "options__7": {
+            "label": "Blandet (hjørne, bue, firkant)"
+          }
+        },
+        "columns": {
+          "label": "Kolonner (computer)"
+        },
+        "text_align": {
+          "label": "Tekstjustering",
+          "options__1": {
+            "label": "Venstre"
+          },
+          "options__2": {
+            "label": "Midten"
+          }
+        },
+        "swipe": {
+          "label": "Stryg på mobil"
+        },
+        "button_label": {
+          "label": "Knaptekst"
+        },
+        "button_link": {
+          "label": "Knaplink"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Kolonne",
+          "settings": {
+            "image": {
+              "label": "Billede",
+              "info": "I ikonstilen erstatter et uploadet billede ikonet."
+            },
+            "icon": {
+              "label": "Ikon (ikonstil)",
+              "options__1": {
+                "label": "Gnist"
+              },
+              "options__2": {
+                "label": "Vandtæt"
+              },
+              "options__3": {
+                "label": "Blad"
+              },
+              "options__4": {
+                "label": "Blomst"
+              },
+              "options__5": {
+                "label": "Dag"
+              },
+              "options__6": {
+                "label": "Nat"
+              },
+              "options__7": {
+                "label": "Beskyttelse"
+              },
+              "options__8": {
+                "label": "Dyreliv"
+              },
+              "options__9": {
+                "label": "Genanvendelig"
+              },
+              "options__10": {
+                "label": "Laboratorietestet"
+              },
+              "options__11": {
+                "label": "Levering"
+              },
+              "options__12": {
+                "label": "Gave"
+              }
+            },
+            "kicker": {
+              "label": "Indledning"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Tekst"
+            },
+            "link_label": {
+              "label": "Linktekst"
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Flere kolonner"
+        },
+        "presets__2": {
+          "name": "Multikolonne — ikoner"
+        },
+        "presets__3": {
+          "name": "Multikolonne — numre"
+        }
+      }
+    },
+    "multirow": {
+      "name": "Flere rækker",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "heading_align": {
+          "label": "Overskriftsjustering",
+          "options__1": {
+            "label": "Venstre"
+          },
+          "options__2": {
+            "label": "Midten"
+          }
+        },
+        "style": {
+          "label": "Rækkestil",
+          "options__1": {
+            "label": "Åben med fine skillelinjer"
+          },
+          "options__2": {
+            "label": "Hver række i sit eget farvepanel"
+          }
+        },
+        "ratio": {
+          "label": "Billedform",
+          "options__1": {
+            "label": "Liggende 3:2"
+          },
+          "options__2": {
+            "label": "Kvadrat"
+          },
+          "options__3": {
+            "label": "Portræt 4:5"
+          }
+        },
+        "image_right": {
+          "label": "Første billede til højre"
+        },
+        "alternate": {
+          "label": "Skift side på billedet"
+        },
+        "numbered": {
+          "label": "Nummerér rækkerne (01, 02…)"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "row": {
+          "name": "Række",
+          "settings": {
+            "image": {
+              "label": "Billede",
+              "info": "Bruger som standard produktbilledet, når du vælger et produkt."
+            },
+            "frame": {
+              "label": "Ramme",
+              "options__1": {
+                "label": "Afrundet hjørne"
+              },
+              "options__2": {
+                "label": "Bue med champagnefarvet plade"
+              },
+              "options__3": {
+                "label": "Forskudt omrids"
+              },
+              "options__4": {
+                "label": "Kvadrat"
+              }
+            },
+            "caption": {
+              "label": "Billedtekst-chip"
+            },
+            "show_dot": {
+              "label": "Accentprik"
+            },
+            "kicker": {
+              "label": "Indledning"
+            },
+            "heading": {
+              "label": "Overskrift"
+            },
+            "text": {
+              "label": "Tekst"
+            },
+            "product": {
+              "label": "Fremhævet produkt",
+              "info": "Viser titlen og prisen med et link."
+            },
+            "button_label": {
+              "label": "Knaptekst"
+            },
+            "button_link": {
+              "label": "Knaplink",
+              "info": "Bruger som standard produktet."
+            },
+            "button_style": {
+              "label": "Knapstil",
+              "options__1": {
+                "label": "Understreget link"
+              },
+              "options__2": {
+                "label": "Kontur"
+              },
+              "options__3": {
+                "label": "Ensfarvet"
+              }
+            },
+            "color_scheme": {
+              "label": "Panelets farveskema",
+              "info": "Bruges sammen med rækkestilen »Farvepanel«."
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Flere rækker"
+        }
+      }
+    },
+    "newsletter": {
+      "name": "Nyhedsbrev",
+      "settings": {
+        "layout": {
+          "label": "Layout",
+          "options__1": {
+            "label": "Centreret panel"
+          },
+          "options__2": {
+            "label": "Opdelt bånd (sammenføjet felt)"
+          },
+          "options__3": {
+            "label": "Opdelt felt med understregning"
+          }
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "button_label": {
+          "label": "Knaptekst"
+        },
+        "consent": {
+          "label": "Småt tekst"
+        },
+        "decor": {
+          "label": "Topografisk tekstur"
+        },
+        "color_scheme": {
+          "label": "Panelets / båndets farveskema"
+        },
+        "section_scheme": {
+          "label": "Sektionens farveskema (panellayout)"
+        },
+        "paragraph__10": {
+          "content": "Abonnenter vises under Kunder med samtykke til markedsføring og tagget 'newsletter'."
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Nyhedsbrev"
+        },
+        "presets__2": {
+          "name": "Nyhedsbrev — bånd"
+        },
+        "presets__3": {
+          "name": "Nyhedsbrev — glød"
+        }
+      }
+    },
+    "predictive-search": {
+      "name": "Forudsigende søgning"
+    },
+    "product-details": {
+      "name": "Produktoplysninger",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "row": {
+          "name": "Række",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "source": {
+              "label": "Indholdskilde",
+              "options__1": {
+                "label": "Tekst nedenfor"
+              },
+              "options__2": {
+                "label": "Produktbeskrivelse"
+              },
+              "options__3": {
+                "label": "Metafelt: materialer (custom.materials)"
+              },
+              "options__4": {
+                "label": "Metafelt: sådan bruger du produktet"
+              },
+              "options__5": {
+                "label": "Metafelt: specifikationer (custom.specs)"
+              },
+              "options__6": {
+                "label": "Metafelt: bedst til (custom.best_for)"
+              },
+              "options__7": {
+                "label": "Metafelt: størrelse"
+              }
+            },
+            "content": {
+              "label": "Tekst",
+              "info": "Bruges, når kilden er »Tekst nedenunder«, eller som reserve, når metafeltet er tomt."
+            },
+            "page": {
+              "label": "Tilføj indhold fra side",
+              "info": "Velegnet til »Forsendelse og returnering«."
+            },
+            "open": {
+              "label": "Åbn som standard"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produktoplysninger"
+        }
+      }
+    },
+    "product-recommendations": {
+      "name": "Produktanbefalinger",
+      "settings": {
+        "intent": {
+          "label": "Type",
+          "info": "Komplementære produkter vælges i appen Search & Discovery.",
+          "options__1": {
+            "label": "Komplementære (Sæt sammen med)"
+          },
+          "options__2": {
+            "label": "Relaterede (Du vil måske også synes om)"
+          }
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "limit": {
+          "label": "Produkter"
+        },
+        "columns": {
+          "label": "Kolonner (computer)"
+        },
+        "layout": {
+          "label": "Layout",
+          "options__1": {
+            "label": "Gitter"
+          },
+          "options__2": {
+            "label": "Karrusel"
+          }
+        },
+        "card_style": {
+          "label": "Kortstil",
+          "options__1": {
+            "label": "Trail (orange hurtig tilføjelse)"
+          },
+          "options__2": {
+            "label": "Field (type, lager, knap i fuld bredde)"
+          },
+          "options__3": {
+            "label": "Kit (afrundet)"
+          },
+          "options__4": {
+            "label": "Støvle"
+          }
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produktanbefalinger"
+        }
+      }
+    },
+    "promo-banner": {
+      "name": "Kampagnebanner",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "color_scheme": {
+          "label": "Sektionens farveskema"
+        }
+      },
+      "blocks": {
+        "promo": {
+          "name": "Kampagnekort",
+          "settings": {
+            "image": {
+              "label": "Billede"
+            },
+            "layout": {
+              "label": "Layout",
+              "options__1": {
+                "label": "Billede ved siden af tekst"
+              },
+              "options__2": {
+                "label": "Billede over tekst"
+              },
+              "options__3": {
+                "label": "Tekst oven på billede"
+              }
+            },
+            "kicker": {
+              "label": "Indledning"
+            },
+            "heading": {
+              "label": "Overskrift"
+            },
+            "text": {
+              "label": "Tekst"
+            },
+            "link_label": {
+              "label": "Linktekst"
+            },
+            "link": {
+              "label": "Link"
+            },
+            "color_scheme": {
+              "label": "Kortets farveskema"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kampagnekort"
+        },
+        "presets__2": {
+          "name": "Redaktionelt banner"
+        }
+      }
+    },
+    "quick-add": {
+      "name": "Hurtig tilføjelse"
+    },
+    "recently-viewed": {
+      "name": "Set for nylig",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "link_label": {
+          "label": "Linktekst"
+        },
+        "limit": {
+          "label": "Produkter"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Set for nylig"
+        }
+      }
+    },
+    "results-stats": {
+      "name": "Resultater",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "show_image": {
+          "label": "Vis billede"
+        },
+        "image": {
+          "label": "Billede"
+        },
+        "note": {
+          "label": "Studienote"
+        },
+        "paragraph__6": {
+          "content": "Offentliggør kun tal fra studier, du selv har udført, eller som du har ret til at citere."
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "stat": {
+          "name": "Resultat",
+          "settings": {
+            "figure": {
+              "label": "Tal"
+            },
+            "label": {
+              "label": "Etiket"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Resultater"
+        }
+      }
+    },
+    "reviews": {
+      "name": "Anmeldelser",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "write_label": {
+          "label": "Tekst på knappen Skriv en anmeldelse"
+        },
+        "write_link": {
+          "label": "Skriv en anmeldelse-link",
+          "info": "Link til formularen i din anmeldelsesapp. Knappen skjules, hvis feltet er tomt."
+        },
+        "color_scheme": {
+          "label": "Sektionens farveskema"
+        },
+        "paragraph__6": {
+          "content": "Viser de anmeldelser, du udgiver i Profit Pages → Anmeldelser. Hvis du bruger en anden anmeldelsesapp, skal du tilføje dens blok her i stedet. Stjernevurderingen læser de metafelter for anmeldelser, som appen udfylder."
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Anmeldelser"
+        }
+      }
+    },
+    "rich-text": {
+      "name": "Formateret tekst",
+      "settings": {
+        "alignment": {
+          "label": "Justering",
+          "options__1": {
+            "label": "Venstre"
+          },
+          "options__2": {
+            "label": "Midten"
+          }
+        },
+        "width": {
+          "label": "Maksimal bredde"
+        },
+        "card": {
+          "label": "Vis i et diskret panel"
+        },
+        "color_scheme": {
+          "label": "Panelets farveskema"
+        },
+        "section_scheme": {
+          "label": "Sektionens farveskema"
+        }
+      },
+      "blocks": {
+        "kicker": {
+          "name": "Indledning",
+          "settings": {
+            "text": {
+              "label": "Tekst"
+            }
+          }
+        },
+        "heading": {
+          "name": "Overskrift",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "size": {
+              "label": "Størrelse",
+              "options__1": {
+                "label": "Sektion"
+              },
+              "options__2": {
+                "label": "Stor visning"
+              }
+            }
+          }
+        },
+        "text": {
+          "name": "Tekst",
+          "settings": {
+            "text": {
+              "label": "Tekst"
+            }
+          }
+        },
+        "signature": {
+          "name": "Underskrift",
+          "settings": {
+            "text": {
+              "label": "Underskrift"
+            }
+          }
+        },
+        "buttons": {
+          "name": "Knapper",
+          "settings": {
+            "label": {
+              "label": "Knaptekst"
+            },
+            "link": {
+              "label": "Knaplink"
+            },
+            "style": {
+              "label": "Stil",
+              "options__1": {
+                "label": "Ensfarvet"
+              },
+              "options__2": {
+                "label": "Kontur"
+              },
+              "options__3": {
+                "label": "Accent"
+              }
+            },
+            "label2": {
+              "label": "Etiket til anden knap"
+            },
+            "link2": {
+              "label": "Link til anden knap"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Formateret tekst"
+        }
+      }
+    },
+    "shop-the-look": {
+      "name": "Shop looket",
+      "settings": {
+        "image": {
+          "label": "Billede"
+        },
+        "frame": {
+          "label": "Billedramme",
+          "options__1": {
+            "label": "Bløde hjørner"
+          },
+          "options__2": {
+            "label": "Afrundet hjørne"
+          },
+          "options__3": {
+            "label": "Bue med plade"
+          }
+        },
+        "image_right": {
+          "label": "Billede til højre"
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "button_label": {
+          "label": "Knaptekst"
+        },
+        "button_link": {
+          "label": "Knaplink"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "hotspot": {
+          "name": "Interaktivt punkt",
+          "settings": {
+            "product": {
+              "label": "Produkt"
+            },
+            "x": {
+              "label": "Placering fra venstre"
+            },
+            "y": {
+              "label": "Placering fra toppen"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Shop looket"
+        }
+      }
+    },
+    "shoppable-gallery": {
+      "name": "Shopbar billedsamling",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "link_label": {
+          "label": "Linktekst"
+        },
+        "link": {
+          "label": "Link"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "photo": {
+          "name": "Foto",
+          "settings": {
+            "image": {
+              "label": "Billede"
+            },
+            "handle": {
+              "label": "Fotokredit"
+            },
+            "caption": {
+              "label": "Billedbeskrivelse (skærmlæsere)"
+            },
+            "product": {
+              "label": "Tagget produkt"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Shopbar billedsamling"
+        }
+      }
+    },
+    "slideshow": {
+      "name": "Diasshow",
+      "settings": {
+        "label": {
+          "label": "Tilgængeligt navn"
+        },
+        "autoplay": {
+          "label": "Skift dias automatisk"
+        },
+        "interval": {
+          "label": "Skift hvert"
+        }
+      },
+      "blocks": {
+        "slide": {
+          "name": "Dias",
+          "settings": {
+            "kicker": {
+              "label": "Indledning"
+            },
+            "heading": {
+              "label": "Overskrift"
+            },
+            "text": {
+              "label": "Tekst"
+            },
+            "button_label": {
+              "label": "Primær knap"
+            },
+            "button_link": {
+              "label": "Primært link"
+            },
+            "button2_label": {
+              "label": "Sekundær knap"
+            },
+            "button2_link": {
+              "label": "Sekundært link"
+            },
+            "image": {
+              "label": "Billede"
+            },
+            "art": {
+              "label": "Standardgrafik (intet billede)",
+              "options__1": {
+                "label": "Telt"
+              },
+              "options__2": {
+                "label": "Kogegrej"
+              },
+              "options__3": {
+                "label": "Rygsæk"
+              },
+              "options__4": {
+                "label": "Termoflaske"
+              },
+              "options__5": {
+                "label": "Støvle"
+              },
+              "options__6": {
+                "label": "Lanterne"
+              }
+            },
+            "tone": {
+              "label": "Kunstnerisk tone",
+              "options__1": {
+                "label": "Glød"
+              },
+              "options__2": {
+                "label": "Salvie"
+              },
+              "options__3": {
+                "label": "Glød (varm)"
+              },
+              "options__4": {
+                "label": "Sand"
+              }
+            },
+            "badge": {
+              "label": "Skråt mærke"
+            },
+            "art_left": {
+              "label": "Billede til venstre"
+            },
+            "color_scheme": {
+              "label": "Farveskema"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Diasshow"
+        }
+      }
+    },
+    "spec-tiles": {
+      "name": "Specs at a glance",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "use_product_title": {
+          "label": "På produktsider skal overskriften begynde med produkttitlen"
+        },
+        "heading_suffix": {
+          "label": "Tekst efter produkttitlen"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "spec": {
+          "name": "Specifikation",
+          "settings": {
+            "label": {
+              "label": "Etiket"
+            },
+            "value": {
+              "label": "Værdi",
+              "info": "Forbind et produktmetafelt med knappen til dynamisk kilde."
+            },
+            "icon": {
+              "label": "Ikon",
+              "options__1": {
+                "label": "Ingen"
+              },
+              "options__2": {
+                "label": "Vægt"
+              },
+              "options__3": {
+                "label": "Overnatninger"
+              },
+              "options__4": {
+                "label": "Rygsæk"
+              },
+              "options__5": {
+                "label": "Vandtæt"
+              },
+              "options__6": {
+                "label": "Sæson"
+              },
+              "options__7": {
+                "label": "Tid"
+              },
+              "options__8": {
+                "label": "Temperatur"
+              },
+              "options__9": {
+                "label": "Afstand"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Specs at a glance"
+        }
+      }
+    },
+    "statement-strip": {
+      "name": "Udsagnsbjælke",
+      "settings": {
+        "text": {
+          "label": "Tekst"
+        },
+        "link_label": {
+          "label": "Linktekst"
+        },
+        "link": {
+          "label": "Link"
+        },
+        "icon": {
+          "label": "Ikon",
+          "options__1": {
+            "label": "Ingen"
+          },
+          "options__2": {
+            "label": "Genanvend"
+          },
+          "options__3": {
+            "label": "Reparer"
+          },
+          "options__4": {
+            "label": "Blad"
+          },
+          "options__5": {
+            "label": "Bjerg"
+          }
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Udsagnsbjælke"
+        }
+      }
+    },
+    "story": {
+      "name": "Billede med tekst",
+      "settings": {
+        "image": {
+          "label": "Billede"
+        },
+        "layout": {
+          "label": "Layout",
+          "options__1": {
+            "label": "Bånd med panelkort"
+          },
+          "options__2": {
+            "label": "Delt (billede + tekst)"
+          },
+          "options__3": {
+            "label": "Opdelt i fuld bredde"
+          }
+        },
+        "image_right": {
+          "label": "Billede til højre"
+        },
+        "caption": {
+          "label": "Billedtekst-chip"
+        },
+        "art": {
+          "label": "Pladsholdergrafik",
+          "options__1": {
+            "label": "Bjerge"
+          },
+          "options__2": {
+            "label": "Telt"
+          },
+          "options__3": {
+            "label": "Vandrer"
+          },
+          "options__4": {
+            "label": "Rygsæk"
+          }
+        },
+        "texture": {
+          "label": "Topografisk tekstur"
+        },
+        "color_scheme": {
+          "label": "Sektionens farveskema"
+        },
+        "panel_scheme": {
+          "label": "Farveskema for panel (båndlayout)"
+        }
+      },
+      "blocks": {
+        "kicker": {
+          "name": "Indledning",
+          "settings": {
+            "text": {
+              "label": "Tekst"
+            }
+          }
+        },
+        "heading": {
+          "name": "Overskrift",
+          "settings": {
+            "heading": {
+              "label": "Overskrift"
+            },
+            "size": {
+              "label": "Størrelse",
+              "options__1": {
+                "label": "Stor"
+              },
+              "options__2": {
+                "label": "Lille"
+              }
+            }
+          }
+        },
+        "text": {
+          "name": "Tekst",
+          "settings": {
+            "text": {
+              "label": "Tekst"
+            }
+          }
+        },
+        "benefits": {
+          "name": "Liste",
+          "settings": {
+            "items": {
+              "label": "Elementer (én pr. linje)"
+            }
+          }
+        },
+        "chips": {
+          "name": "Funktionsmærker",
+          "settings": {
+            "items": {
+              "label": "Mærker (ét pr. linje)"
+            }
+          }
+        },
+        "button": {
+          "name": "Knap",
+          "settings": {
+            "label": {
+              "label": "Etiket"
+            },
+            "link": {
+              "label": "Link"
+            },
+            "style": {
+              "label": "Stil",
+              "options__1": {
+                "label": "Fyrretræ"
+              },
+              "options__2": {
+                "label": "Orange"
+              },
+              "options__3": {
+                "label": "Kontur"
+              },
+              "options__4": {
+                "label": "Understreget link"
+              }
+            }
+          }
+        },
+        "product": {
+          "name": "Fremhævet produkt",
+          "settings": {
+            "product": {
+              "label": "Produkt"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Billede med tekst"
+        },
+        "presets__2": {
+          "name": "Billede/tekst — feltnoter"
+        },
+        "presets__3": {
+          "name": "Billede/tekst — kant til kant"
+        }
+      }
+    },
+    "testimonials": {
+      "name": "Kundeudtalelser",
+      "settings": {
+        "layout": {
+          "label": "Layout",
+          "options__1": {
+            "label": "Fællesskab (citat-slider + billeder)"
+          },
+          "options__2": {
+            "label": "Kort"
+          },
+          "options__3": {
+            "label": "Citatbånd"
+          }
+        },
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift (kortlayout)"
+        },
+        "summary": {
+          "label": "Opsummeringslinje (kortlayout)",
+          "info": "Valgfrit, f.eks. dit faktiske gennemsnit fra din anmeldelsesapp."
+        },
+        "header__5": {
+          "content": "Billeder fra fællesskabet"
+        },
+        "image_1": {
+          "label": "Billede 1"
+        },
+        "image_2": {
+          "label": "Billede 2"
+        },
+        "image_3": {
+          "label": "Billede 3"
+        },
+        "cta_label": {
+          "label": "Fliseetiket"
+        },
+        "cta_link": {
+          "label": "Fliselink"
+        },
+        "paragraph__11": {
+          "content": "Brug kun ægte ord fra kunder. Brug sektionen Anmeldelser sammen med din anmeldelsesapp til produktanmeldelser."
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "quote": {
+          "name": "Kundeudtalelse",
+          "settings": {
+            "quote": {
+              "label": "Citat"
+            },
+            "author": {
+              "label": "Navn"
+            },
+            "detail": {
+              "label": "Detalje"
+            },
+            "stars": {
+              "label": "Stjerner"
+            },
+            "avatar": {
+              "label": "Foto"
+            },
+            "product": {
+              "label": "Anmeldt produkt"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kundeudtalelser"
+        },
+        "presets__2": {
+          "name": "Anmeldelser — skyder"
+        },
+        "presets__3": {
+          "name": "Citatbjælke"
+        }
+      }
+    },
+    "timeline": {
+      "name": "Tidslinje",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "milestone": {
+          "name": "Milepæl",
+          "settings": {
+            "year": {
+              "label": "År eller label"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Tekst"
+            },
+            "image": {
+              "label": "Billede (valgfrit)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Tidslinje"
+        }
+      }
+    },
+    "trust-bar": {
+      "name": "Tillidsbjælke",
+      "settings": {
+        "bold": {
+          "label": "Fed tekst"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "item": {
+          "name": "Udsagn",
+          "settings": {
+            "text": {
+              "label": "Tekst"
+            },
+            "icon": {
+              "label": "Ikon",
+              "options__1": {
+                "label": "Ingen"
+              },
+              "options__2": {
+                "label": "Glimt"
+              },
+              "options__3": {
+                "label": "Blad"
+              },
+              "options__4": {
+                "label": "Dyreliv"
+              },
+              "options__5": {
+                "label": "Genanvendelig"
+              },
+              "options__6": {
+                "label": "Levering"
+              },
+              "options__7": {
+                "label": "Returneringer"
+              },
+              "options__8": {
+                "label": "Skjold"
+              },
+              "options__9": {
+                "label": "Laboratorietestet"
+              }
+            },
+            "link": {
+              "label": "Link"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Tillidsbjælke"
+        }
+      }
+    },
+    "video-reviews": {
+      "name": "Videoanmeldelser",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "autoplay": {
+          "label": "Afspil automatisk uden lyd, når videoen er synlig"
+        },
+        "paragraph__5": {
+          "content": "Upload korte, lodrette klip (9:16), som du har rettighederne til at bruge. Vis kun ægte kunder."
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "blocks": {
+        "video": {
+          "name": "Videoanmeldelse",
+          "settings": {
+            "video": {
+              "label": "Video"
+            },
+            "video_url": {
+              "label": "…eller direkte .mp4-URL"
+            },
+            "poster": {
+              "label": "Coverbillede"
+            },
+            "handle": {
+              "label": "Skaberens brugernavn"
+            },
+            "quote": {
+              "label": "Kort citat oven på billedet"
+            },
+            "product": {
+              "label": "Tagget produkt"
+            },
+            "caption": {
+              "label": "Billedtekst (uden produkt)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Videoanmeldelser"
+        }
+      }
+    },
+    "video": {
+      "name": "Video",
+      "settings": {
+        "kicker": {
+          "label": "Indledning"
+        },
+        "heading": {
+          "label": "Overskrift"
+        },
+        "text": {
+          "label": "Tekst"
+        },
+        "video": {
+          "label": "Video hostet af Shopify"
+        },
+        "video_url": {
+          "label": "Eller YouTube-/Vimeo-link"
+        },
+        "cover": {
+          "label": "Coverbillede"
+        },
+        "caption": {
+          "label": "Billedtekst"
+        },
+        "full_width": {
+          "label": "Brug hele indholdets bredde"
+        },
+        "color_scheme": {
+          "label": "Farveskema"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Video"
+        }
+      }
+    }
+  },
+  "settings_schema": {
+    "getting_started": {
+      "name": "Kom godt i gang",
+      "settings": {
+        "paragraph__1": {
+          "content": "Velkommen til Trailhead. Følg disse trin for at få din butik til at ligne demoen:"
+        },
+        "header__2": {
+          "content": "1. Menuer"
+        },
+        "paragraph__3": {
+          "content": "Webshop › Navigation: Opret en hovedmenu (Shop, Camping, Vandring, Tøj, Guides) og bundmenuer (Shop, Hjælp). Indlejrede links bliver til rullemenuer."
+        },
+        "header__4": {
+          "content": "2. Detaljer om skønhedsprodukter"
+        },
+        "paragraph__5": {
+          "content": "Indstillinger › Tilpassede data › Produkter: Tilføj de valgfrie metafelter custom.subtitle, custom.badge, custom.highlights (liste), custom.specs, custom.included, custom.care og custom.media_badge. Forbind dem med knappen til dynamisk kilde."
+        },
+        "header__6": {
+          "content": "3. Filtre og rutiner"
+        },
+        "paragraph__7": {
+          "content": "Installer Shopify Search & Discovery for at tilføje filtre til kollektioner og vælge tilhørende produkter til 'Fuldend din lejr'."
+        },
+        "header__8": {
+          "content": "4. Anmeldelser"
+        },
+        "paragraph__9": {
+          "content": "Installer en anmeldelsesapp (Judge.me, Okendo, Shopify Product Reviews…). Bedømmelser vises automatisk. Tilføj appblokken i sektionen Anmeldelser på produktsider."
+        }
+      }
+    },
+    "logo_favicon": {
+      "name": "Logo og favicon",
+      "settings": {
+        "logo": {
+          "label": "Logo",
+          "info": "Lad feltet være tomt for at vise din butiks navn som ordmærke."
+        },
+        "logo_width": {
+          "label": "Logobredde"
+        },
+        "logo_inverse": {
+          "label": "Logo på mørke baggrunde",
+          "info": "Bruges i mørke farveskemaer, f.eks. en mørk sidefod."
+        },
+        "wordmark_style": {
+          "label": "Ordmærkets stil (uden logo)",
+          "options__1": {
+            "label": "Store bogstaver med afstand mellem bogstaverne"
+          },
+          "options__2": {
+            "label": "Som skrevet"
+          }
+        },
+        "wordmark_font": {
+          "label": "Ordmærkets skrifttype",
+          "options__1": {
+            "label": "Smal skrift"
+          },
+          "options__2": {
+            "label": "Serif"
+          },
+          "options__3": {
+            "label": "Brødtekst (sans serif)"
+          }
+        },
+        "show_logo_mark": {
+          "label": "Vis bjergsymbol ved siden af logoet"
+        },
+        "favicon": {
+          "label": "Favicon",
+          "info": "32 × 32 px .png"
+        }
+      }
+    },
+    "colors": {
+      "name": "Farver",
+      "settings": {
+        "header__2": {
+          "content": "Sekundær knap"
+        },
+        "color_accent_button": {
+          "label": "Baggrund",
+          "info": "Fyrreknapper (kollektionens hurtige tilføjelse, 'Vores tilgang')."
+        },
+        "color_accent_button_label": {
+          "label": "Etiket"
+        },
+        "header__5": {
+          "content": "Udendørsfarver"
+        },
+        "color_blush": {
+          "label": "Sand (mærker, bløde flader)"
+        },
+        "color_linen": {
+          "label": "Billedområde"
+        },
+        "color_champagne": {
+          "label": "Guld (badge, testet i felten)"
+        },
+        "color_badge": {
+          "label": "Produktmærke"
+        },
+        "color_badge_text": {
+          "label": "Tekst på produktmærke"
+        },
+        "header__11": {
+          "content": "Detaljer"
+        },
+        "color_stars": {
+          "label": "Bedømmelsesstjerner"
+        },
+        "color_sale": {
+          "label": "Tilbudsbadge"
+        },
+        "color_sale_text": {
+          "label": "Tekst på tilbudsbadge"
+        }
+      }
+    },
+    "typography": {
+      "name": "Typografi",
+      "settings": {
+        "use_signature_fonts": {
+          "label": "Brug Trailhead-skrifttyper (Roboto Condensed + Fraunces + Fira Sans)",
+          "info": "Indlæses fra Google Fonts. Fjern markeringen for at bruge Shopifys skrifttypevælgere nedenfor."
+        },
+        "type_display_font": {
+          "label": "Visningsskrifttype (hero- og sektionsoverskrifter)"
+        },
+        "type_heading_font": {
+          "label": "Titelskrifttype (produkt- og redaktionelle titler)"
+        },
+        "type_body_font": {
+          "label": "Skrifttype til brødtekst"
+        },
+        "section_title_style": {
+          "label": "Sektionsoverskrifter",
+          "options__1": {
+            "label": "Smal skrift med versaler (robust)"
+          },
+          "options__2": {
+            "label": "Serif (redaktionel)"
+          }
+        },
+        "heading_scale": {
+          "label": "Overskriftsstørrelse"
+        },
+        "body_scale": {
+          "label": "Brødtekststørrelse"
+        },
+        "heading_case": {
+          "label": "Stil for lille etikette",
+          "options__1": {
+            "label": "Store bogstaver med afstand"
+          },
+          "options__2": {
+            "label": "Sætningstil"
+          }
+        }
+      }
+    },
+    "layout": {
+      "name": "Layout",
+      "settings": {
+        "page_width": {
+          "label": "Indholdsbredde"
+        },
+        "section_spacing": {
+          "label": "Afstand mellem sektioner (computer)"
+        },
+        "radius_card": {
+          "label": "Afrunding af kort",
+          "info": "Produktkort, felter og paneler."
+        },
+        "radius_image": {
+          "label": "Blød medierunding",
+          "info": "Produktgalleri, anmeldelses- og specifikationspaneler."
+        },
+        "radius_button": {
+          "label": "Afrunding af knapper",
+          "info": "40 = helt afrundet pille."
+        }
+      }
+    },
+    "texture_depth": {
+      "name": "Tekstur og dybde",
+      "settings": {
+        "shadow_intensity": {
+          "label": "Skyggeintensitet"
+        },
+        "depth": {
+          "label": "Dybde ved hover (løft af kort)"
+        },
+        "decor_enable": {
+          "label": "Topografiske højdekurver på mørke bånd"
+        },
+        "float_enable": {
+          "label": "Blid bevægelse på mærker"
+        },
+        "reveal_enable": {
+          "label": "Blød fremtoningsanimation ved rulning"
+        },
+        "grain_enable": {
+          "label": "Filmkornstekstur på billeder og mørke bånd"
+        },
+        "paragraph__7": {
+          "content": "Bevægelse er altid slået fra for besøgende, der har bedt deres enhed om at reducere bevægelse."
+        }
+      }
+    },
+    "product_cards": {
+      "name": "Produktkort",
+      "settings": {
+        "card_style": {
+          "label": "Standardkortstil",
+          "options__1": {
+            "label": "Trail (orange hurtig tilføjelse)"
+          },
+          "options__2": {
+            "label": "Field (type, lager, knap i fuld bredde)"
+          },
+          "options__3": {
+            "label": "Kit (afrundet, omridsknap)"
+          },
+          "options__4": {
+            "label": "Kompakt (lille knap)"
+          }
+        },
+        "card_ratio": {
+          "label": "Billedformat",
+          "options__1": {
+            "label": "Tilpas til billede"
+          },
+          "options__2": {
+            "label": "Liggende 5:4"
+          },
+          "options__3": {
+            "label": "Kvadrat"
+          },
+          "options__4": {
+            "label": "Portræt 4:5"
+          }
+        },
+        "card_show_secondary": {
+          "label": "Vis andet billede ved markør"
+        },
+        "card_show_vendor": {
+          "label": "Vis leverandør"
+        },
+        "card_show_type": {
+          "label": "Vis undertitel (custom.subtitle, ellers produkttype)"
+        },
+        "card_show_rating": {
+          "label": "Vis bedømmelse"
+        },
+        "card_show_badges": {
+          "label": "Vis badges",
+          "info": "Tilbuds-, udsolgt- og brugerdefinerede badges fra metafieldet custom.badge eller et tag som \"badge:New\"."
+        },
+        "card_show_quick_add": {
+          "label": "Vis hurtig tilføj"
+        },
+        "card_image_fit": {
+          "label": "Tilpasning af kortbillede",
+          "options__1": {
+            "label": "Vis hele billedet"
+          },
+          "options__2": {
+            "label": "Udfyld rammen (beskær)"
+          }
+        },
+        "product_image_fit": {
+          "label": "Tilpasning af produktgalleribillede",
+          "options__1": {
+            "label": "Vis hele billedet"
+          },
+          "options__2": {
+            "label": "Udfyld rammen (beskær)"
+          },
+          "options__3": {
+            "label": "Tilpas til billede"
+          }
+        }
+      }
+    },
+    "cart": {
+      "name": "Kurv",
+      "settings": {
+        "cart_type": {
+          "label": "Kurvtype",
+          "options__1": {
+            "label": "Skuffe"
+          },
+          "options__2": {
+            "label": "Side"
+          }
+        },
+        "free_shipping_threshold": {
+          "label": "Grænse for gratis levering",
+          "info": "I din butiks valuta. 0 skjuler statuslinjen."
+        },
+        "cart_recommendations": {
+          "label": "Vis anbefalede produkter"
+        },
+        "cart_promo": {
+          "label": "Vis felt til rabatkode"
+        },
+        "cart_note": {
+          "label": "Aktivér ordrenote"
+        },
+        "cart_reassurance": {
+          "label": "Tryghedstekst"
+        }
+      }
+    },
+    "wishlist": {
+      "name": "Ønskeliste",
+      "settings": {
+        "wishlist_enable": {
+          "label": "Vis ønskelistehjerter",
+          "info": "Gemmes i kundens browser. De fleste ønskelisteapps kan erstatte denne funktion – slå den fra, hvis du installerer en app."
+        },
+        "wishlist_page": {
+          "label": "Ønskelisteside",
+          "info": "Opret en side med skabelonen »wishlist«, og vælg den her."
+        }
+      }
+    },
+    "search": {
+      "name": "Søg",
+      "settings": {
+        "predictive_search": {
+          "label": "Søgeforslag"
+        }
+      }
+    },
+    "social_media": {
+      "name": "Sociale medier",
+      "settings": {
+        "social_instagram": {
+          "label": "Instagram",
+          "placeholder": "https://instagram.com/"
+        },
+        "social_tiktok": {
+          "label": "TikTok",
+          "placeholder": "https://tiktok.com/@"
+        },
+        "social_pinterest": {
+          "label": "Pinterest",
+          "placeholder": "https://pinterest.com/"
+        },
+        "social_facebook": {
+          "label": "Facebook",
+          "placeholder": "https://facebook.com/"
+        },
+        "social_youtube": {
+          "label": "YouTube",
+          "placeholder": "https://youtube.com/"
+        }
+      }
+    }
+  }
+}

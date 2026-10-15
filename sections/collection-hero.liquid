@@ -71,49 +71,182 @@
 
 {% schema %}
 {
-  "name": "Collection banner",
+  "name": "t:sections.collection-hero.name",
   "class": "section-collection-hero",
   "max_blocks": 12,
   "settings": [
-    { "type": "header", "content": "Photo banner" },
-    { "type": "checkbox", "id": "show_banner", "label": "Show photo banner", "default": true },
-    { "type": "image_picker", "id": "image", "label": "Banner image" },
-    { "type": "checkbox", "id": "use_collection_image", "label": "Use the collection image when no banner image is set", "default": true },
-    { "type": "range", "id": "overlay", "label": "Shade strength", "min": 0, "max": 100, "step": 5, "unit": "%", "default": 85 },
-    { "type": "text", "id": "banner_kicker", "label": "Kicker", "default": "Field-ready essentials" },
-    { "type": "text", "id": "banner_heading", "label": "Heading", "default": "Find your next wild" },
-    { "type": "richtext", "id": "banner_text", "label": "Text", "default": "<p>Dependable gear for early starts, open trails, campfire dinners, and every weekend worth getting outside for.</p>" },
-    { "type": "text", "id": "banner_button", "label": "Button label", "default": "Shop the collection" },
-    { "type": "url", "id": "banner_link", "label": "Button link", "info": "Defaults to the product grid." },
-    { "type": "color_scheme", "id": "banner_scheme", "label": "Banner color scheme", "default": "scheme-5" },
-    { "type": "header", "content": "Intro" },
-    { "type": "text", "id": "kicker", "label": "Kicker", "default": "The collection" },
-    { "type": "text", "id": "title", "label": "Title (outside collection pages)", "default": "Camping & hiking gear" },
-    { "type": "richtext", "id": "text", "label": "Text (when the collection has no description)", "default": "<p>From first light to final miles, this is hard-working equipment chosen for comfort, resilience, and a little more time beyond the trailhead.</p>" },
-    { "type": "checkbox", "id": "show_breadcrumb", "label": "Show breadcrumb", "default": true },
-    { "type": "color_scheme", "id": "color_scheme", "label": "Intro color scheme", "default": "scheme-1" }
+    {
+      "type": "header",
+      "content": "t:sections.collection-hero.settings.header__1.content"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_banner",
+      "label": "t:sections.collection-hero.settings.show_banner.label",
+      "default": true
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "t:sections.collection-hero.settings.image.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "use_collection_image",
+      "label": "t:sections.collection-hero.settings.use_collection_image.label",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "overlay",
+      "label": "t:sections.collection-hero.settings.overlay.label",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 85
+    },
+    {
+      "type": "text",
+      "id": "banner_kicker",
+      "label": "t:sections.collection-hero.settings.banner_kicker.label",
+      "default": "Field-ready essentials"
+    },
+    {
+      "type": "text",
+      "id": "banner_heading",
+      "label": "t:sections.collection-hero.settings.banner_heading.label",
+      "default": "Find your next wild"
+    },
+    {
+      "type": "richtext",
+      "id": "banner_text",
+      "label": "t:sections.collection-hero.settings.banner_text.label",
+      "default": "<p>Dependable gear for early starts, open trails, campfire dinners, and every weekend worth getting outside for.</p>"
+    },
+    {
+      "type": "text",
+      "id": "banner_button",
+      "label": "t:sections.collection-hero.settings.banner_button.label",
+      "default": "Shop the collection"
+    },
+    {
+      "type": "url",
+      "id": "banner_link",
+      "label": "t:sections.collection-hero.settings.banner_link.label",
+      "info": "t:sections.collection-hero.settings.banner_link.info"
+    },
+    {
+      "type": "color_scheme",
+      "id": "banner_scheme",
+      "label": "t:sections.collection-hero.settings.banner_scheme.label",
+      "default": "scheme-5"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.collection-hero.settings.header__12.content"
+    },
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "t:sections.collection-hero.settings.kicker.label",
+      "default": "The collection"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "t:sections.collection-hero.settings.title.label",
+      "default": "Camping & hiking gear"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "t:sections.collection-hero.settings.text.label",
+      "default": "<p>From first light to final miles, this is hard-working equipment chosen for comfort, resilience, and a little more time beyond the trailhead.</p>"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_breadcrumb",
+      "label": "t:sections.collection-hero.settings.show_breadcrumb.label",
+      "default": true
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.collection-hero.settings.color_scheme.label",
+      "default": "scheme-1"
+    }
   ],
   "blocks": [
     {
-      "type": "chip", "name": "Category chip",
+      "type": "chip",
+      "name": "t:sections.collection-hero.blocks.chip.name",
       "settings": [
-        { "type": "collection", "id": "collection", "label": "Collection" },
-        { "type": "text", "id": "label", "label": "Label", "info": "Defaults to the collection title." },
-        { "type": "url", "id": "link", "label": "Custom link" }
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "t:sections.collection-hero.blocks.chip.settings.collection.label"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.collection-hero.blocks.chip.settings.label.label",
+          "info": "t:sections.collection-hero.blocks.chip.settings.label.info"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.collection-hero.blocks.chip.settings.link.label"
+        }
       ]
     }
   ],
   "presets": [
     {
-      "name": "Collection banner",
+      "name": "t:sections.collection-hero.presets.presets__1.name",
       "blocks": [
-        { "type": "chip", "settings": { "label": "All gear" } },
-        { "type": "chip", "settings": { "label": "Tents" } },
-        { "type": "chip", "settings": { "label": "Packs" } },
-        { "type": "chip", "settings": { "label": "Sleeping" } },
-        { "type": "chip", "settings": { "label": "Cooking" } },
-        { "type": "chip", "settings": { "label": "Lighting" } },
-        { "type": "chip", "settings": { "label": "Apparel" } }
+        {
+          "type": "chip",
+          "settings": {
+            "label": "All gear"
+          }
+        },
+        {
+          "type": "chip",
+          "settings": {
+            "label": "Tents"
+          }
+        },
+        {
+          "type": "chip",
+          "settings": {
+            "label": "Packs"
+          }
+        },
+        {
+          "type": "chip",
+          "settings": {
+            "label": "Sleeping"
+          }
+        },
+        {
+          "type": "chip",
+          "settings": {
+            "label": "Cooking"
+          }
+        },
+        {
+          "type": "chip",
+          "settings": {
+            "label": "Lighting"
+          }
+        },
+        {
+          "type": "chip",
+          "settings": {
+            "label": "Apparel"
+          }
+        }
       ]
     }
   ]
